@@ -1,0 +1,31 @@
+# World & encounter guide
+Enam biome utama, tiap area memiliki garden resource, dua musuh biasa, satu dungeon dan boss. Sanctuary terpisah sebagai hub. Semua nama, monster dan lore adalah rancangan baru yang boleh direvisi.
+
+| Biome | Nuansa | Material | Dungeon | Boss | Unlock |
+|---|---|---|---|---|---|
+| Verdant Meadows | Hijau lembut, sungai, pohon tua | Moonleaf, Grove Resin | Reruntuhan Akar | Grove Warden | Awal |
+| Ashen Highlands | Lava, abu, reruntuhan vulkanik | Ember Bloom, Cinder Ore | Katedral Magma | Flame Guardian | Segel Tunas |
+| Frostveil Peaks | Salju dan gua kristal | Frost Lily, Glacier Shard | Makam Kristal | Glacier Sentinel | Segel Bara |
+| Stormreach Isles | Pulau melayang, angin, badai | Storm Orchid, Thunder Alloy | Menara Guntur | Tempest Sovereign | Segel Embun Beku |
+| Hollow Wilds | Kabut ungu dan pohon terkutuk | Void Blossom, Obsidian Echo | Kuil Hampa | Hollow Monarch | Segel Badai |
+| Astral Dominion | Kuil langit emas dan cahaya bintang | Celestial Lotus, Starsteel | Observatorium Abadi | Astral Architect | Segel Hampa |
+
+## Desain eksplorasi
+Setiap biome memiliki spawn aman, titik benih pertama, 3-5 node material, 2 jenis musuh, landmark, portal pulang serta entrance dungeon. Arahkan dari landmark, bukan map kosong besar. Gunakan jalur loop dengan beberapa cabang pendek dan satu treasure cache opsional. Respawn node sekitar 25 detik; mob dapat respawn untuk kebutuhan bahan, tetapi tidak memaksa grind. Katalog memiliki seed growth, yield, loot dan stat. Dungeon fokus pada encounter pendek dan dapat diulang; boss drop segel satu kali terjamin, bahan dapat diperoleh lagi. Tidak ada gate berbayar.
+
+## Boss behavior
+- Grove Warden: akar bertanda lingkaran, ground slam, duri. Fase berikut menambah pola akar, bukan damage mendadak.
+- Flame Guardian: gelombang api dari arah boss, marker meteor, celah aman di area magma.
+- Glacier Sentinel: proyektil es yang mudah dibaca, dinding es dengan celah.
+- Tempest Sovereign: marker petir, pilar konduktor dan jalur platform aman; jangan melempar pemain secara tidak wajar.
+- Hollow Monarch: portal bayangan, tarikan gravitasi yang dapat dihindari dan clone dengan HP rendah.
+- Astral Architect: rune berurutan, sinar terarah dan zona aman berpindah; final clear memulihkan jalur portal.
+
+## Arah aset
+Stylized fantasy konsisten, readable silhouette, skala karakter R15. Tiap biome pakai palet 3–5 warna dominan. Gunakan modular terrain kit, plant mesh dengan tiga tahap, reusable enemy variants, boss visual berbeda, lighting dan soundscape yang membedakan wilayah. Hindari asset terlalu padat; gunakan reuse mesh/material, streaming, LOD bila sesuai. Jangan meniru aset/level spesifik dari game lain. Tidak ada target foto-realistik.
+
+## Dialog pendek (placeholder, dapat diedit)
+- Guide sanctuary: "Tanah ini menyimpan sihir. Tanamlah Moonleaf, lalu bawa daunnya ke forge."
+- Forge keeper: "Bawa hasil panen dan mineral. Senjata yang kamu tempa menentukan caramu bertarung."
+- Portal locked: "Segel Tunas diperlukan untuk membuka jalur ke Ashen Highlands."
+- First boss clear: "Segel telah ditemukan. Jalur baru terbuka di Sanctuary."

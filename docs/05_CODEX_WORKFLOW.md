@@ -12,7 +12,7 @@ Tujuan: prompt → Codex edit/generate langsung di Roblox Studio melalui MCP yan
 Jangan mengorbankan keamanan aset pihak ketiga. Repo ini public: jangan upload credential, personal data, atau asset dengan lisensi yang tidak mengizinkan redistribusi.
 
 ## Prompt pertama
-> Baca README.md, AGENTS.md, docs dan data/catalog.json proyek Edenforge. Hubungkan ke Roblox Studio yang aktif melalui MCP; cek kemampuan yang tersedia. Bangun satu vertical slice playable: Sanctuary sederhana dengan 3 plot, Mossbud, Thornbean dan Ironfern seed, growth/harvest, inventory dan forge, Verdant Meadows dengan gather Grove Resin, Training Sword dan Briarblade, basic combat dan dummy. Gunakan avatar bawaan yang bisa dikustomisasi, aset yang sesuai atau hasil generate. Buat UI yang dapat digunakan, lalu playtest dari tanam sampai craft dan equip. Jika berhasil, tambahkan dungeon Verdant dan Grove Warden sesuai katalog. Jangan membangun enam biome sekaligus, jangan publish publik, dan laporkan kendala yang benar-benar ditemukan. Jaga proses sederhana dan buat hasil yang bisa saya mainkan segera.
+> Baca README.md, AGENTS.md, docs dan data/catalog.json proyek Edenforge. Hubungkan ke Roblox Studio yang aktif melalui MCP; cek kemampuan yang tersedia. Bangun satu vertical slice playable: Sanctuary sederhana dengan 3 plot, minimal Mossbud dan satu benih primary elemen berbeda, misalnya Flarebud atau Dewdrop, growth/harvest, inventory dan forge, Verdant Meadows dengan gather Grove Resin, Training Sword dan Briarblade, basic combat dan dummy. Gunakan avatar bawaan yang bisa dikustomisasi, aset yang sesuai atau hasil generate. Buat UI yang dapat digunakan, lalu playtest dari tanam sampai craft dan equip. Jika berhasil, tambahkan dungeon Verdant dan Grove Warden sesuai katalog. Jangan membangun enam biome sekaligus, jangan publish publik, dan laporkan kendala yang benar-benar ditemukan. Jaga proses sederhana dan buat hasil yang bisa saya mainkan segera.
 
 ## Referensi resmi
 - https://create.roblox.com/docs/studio/mcp
@@ -25,3 +25,6 @@ Jangan mengorbankan keamanan aset pihak ketiga. Repo ini public: jangan upload c
 
 ## Update v0.2
 Pertahankan enam visual benih lama sebagai Mythic, ID tetap. Gunakan Seed Forge dan katalog baru, uji satu mekanik → validate → polish → expand. Jangan generate ulang aset lama atau memindahkan seluruh isi Studio tanpa inspeksi. Lihat docs/07_SEED_FUSION.md.
+
+## Update v0.3
+Seluruh tier punya tujuh afinitas. Gunakan template data-driven, jangan membuat 258 weapon model sekaligus. Pertahankan aset/ID lama dan uji dua afinitas yang berbeda pada tier sama sebelum expand; baca docs/07_SEED_FUSION.md.

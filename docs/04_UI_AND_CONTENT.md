@@ -7,8 +7,8 @@ UI harus usable, bukan sekadar mockup. Fantasy UI: latar gelap semi transparan, 
 | HUD | HP current/max, slot weapon aktif, tombol Q dengan cooldown, slot potion, indikator biome, hint E |
 | Inventory | Tab kategori, stack quantity, rarity color + text, inspect, equip/unequip, use, sort |
 | Item detail | Icon, name, rarity, item type, description, use, source, stats, skill dan cooldown; perbandingan equipped gear |
-| Forge | Filter weapon/armor; daftar recipe, item preview, owned vs required, Craft, status unlock, compare |
-| Garden | Plot list, seed selector, growth stage, countdown, harvest action, yield |
+| Forge | Filter weapon/armor, rarity dan affinity; daftar recipe, item preview, owned vs required, Craft, status unlock, compare |
+| Garden | Plot list, seed selector dengan filter rarity dan affinity, growth stage, countdown, harvest action, yield |
 | Seed Forge | Dua slot benih, preview hasil, syarat biome, Recipe Journal, Combine, alasan gagal; Divine/Mythic tidak dapat dipilih |
 | Alchemy | Recipe potion, heal amount, ingredients, craft |
 | Wardrobe | Avatar preview, kosmetik yang dimiliki, equip, reset avatar default |
@@ -34,6 +34,9 @@ Recipe: 4 Moss Fiber + 3 Grove Resin (Forge, unlock panen Verdant).
 "Material belum cukup"; "Benih berhasil ditanam"; "Siap dipanen"; "Item berhasil dibuat"; "Inventory penuh — hadiah dikirim ke storage"; "Segel diperlukan"; "Portal gagal dimuat — coba lagi"; "Progress sesi ini tidak disimpan" (hanya ketika save fallback).
 
 ## Weapon VFX guide
-Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, original/simple textures serta SFX yang punya izin. Efek tingkat tinggi: spawn ring saat charging, impact burst, audio cue, cleanup; telegraph tidak boleh tertutup. Gunakan schema element + rarity + weaponType agar weapon baru tidak perlu code VFX baru. Jangan membuat 47 senjata dengan enam script duplikat. Preview VFX di dummy dan uji camera shake/reduced mode. Visual palette berdasarkan data katalog. Hindari flashing berlebihan.
+Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, original/simple textures serta SFX yang punya izin. Efek tingkat tinggi: spawn ring saat charging, impact burst, audio cue, cleanup; telegraph tidak boleh tertutup. Gunakan schema element + rarity + weaponType agar weapon baru tidak perlu code VFX baru. Jangan membuat ratusan senjata dengan script duplikat. Preview VFX di dummy dan uji camera shake/reduced mode. Visual palette berdasarkan data katalog. Hindari flashing berlebihan.
 
 Seed Forge: tampilkan "Kombinasi berhasil", "Jelajahi biome tujuan terlebih dahulu", "Kombinasi tidak tersedia", "Benih Divine tidak dapat dikombinasikan". Visual hierarchy serta panen mengikuti [07_SEED_FUSION.md](07_SEED_FUSION.md).
+
+## Afinitas v0.3
+Tampilkan label rarity dan ikon/label afinitas secara terpisah pada Garden, Inventory, Seed Forge dan Forge. Celestial adalah nama elemen ID divine, tidak selalu rarity Divine. Recipe list memakai recipe ID dan dapat menampilkan beberapa recipe per output. Shrine menampilkan 7 hadiah Divine dan status masing-masing. Tidak ada label bahwa Fire/Water/Nature dll eksklusif pada tier tertentu.

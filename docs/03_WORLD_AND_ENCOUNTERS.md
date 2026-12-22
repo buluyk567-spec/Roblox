@@ -3,12 +3,12 @@ Enam biome utama, tiap area memiliki garden resource, dua musuh biasa, satu dung
 
 | Biome | Nuansa | Material | Dungeon | Boss | Unlock |
 |---|---|---|---|---|---|
-| Verdant Meadows | Hijau lembut, sungai, pohon tua | Mossbud / Thornbean / Ironfern, Grove Resin | Reruntuhan Akar | Grove Warden | Awal |
-| Ashen Highlands | Lava, abu, reruntuhan vulkanik | Cinderbud / Ashpepper / Coalvine, Cinder Ore | Katedral Magma | Flame Guardian | Segel Tunas |
-| Frostveil Peaks | Salju dan gua kristal | Rimebud / Snowbell / Icethorn, Glacier Shard | Makam Kristal | Glacier Sentinel | Segel Bara |
-| Stormreach Isles | Pulau melayang, angin, badai | Voltbud / Thunderreed / Skycoil, Thunder Alloy | Menara Guntur | Tempest Sovereign | Segel Embun Beku |
-| Hollow Wilds | Kabut ungu dan pohon terkutuk | 6 benih Mythic lama, Obsidian Echo | Kuil Hampa | Hollow Monarch | Segel Badai |
-| Astral Dominion | Kuil langit emas dan cahaya bintang | Genesis Heart (shrine), Starsteel | Observatorium Abadi | Astral Architect | Segel Hampa |
+| Verdant Meadows | Hijau lembut, sungai, pohon tua | Semua afinitas Uncommon, Grove Resin | Reruntuhan Akar | Grove Warden | Awal |
+| Ashen Highlands | Lava, abu, reruntuhan vulkanik | Semua afinitas Rare, Cinder Ore | Katedral Magma | Flame Guardian | Segel Tunas |
+| Frostveil Peaks | Salju dan gua kristal | Semua afinitas Epic, Glacier Shard | Makam Kristal | Glacier Sentinel | Segel Bara |
+| Stormreach Isles | Pulau melayang, angin, badai | Semua afinitas Legendary, Thunder Alloy | Menara Guntur | Tempest Sovereign | Segel Embun Beku |
+| Hollow Wilds | Kabut ungu dan pohon terkutuk | Semua afinitas Mythic, Obsidian Echo | Kuil Hampa | Hollow Monarch | Segel Badai |
+| Astral Dominion | Kuil langit emas dan cahaya bintang | 7 benih Divine (shrine), Starsteel | Observatorium Abadi | Astral Architect | Segel Hampa |
 
 ## Desain eksplorasi
 Setiap biome memiliki spawn aman, cache benih pertama sesuai katalog (Astral: shrine), 3-5 node material, 2 jenis musuh, landmark, portal pulang serta entrance dungeon. Arahkan dari landmark, bukan map kosong besar. Gunakan jalur loop dengan beberapa cabang pendek dan satu treasure cache opsional. Respawn node sekitar 25 detik; mob dapat respawn untuk kebutuhan bahan, tetapi tidak memaksa grind. Katalog memiliki seed growth, yield, loot dan stat. Dungeon fokus pada encounter pendek dan dapat diulang; boss drop segel satu kali terjamin, bahan dapat diperoleh lagi. Tidak ada gate berbayar.
@@ -30,4 +30,4 @@ Stylized fantasy konsisten, readable silhouette, skala karakter R15. Tiap biome 
 - Portal locked: "Segel Tunas diperlukan untuk membuka jalur ke Ashen Highlands."
 - First boss clear: "Segel telah ditemukan. Jalur baru terbuka di Sanctuary."
 
-Seed Forge berada di Sanctuary. Hollow membuka plot enam benih Mythic; Astral memiliki Shrine of Genesis dengan tiga rune yang dapat diselesaikan sebelum boss. Rincian [07_SEED_FUSION.md](07_SEED_FUSION.md).
+Seed Forge berada di Sanctuary. Hollow membuka plot seluruh afinitas Mythic; Astral memiliki 7 shrine satu per afinitas (termasuk Shrine of Genesis) dengan ritual tiga rune sebelum boss. Biome tidak membatasi afinitas crop atau gear. Rincian [07_SEED_FUSION.md](07_SEED_FUSION.md).

@@ -1,5 +1,5 @@
 # Edenforge — instructions for coding agents
-Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_ENCOUNTERS.md, docs/04_UI_AND_CONTENT.md, docs/05_CODEX_WORKFLOW.md docs/07_SEED_FUSION.md and data/catalog.json before building.
+Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_ENCOUNTERS.md, docs/04_UI_AND_CONTENT.md, docs/05_CODEX_WORKFLOW.md, docs/07_SEED_FUSION.md and data/catalog.json before building.
 - This is a hobby game; owner controls creative choices. Keep it simple and playable. Draft specs are hypotheses, not immutable rules; flag changes that impact progression.
 - Prefer Roblox Studio MCP tools when connected; inspect real project first; never invent asset/Place IDs or claim tests not run.
 - Build incremental gameplay slices, starting farming → crafting → equip → combat; no need for custom character rig at the start.
@@ -10,3 +10,4 @@ Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_EN
 - Do not generate all content at once; user wants to play and iterate, not studio-grade bureaucracy.
 
 - Seed revision v0.2: preserve existing six seed visual models and IDs; classify Mythic. Use plants[] and seedFusion recipes, never infer one plant per biome. Genesis Heart is Divine and cannot be fused. Validate mechanics before polishing and expanding.
+- v0.3 overrides v0.2 tier-element coupling: 7 equal affinities at each tier; keep all prior IDs/models/recipes, primary same-affinity fusion, 7 non-fusible Divine shrine rewards; use reusable gear template, never generate the entire catalog in one step.

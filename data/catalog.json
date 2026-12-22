@@ -1,0 +1,3112 @@
+{
+  "version": "0.1-draft",
+  "language": "id-ID",
+  "notes": "Semua nama, waktu, damage, drop dan balance adalah rancangan awal untuk playtest. ID stabil; tidak ada Roblox asset ID palsu. Nama item Inggris, tooltip Indonesia.",
+  "items": [
+    {
+      "id": "wood",
+      "name": "Timber",
+      "category": "material",
+      "rarity": "Common",
+      "description": "Kayu kering yang mudah dibentuk.",
+      "use": "Crafting dasar.",
+      "source": "Forage ranting di Verdant Meadows",
+      "stack": 99
+    },
+    {
+      "id": "stone",
+      "name": "Rough Stone",
+      "category": "material",
+      "rarity": "Common",
+      "description": "Batu kasar yang kokoh untuk perkakas awal.",
+      "use": "Crafting dasar.",
+      "source": "Forage bebatuan di Verdant Meadows",
+      "stack": 99
+    },
+    {
+      "id": "water",
+      "name": "Spring Water",
+      "category": "material",
+      "rarity": "Common",
+      "description": "Air bersih dari mata air sanctuary.",
+      "use": "Meracik potion.",
+      "source": "Mata air sanctuary; tanpa biaya",
+      "stack": 99
+    },
+    {
+      "id": "starter_sword",
+      "name": "Training Sword",
+      "category": "weapon",
+      "rarity": "Common",
+      "description": "Equipment latihan tanpa afinitas elemen. Tebasan jarak dekat seimbang.",
+      "use": "Serangan dasar dan Crescent Slash.",
+      "weaponType": "sword",
+      "element": "none",
+      "damage": 5,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.5
+      },
+      "vfx": "Jejak putih tipis tanpa aura",
+      "stack": 1,
+      "source": "Crafting dasar; Training Sword diberikan saat mulai"
+    },
+    {
+      "id": "starter_staff",
+      "name": "Training Staff",
+      "category": "weapon",
+      "rarity": "Common",
+      "description": "Equipment latihan tanpa afinitas elemen. Serangan sihir jarak jauh.",
+      "use": "Serangan dasar dan Arcane Burst.",
+      "weaponType": "staff",
+      "element": "none",
+      "damage": 4,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.5
+      },
+      "vfx": "Jejak putih tipis tanpa aura",
+      "stack": 1,
+      "source": "Crafting dasar; Training Sword diberikan saat mulai"
+    },
+    {
+      "id": "starter_bow",
+      "name": "Training Bow",
+      "category": "weapon",
+      "rarity": "Common",
+      "description": "Equipment latihan tanpa afinitas elemen. Serangan jarak jauh presisi.",
+      "use": "Serangan dasar dan Piercing Shot.",
+      "weaponType": "bow",
+      "element": "none",
+      "damage": 5,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.5
+      },
+      "vfx": "Jejak putih tipis tanpa aura",
+      "stack": 1,
+      "source": "Crafting dasar; Training Sword diberikan saat mulai"
+    },
+    {
+      "id": "starter_greatsword",
+      "name": "Training Greatsword",
+      "category": "weapon",
+      "rarity": "Common",
+      "description": "Equipment latihan tanpa afinitas elemen. Serangan berat dengan stagger.",
+      "use": "Serangan dasar dan Earthbreaker.",
+      "weaponType": "greatsword",
+      "element": "none",
+      "damage": 8,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.5
+      },
+      "vfx": "Jejak putih tipis tanpa aura",
+      "stack": 1,
+      "source": "Crafting dasar; Training Sword diberikan saat mulai"
+    },
+    {
+      "id": "starter_daggers",
+      "name": "Training Twin Daggers",
+      "category": "weapon",
+      "rarity": "Common",
+      "description": "Equipment latihan tanpa afinitas elemen. Serangan cepat dan mobilitas.",
+      "use": "Serangan dasar dan Phantom Rush.",
+      "weaponType": "daggers",
+      "element": "none",
+      "damage": 3,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.5
+      },
+      "vfx": "Jejak putih tipis tanpa aura",
+      "stack": 1,
+      "source": "Crafting dasar; Training Sword diberikan saat mulai"
+    },
+    {
+      "id": "starter_grimoire",
+      "name": "Training Grimoire",
+      "category": "weapon",
+      "rarity": "Common",
+      "description": "Equipment latihan tanpa afinitas elemen. Sihir area dan serangan taktis.",
+      "use": "Serangan dasar dan Sigil Field.",
+      "weaponType": "grimoire",
+      "element": "none",
+      "damage": 4,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.5
+      },
+      "vfx": "Jejak putih tipis tanpa aura",
+      "stack": 1,
+      "source": "Crafting dasar; Training Sword diberikan saat mulai"
+    },
+    {
+      "id": "field_kit",
+      "name": "Field Kit",
+      "category": "tool",
+      "rarity": "Common",
+      "description": "Peralatan tangan untuk merawat tanah.",
+      "use": "Menanam dan memanen; tidak habis.",
+      "stack": 1,
+      "source": "Starter"
+    },
+    {
+      "id": "minor_tonic",
+      "name": "Minor Tonic",
+      "category": "consumable",
+      "rarity": "Common",
+      "description": "Ramuan sederhana dengan aroma daun segar.",
+      "use": "Pulihkan 30 HP, cooldown potion 12 detik.",
+      "stack": 20,
+      "source": "Alchemy"
+    },
+    {
+      "id": "verdant_seed",
+      "name": "Moonleaf Seed",
+      "category": "seed",
+      "rarity": "Uncommon",
+      "description": "Benih Moonleaf yang membawa afinitas nature.",
+      "use": "Tanam pada plot yang telah terbuka.",
+      "stack": 99,
+      "source": "Forage benih pertama di pintu masuk Verdant Meadows; musuh biasa; panen"
+    },
+    {
+      "id": "verdant_crop",
+      "name": "Daun Moonleaf",
+      "category": "material",
+      "rarity": "Uncommon",
+      "description": "Embun hijau yang berpendar di bawah cahaya bulan.",
+      "use": "Material inti crafting nature dan potion.",
+      "stack": 99,
+      "source": "Panen Moonleaf"
+    },
+    {
+      "id": "verdant_ore",
+      "name": "Grove Resin",
+      "category": "material",
+      "rarity": "Uncommon",
+      "description": "Material penguat yang ditemukan di Verdant Meadows.",
+      "use": "Komponen struktur gear Uncommon.",
+      "stack": 99,
+      "source": "Gather node dan drop kedua musuh biasa"
+    },
+    {
+      "id": "verdant_seal",
+      "name": "Segel Tunas",
+      "category": "key",
+      "rarity": "Uncommon",
+      "description": "Bukti kemenangan atas Grove Warden.",
+      "use": "Membuka portal wilayah berikutnya.",
+      "stack": 1,
+      "source": "Drop terjamin pertama dari Grove Warden",
+      "consumed": false
+    },
+    {
+      "id": "verdant_armor",
+      "name": "Briarweave",
+      "category": "armor",
+      "rarity": "Uncommon",
+      "description": "Set armor berafinitas nature dengan detail visual khas biome.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 3,
+      "maxHPBonus": 10,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "verdant_tonic",
+      "name": "Briar Tonic",
+      "category": "consumable",
+      "rarity": "Uncommon",
+      "description": "Ramuan dari Moonleaf dengan energi nature.",
+      "use": "Pulihkan 40 HP; cooldown potion bersama 12 detik.",
+      "stack": 20,
+      "heal": 40,
+      "source": "Alchemy"
+    },
+    {
+      "id": "verdant_sword",
+      "name": "Briarblade",
+      "category": "weapon",
+      "rarity": "Uncommon",
+      "description": "Senjata Sword yang ditempa dari Daun Moonleaf dan Grove Resin. Tebasan jarak dekat seimbang.",
+      "use": "Eksplorasi, combat dan skill Crescent Slash nature.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "nature",
+      "damage": 8,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Aura ringan dan trail. Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "verdant_staff",
+      "name": "Moonroot Staff",
+      "category": "weapon",
+      "rarity": "Uncommon",
+      "description": "Senjata Staff yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan sihir jarak jauh.",
+      "use": "Eksplorasi, combat dan skill Arcane Burst nature.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "staff",
+      "element": "nature",
+      "damage": 7,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Aura ringan dan trail. Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "verdant_bow",
+      "name": "Thornstring",
+      "category": "weapon",
+      "rarity": "Uncommon",
+      "description": "Senjata Bow yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan jarak jauh presisi.",
+      "use": "Eksplorasi, combat dan skill Piercing Shot nature.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "bow",
+      "element": "nature",
+      "damage": 8,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Aura ringan dan trail. Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "verdant_greatsword",
+      "name": "Oakbreaker",
+      "category": "weapon",
+      "rarity": "Uncommon",
+      "description": "Senjata Greatsword yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan berat dengan stagger.",
+      "use": "Eksplorasi, combat dan skill Earthbreaker nature.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "greatsword",
+      "element": "nature",
+      "damage": 13,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Aura ringan dan trail. Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "verdant_daggers",
+      "name": "Fernfangs",
+      "category": "weapon",
+      "rarity": "Uncommon",
+      "description": "Senjata Twin Daggers yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan cepat dan mobilitas.",
+      "use": "Eksplorasi, combat dan skill Phantom Rush nature.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "daggers",
+      "element": "nature",
+      "damage": 5,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Aura ringan dan trail. Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "verdant_grimoire",
+      "name": "Book of Sprouts",
+      "category": "weapon",
+      "rarity": "Uncommon",
+      "description": "Senjata Grimoire yang ditempa dari Daun Moonleaf dan Grove Resin. Sihir area dan serangan taktis.",
+      "use": "Eksplorasi, combat dan skill Sigil Field nature.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "grimoire",
+      "element": "nature",
+      "damage": 6,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Aura ringan dan trail. Hijau zamrud, daun dan sulur."
+    },
+    {
+      "id": "ashen_seed",
+      "name": "Ember Bloom Seed",
+      "category": "seed",
+      "rarity": "Rare",
+      "description": "Benih Ember Bloom yang membawa afinitas fire.",
+      "use": "Tanam pada plot yang telah terbuka.",
+      "stack": 99,
+      "source": "Forage benih pertama di pintu masuk Ashen Highlands; musuh biasa; panen"
+    },
+    {
+      "id": "ashen_crop",
+      "name": "Kelopak Ember",
+      "category": "material",
+      "rarity": "Rare",
+      "description": "Kelopak hangat yang menyimpan bara tanpa membakar tangan.",
+      "use": "Material inti crafting fire dan potion.",
+      "stack": 99,
+      "source": "Panen Ember Bloom"
+    },
+    {
+      "id": "ashen_ore",
+      "name": "Cinder Ore",
+      "category": "material",
+      "rarity": "Rare",
+      "description": "Material penguat yang ditemukan di Ashen Highlands.",
+      "use": "Komponen struktur gear Rare.",
+      "stack": 99,
+      "source": "Gather node dan drop kedua musuh biasa"
+    },
+    {
+      "id": "ashen_seal",
+      "name": "Segel Bara",
+      "category": "key",
+      "rarity": "Rare",
+      "description": "Bukti kemenangan atas Flame Guardian.",
+      "use": "Membuka portal wilayah berikutnya.",
+      "stack": 1,
+      "source": "Drop terjamin pertama dari Flame Guardian",
+      "consumed": false
+    },
+    {
+      "id": "ashen_armor",
+      "name": "Cinderhide",
+      "category": "armor",
+      "rarity": "Rare",
+      "description": "Set armor berafinitas fire dengan detail visual khas biome.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 6,
+      "maxHPBonus": 20,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "ashen_tonic",
+      "name": "Ember Tonic",
+      "category": "consumable",
+      "rarity": "Rare",
+      "description": "Ramuan dari Ember Bloom dengan energi fire.",
+      "use": "Pulihkan 55 HP; cooldown potion bersama 12 detik.",
+      "stack": 20,
+      "heal": 55,
+      "source": "Alchemy"
+    },
+    {
+      "id": "ashen_sword",
+      "name": "Ember Blade",
+      "category": "weapon",
+      "rarity": "Rare",
+      "description": "Senjata Sword yang ditempa dari Kelopak Ember dan Cinder Ore. Tebasan jarak dekat seimbang.",
+      "use": "Eksplorasi, combat dan skill Crescent Slash fire.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "fire",
+      "damage": 13,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Aura ringan dan trail. Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "ashen_staff",
+      "name": "Cinderheart Staff",
+      "category": "weapon",
+      "rarity": "Rare",
+      "description": "Senjata Staff yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan sihir jarak jauh.",
+      "use": "Eksplorasi, combat dan skill Arcane Burst fire.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "staff",
+      "element": "fire",
+      "damage": 11,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Aura ringan dan trail. Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "ashen_bow",
+      "name": "Ashflight",
+      "category": "weapon",
+      "rarity": "Rare",
+      "description": "Senjata Bow yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan jarak jauh presisi.",
+      "use": "Eksplorasi, combat dan skill Piercing Shot fire.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "bow",
+      "element": "fire",
+      "damage": 12,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Aura ringan dan trail. Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "ashen_greatsword",
+      "name": "Magma Cleaver",
+      "category": "weapon",
+      "rarity": "Rare",
+      "description": "Senjata Greatsword yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan berat dengan stagger.",
+      "use": "Eksplorasi, combat dan skill Earthbreaker fire.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "greatsword",
+      "element": "fire",
+      "damage": 21,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Aura ringan dan trail. Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "ashen_daggers",
+      "name": "Flarefangs",
+      "category": "weapon",
+      "rarity": "Rare",
+      "description": "Senjata Twin Daggers yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan cepat dan mobilitas.",
+      "use": "Eksplorasi, combat dan skill Phantom Rush fire.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "daggers",
+      "element": "fire",
+      "damage": 8,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Aura ringan dan trail. Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "ashen_grimoire",
+      "name": "Codex of Embers",
+      "category": "weapon",
+      "rarity": "Rare",
+      "description": "Senjata Grimoire yang ditempa dari Kelopak Ember dan Cinder Ore. Sihir area dan serangan taktis.",
+      "use": "Eksplorasi, combat dan skill Sigil Field fire.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "grimoire",
+      "element": "fire",
+      "damage": 10,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Aura ringan dan trail. Bara jingga, asap tipis dan tebasan merah."
+    },
+    {
+      "id": "frostveil_seed",
+      "name": "Frost Lily Seed",
+      "category": "seed",
+      "rarity": "Epic",
+      "description": "Benih Frost Lily yang membawa afinitas ice.",
+      "use": "Tanam pada plot yang telah terbuka.",
+      "stack": 99,
+      "source": "Forage benih pertama di pintu masuk Frostveil Peaks; musuh biasa; panen"
+    },
+    {
+      "id": "frostveil_crop",
+      "name": "Kristal Frost",
+      "category": "material",
+      "rarity": "Epic",
+      "description": "Kristal dingin yang tumbuh di antara kelopak biru pucat.",
+      "use": "Material inti crafting ice dan potion.",
+      "stack": 99,
+      "source": "Panen Frost Lily"
+    },
+    {
+      "id": "frostveil_ore",
+      "name": "Glacier Shard",
+      "category": "material",
+      "rarity": "Epic",
+      "description": "Material penguat yang ditemukan di Frostveil Peaks.",
+      "use": "Komponen struktur gear Epic.",
+      "stack": 99,
+      "source": "Gather node dan drop kedua musuh biasa"
+    },
+    {
+      "id": "frostveil_seal",
+      "name": "Segel Embun Beku",
+      "category": "key",
+      "rarity": "Epic",
+      "description": "Bukti kemenangan atas Glacier Sentinel.",
+      "use": "Membuka portal wilayah berikutnya.",
+      "stack": 1,
+      "source": "Drop terjamin pertama dari Glacier Sentinel",
+      "consumed": false
+    },
+    {
+      "id": "frostveil_armor",
+      "name": "Frostguard",
+      "category": "armor",
+      "rarity": "Epic",
+      "description": "Set armor berafinitas ice dengan detail visual khas biome.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 10,
+      "maxHPBonus": 35,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "frostveil_tonic",
+      "name": "Frost Tonic",
+      "category": "consumable",
+      "rarity": "Epic",
+      "description": "Ramuan dari Frost Lily dengan energi ice.",
+      "use": "Pulihkan 70 HP; cooldown potion bersama 12 detik.",
+      "stack": 20,
+      "heal": 70,
+      "source": "Alchemy"
+    },
+    {
+      "id": "frostveil_sword",
+      "name": "Glacier Edge",
+      "category": "weapon",
+      "rarity": "Epic",
+      "description": "Senjata Sword yang ditempa dari Kristal Frost dan Glacier Shard. Tebasan jarak dekat seimbang.",
+      "use": "Eksplorasi, combat dan skill Crescent Slash ice.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "ice",
+      "damage": 20,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Aura, trail dan impact burst. Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "frostveil_staff",
+      "name": "Frostspire",
+      "category": "weapon",
+      "rarity": "Epic",
+      "description": "Senjata Staff yang ditempa dari Kristal Frost dan Glacier Shard. Serangan sihir jarak jauh.",
+      "use": "Eksplorasi, combat dan skill Arcane Burst ice.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "staff",
+      "element": "ice",
+      "damage": 17,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Aura, trail dan impact burst. Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "frostveil_bow",
+      "name": "Winterstring",
+      "category": "weapon",
+      "rarity": "Epic",
+      "description": "Senjata Bow yang ditempa dari Kristal Frost dan Glacier Shard. Serangan jarak jauh presisi.",
+      "use": "Eksplorasi, combat dan skill Piercing Shot ice.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "bow",
+      "element": "ice",
+      "damage": 19,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Aura, trail dan impact burst. Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "frostveil_greatsword",
+      "name": "Icefall",
+      "category": "weapon",
+      "rarity": "Epic",
+      "description": "Senjata Greatsword yang ditempa dari Kristal Frost dan Glacier Shard. Serangan berat dengan stagger.",
+      "use": "Eksplorasi, combat dan skill Earthbreaker ice.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "greatsword",
+      "element": "ice",
+      "damage": 33,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Aura, trail dan impact burst. Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "frostveil_daggers",
+      "name": "Snowshards",
+      "category": "weapon",
+      "rarity": "Epic",
+      "description": "Senjata Twin Daggers yang ditempa dari Kristal Frost dan Glacier Shard. Serangan cepat dan mobilitas.",
+      "use": "Eksplorasi, combat dan skill Phantom Rush ice.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "daggers",
+      "element": "ice",
+      "damage": 12,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Aura, trail dan impact burst. Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "frostveil_grimoire",
+      "name": "Chronicle of Rime",
+      "category": "weapon",
+      "rarity": "Epic",
+      "description": "Senjata Grimoire yang ditempa dari Kristal Frost dan Glacier Shard. Sihir area dan serangan taktis.",
+      "use": "Eksplorasi, combat dan skill Sigil Field ice.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "grimoire",
+      "element": "ice",
+      "damage": 16,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Aura, trail dan impact burst. Kristal es, kabut biru dan serpihan salju."
+    },
+    {
+      "id": "stormreach_seed",
+      "name": "Storm Orchid Seed",
+      "category": "seed",
+      "rarity": "Legendary",
+      "description": "Benih Storm Orchid yang membawa afinitas lightning.",
+      "use": "Tanam pada plot yang telah terbuka.",
+      "stack": 99,
+      "source": "Forage benih pertama di pintu masuk Stormreach Isles; musuh biasa; panen"
+    },
+    {
+      "id": "stormreach_crop",
+      "name": "Esensi Storm",
+      "category": "material",
+      "rarity": "Legendary",
+      "description": "Serbuk bermuatan listrik yang berkelap-kelip saat badai.",
+      "use": "Material inti crafting lightning dan potion.",
+      "stack": 99,
+      "source": "Panen Storm Orchid"
+    },
+    {
+      "id": "stormreach_ore",
+      "name": "Thunder Alloy",
+      "category": "material",
+      "rarity": "Legendary",
+      "description": "Material penguat yang ditemukan di Stormreach Isles.",
+      "use": "Komponen struktur gear Legendary.",
+      "stack": 99,
+      "source": "Gather node dan drop kedua musuh biasa"
+    },
+    {
+      "id": "stormreach_seal",
+      "name": "Segel Badai",
+      "category": "key",
+      "rarity": "Legendary",
+      "description": "Bukti kemenangan atas Tempest Sovereign.",
+      "use": "Membuka portal wilayah berikutnya.",
+      "stack": 1,
+      "source": "Drop terjamin pertama dari Tempest Sovereign",
+      "consumed": false
+    },
+    {
+      "id": "stormreach_armor",
+      "name": "Stormmantle",
+      "category": "armor",
+      "rarity": "Legendary",
+      "description": "Set armor berafinitas lightning dengan detail visual khas biome.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 15,
+      "maxHPBonus": 50,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "stormreach_tonic",
+      "name": "Storm Tonic",
+      "category": "consumable",
+      "rarity": "Legendary",
+      "description": "Ramuan dari Storm Orchid dengan energi lightning.",
+      "use": "Pulihkan 85 HP; cooldown potion bersama 12 detik.",
+      "stack": 20,
+      "heal": 85,
+      "source": "Alchemy"
+    },
+    {
+      "id": "stormreach_sword",
+      "name": "Tempest Edge",
+      "category": "weapon",
+      "rarity": "Legendary",
+      "description": "Senjata Sword yang ditempa dari Esensi Storm dan Thunder Alloy. Tebasan jarak dekat seimbang.",
+      "use": "Eksplorasi, combat dan skill Crescent Slash lightning.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "lightning",
+      "damage": 30,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Aura, trail dan impact burst. Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "stormreach_staff",
+      "name": "Stormcaller",
+      "category": "weapon",
+      "rarity": "Legendary",
+      "description": "Senjata Staff yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan sihir jarak jauh.",
+      "use": "Eksplorasi, combat dan skill Arcane Burst lightning.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "staff",
+      "element": "lightning",
+      "damage": 26,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Aura, trail dan impact burst. Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "stormreach_bow",
+      "name": "Skybolt",
+      "category": "weapon",
+      "rarity": "Legendary",
+      "description": "Senjata Bow yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan jarak jauh presisi.",
+      "use": "Eksplorasi, combat dan skill Piercing Shot lightning.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "bow",
+      "element": "lightning",
+      "damage": 29,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Aura, trail dan impact burst. Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "stormreach_greatsword",
+      "name": "Thunderfall",
+      "category": "weapon",
+      "rarity": "Legendary",
+      "description": "Senjata Greatsword yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan berat dengan stagger.",
+      "use": "Eksplorasi, combat dan skill Earthbreaker lightning.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "greatsword",
+      "element": "lightning",
+      "damage": 50,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Aura, trail dan impact burst. Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "stormreach_daggers",
+      "name": "Volt Twins",
+      "category": "weapon",
+      "rarity": "Legendary",
+      "description": "Senjata Twin Daggers yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan cepat dan mobilitas.",
+      "use": "Eksplorasi, combat dan skill Phantom Rush lightning.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "daggers",
+      "element": "lightning",
+      "damage": 17,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Aura, trail dan impact burst. Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "stormreach_grimoire",
+      "name": "Scripture of Storms",
+      "category": "weapon",
+      "rarity": "Legendary",
+      "description": "Senjata Grimoire yang ditempa dari Esensi Storm dan Thunder Alloy. Sihir area dan serangan taktis.",
+      "use": "Eksplorasi, combat dan skill Sigil Field lightning.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "grimoire",
+      "element": "lightning",
+      "damage": 24,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Aura, trail dan impact burst. Petir kuning-biru dan kilatan singkat."
+    },
+    {
+      "id": "hollow_seed",
+      "name": "Void Blossom Seed",
+      "category": "seed",
+      "rarity": "Mythic",
+      "description": "Benih Void Blossom yang membawa afinitas void.",
+      "use": "Tanam pada plot yang telah terbuka.",
+      "stack": 99,
+      "source": "Forage benih pertama di pintu masuk Hollow Wilds; musuh biasa; panen"
+    },
+    {
+      "id": "hollow_crop",
+      "name": "Fragmen Void",
+      "category": "material",
+      "rarity": "Mythic",
+      "description": "Inti bunga gelap yang membengkokkan cahaya di sekitarnya.",
+      "use": "Material inti crafting void dan potion.",
+      "stack": 99,
+      "source": "Panen Void Blossom"
+    },
+    {
+      "id": "hollow_ore",
+      "name": "Obsidian Echo",
+      "category": "material",
+      "rarity": "Mythic",
+      "description": "Material penguat yang ditemukan di Hollow Wilds.",
+      "use": "Komponen struktur gear Mythic.",
+      "stack": 99,
+      "source": "Gather node dan drop kedua musuh biasa"
+    },
+    {
+      "id": "hollow_seal",
+      "name": "Segel Hampa",
+      "category": "key",
+      "rarity": "Mythic",
+      "description": "Bukti kemenangan atas Hollow Monarch.",
+      "use": "Membuka portal wilayah berikutnya.",
+      "stack": 1,
+      "source": "Drop terjamin pertama dari Hollow Monarch",
+      "consumed": false
+    },
+    {
+      "id": "hollow_armor",
+      "name": "Hollowveil",
+      "category": "armor",
+      "rarity": "Mythic",
+      "description": "Set armor berafinitas void dengan detail visual khas biome.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 21,
+      "maxHPBonus": 70,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "hollow_tonic",
+      "name": "Void Tonic",
+      "category": "consumable",
+      "rarity": "Mythic",
+      "description": "Ramuan dari Void Blossom dengan energi void.",
+      "use": "Pulihkan 100 HP; cooldown potion bersama 12 detik.",
+      "stack": 20,
+      "heal": 100,
+      "source": "Alchemy"
+    },
+    {
+      "id": "hollow_sword",
+      "name": "Hollow Fang",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Senjata Sword yang ditempa dari Fragmen Void dan Obsidian Echo. Tebasan jarak dekat seimbang.",
+      "use": "Eksplorasi, combat dan skill Crescent Slash void.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "void",
+      "damage": 43,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Menarik musuh biasa ke pusat efek; boss tidak tertarik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Rift"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "hollow_staff",
+      "name": "Eventide Staff",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Senjata Staff yang ditempa dari Fragmen Void dan Obsidian Echo. Serangan sihir jarak jauh.",
+      "use": "Eksplorasi, combat dan skill Arcane Burst void.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "staff",
+      "element": "void",
+      "damage": 37,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil. Menarik musuh biasa ke pusat efek; boss tidak tertarik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Rift"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "hollow_bow",
+      "name": "Duskpiercer",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Senjata Bow yang ditempa dari Fragmen Void dan Obsidian Echo. Serangan jarak jauh presisi.",
+      "use": "Eksplorasi, combat dan skill Piercing Shot void.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "bow",
+      "element": "void",
+      "damage": 41,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target. Menarik musuh biasa ke pusat efek; boss tidak tertarik.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.75,
+        "status": "Rift"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "hollow_greatsword",
+      "name": "Gravemaw",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Senjata Greatsword yang ditempa dari Fragmen Void dan Obsidian Echo. Serangan berat dengan stagger.",
+      "use": "Eksplorasi, combat dan skill Earthbreaker void.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "greatsword",
+      "element": "void",
+      "damage": 71,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh. Menarik musuh biasa ke pusat efek; boss tidak tertarik.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.75,
+        "status": "Rift"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "hollow_daggers",
+      "name": "Rift Talons",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Senjata Twin Daggers yang ditempa dari Fragmen Void dan Obsidian Echo. Serangan cepat dan mobilitas.",
+      "use": "Eksplorasi, combat dan skill Phantom Rush void.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "daggers",
+      "element": "void",
+      "damage": 25,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan. Menarik musuh biasa ke pusat efek; boss tidak tertarik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Rift"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "hollow_grimoire",
+      "name": "Grimoire of Silence",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Senjata Grimoire yang ditempa dari Fragmen Void dan Obsidian Echo. Sihir area dan serangan taktis.",
+      "use": "Eksplorasi, combat dan skill Sigil Field void.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "grimoire",
+      "element": "void",
+      "damage": 34,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area. Menarik musuh biasa ke pusat efek; boss tidak tertarik.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.75,
+        "status": "Rift"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+    },
+    {
+      "id": "astral_seed",
+      "name": "Celestial Lotus Seed",
+      "category": "seed",
+      "rarity": "Divine",
+      "description": "Benih Celestial Lotus yang membawa afinitas divine.",
+      "use": "Tanam pada plot yang telah terbuka.",
+      "stack": 99,
+      "source": "Forage benih pertama di pintu masuk Astral Dominion; musuh biasa; panen"
+    },
+    {
+      "id": "astral_crop",
+      "name": "Inti Celestial",
+      "category": "material",
+      "rarity": "Divine",
+      "description": "Inti lotus emas yang menyimpan cahaya bintang.",
+      "use": "Material inti crafting divine dan potion.",
+      "stack": 99,
+      "source": "Panen Celestial Lotus"
+    },
+    {
+      "id": "astral_ore",
+      "name": "Starsteel",
+      "category": "material",
+      "rarity": "Divine",
+      "description": "Material penguat yang ditemukan di Astral Dominion.",
+      "use": "Komponen struktur gear Divine.",
+      "stack": 99,
+      "source": "Gather node dan drop kedua musuh biasa"
+    },
+    {
+      "id": "astral_seal",
+      "name": "Segel Bintang",
+      "category": "key",
+      "rarity": "Divine",
+      "description": "Bukti kemenangan atas Astral Architect.",
+      "use": "Membuka portal wilayah berikutnya dan menandai tamat lintasan utama.",
+      "stack": 1,
+      "source": "Drop terjamin pertama dari Astral Architect",
+      "consumed": false
+    },
+    {
+      "id": "astral_armor",
+      "name": "Astral Regalia",
+      "category": "armor",
+      "rarity": "Divine",
+      "description": "Set armor berafinitas divine dengan detail visual khas biome.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 28,
+      "maxHPBonus": 95,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "astral_tonic",
+      "name": "Astral Tonic",
+      "category": "consumable",
+      "rarity": "Divine",
+      "description": "Ramuan dari Celestial Lotus dengan energi divine.",
+      "use": "Pulihkan 120 HP; cooldown potion bersama 12 detik.",
+      "stack": 20,
+      "heal": 120,
+      "source": "Alchemy"
+    },
+    {
+      "id": "astral_sword",
+      "name": "Dawn of Stars",
+      "category": "weapon",
+      "rarity": "Divine",
+      "description": "Senjata Sword yang ditempa dari Inti Celestial dan Starsteel. Tebasan jarak dekat seimbang.",
+      "use": "Eksplorasi, combat dan skill Crescent Slash divine.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "divine",
+      "damage": 60,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Crescent Slash",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "astral_staff",
+      "name": "Astral Scepter",
+      "category": "weapon",
+      "rarity": "Divine",
+      "description": "Senjata Staff yang ditempa dari Inti Celestial dan Starsteel. Serangan sihir jarak jauh.",
+      "use": "Eksplorasi, combat dan skill Arcane Burst divine.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "staff",
+      "element": "divine",
+      "damage": 51,
+      "attackIntervalSec": 0.95,
+      "skill": {
+        "name": "Arcane Burst",
+        "description": "Proyektil energi meledak pada sasaran dalam radius kecil. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "astral_bow",
+      "name": "Sunwoven Bow",
+      "category": "weapon",
+      "rarity": "Divine",
+      "description": "Senjata Bow yang ditempa dari Inti Celestial dan Starsteel. Serangan jarak jauh presisi.",
+      "use": "Eksplorasi, combat dan skill Piercing Shot divine.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "bow",
+      "element": "divine",
+      "damage": 57,
+      "attackIntervalSec": 1,
+      "skill": {
+        "name": "Piercing Shot",
+        "description": "Panah menembus hingga tiga target. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 8,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "astral_greatsword",
+      "name": "Celestial Judgement",
+      "category": "weapon",
+      "rarity": "Divine",
+      "description": "Senjata Greatsword yang ditempa dari Inti Celestial dan Starsteel. Serangan berat dengan stagger.",
+      "use": "Eksplorasi, combat dan skill Earthbreaker divine.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "greatsword",
+      "element": "divine",
+      "damage": 99,
+      "attackIntervalSec": 1.65,
+      "skill": {
+        "name": "Earthbreaker",
+        "description": "Hantaman area yang mengguncang musuh. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 10,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "astral_daggers",
+      "name": "Starfall Twins",
+      "category": "weapon",
+      "rarity": "Divine",
+      "description": "Senjata Twin Daggers yang ditempa dari Inti Celestial dan Starsteel. Serangan cepat dan mobilitas.",
+      "use": "Eksplorasi, combat dan skill Phantom Rush divine.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "daggers",
+      "element": "divine",
+      "damage": 35,
+      "attackIntervalSec": 0.46,
+      "skill": {
+        "name": "Phantom Rush",
+        "description": "Lunge singkat dengan serangkaian tebasan. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 7,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "astral_grimoire",
+      "name": "Atlas of Light",
+      "category": "weapon",
+      "rarity": "Divine",
+      "description": "Senjata Grimoire yang ditempa dari Inti Celestial dan Starsteel. Sihir area dan serangan taktis.",
+      "use": "Eksplorasi, combat dan skill Sigil Field divine.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "grimoire",
+      "element": "divine",
+      "damage": 48,
+      "attackIntervalSec": 1.1,
+      "skill": {
+        "name": "Sigil Field",
+        "description": "Rune di tanah memberikan damage berkala dalam area. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 9,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "craft_starter_sword",
+      "output": {
+        "item": "starter_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "wood",
+          "qty": 3
+        },
+        {
+          "item": "stone",
+          "qty": 2
+        }
+      ],
+      "station": "forge",
+      "unlock": "start"
+    },
+    {
+      "id": "craft_starter_staff",
+      "output": {
+        "item": "starter_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "wood",
+          "qty": 3
+        },
+        {
+          "item": "stone",
+          "qty": 2
+        }
+      ],
+      "station": "forge",
+      "unlock": "start"
+    },
+    {
+      "id": "craft_starter_bow",
+      "output": {
+        "item": "starter_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "wood",
+          "qty": 3
+        },
+        {
+          "item": "stone",
+          "qty": 2
+        }
+      ],
+      "station": "forge",
+      "unlock": "start"
+    },
+    {
+      "id": "craft_starter_greatsword",
+      "output": {
+        "item": "starter_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "wood",
+          "qty": 3
+        },
+        {
+          "item": "stone",
+          "qty": 2
+        }
+      ],
+      "station": "forge",
+      "unlock": "start"
+    },
+    {
+      "id": "craft_starter_daggers",
+      "output": {
+        "item": "starter_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "wood",
+          "qty": 3
+        },
+        {
+          "item": "stone",
+          "qty": 2
+        }
+      ],
+      "station": "forge",
+      "unlock": "start"
+    },
+    {
+      "id": "craft_starter_grimoire",
+      "output": {
+        "item": "starter_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "wood",
+          "qty": 3
+        },
+        {
+          "item": "stone",
+          "qty": 2
+        }
+      ],
+      "station": "forge",
+      "unlock": "start"
+    },
+    {
+      "id": "brew_minor_tonic",
+      "output": {
+        "item": "minor_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_armor",
+      "output": {
+        "item": "verdant_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 6
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "brew_verdant_tonic",
+      "output": {
+        "item": "verdant_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_sword",
+      "output": {
+        "item": "verdant_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_staff",
+      "output": {
+        "item": "verdant_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_bow",
+      "output": {
+        "item": "verdant_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_greatsword",
+      "output": {
+        "item": "verdant_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_daggers",
+      "output": {
+        "item": "verdant_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_verdant_grimoire",
+      "output": {
+        "item": "verdant_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant"
+    },
+    {
+      "id": "craft_ashen_armor",
+      "output": {
+        "item": "ashen_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 6
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "brew_ashen_tonic",
+      "output": {
+        "item": "ashen_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_ashen_sword",
+      "output": {
+        "item": "ashen_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_ashen_staff",
+      "output": {
+        "item": "ashen_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_ashen_bow",
+      "output": {
+        "item": "ashen_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_ashen_greatsword",
+      "output": {
+        "item": "ashen_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_ashen_daggers",
+      "output": {
+        "item": "ashen_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_ashen_grimoire",
+      "output": {
+        "item": "ashen_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen"
+    },
+    {
+      "id": "craft_frostveil_armor",
+      "output": {
+        "item": "frostveil_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 6
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "brew_frostveil_tonic",
+      "output": {
+        "item": "frostveil_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_frostveil_sword",
+      "output": {
+        "item": "frostveil_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_frostveil_staff",
+      "output": {
+        "item": "frostveil_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_frostveil_bow",
+      "output": {
+        "item": "frostveil_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_frostveil_greatsword",
+      "output": {
+        "item": "frostveil_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_frostveil_daggers",
+      "output": {
+        "item": "frostveil_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_frostveil_grimoire",
+      "output": {
+        "item": "frostveil_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil"
+    },
+    {
+      "id": "craft_stormreach_armor",
+      "output": {
+        "item": "stormreach_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 6
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "brew_stormreach_tonic",
+      "output": {
+        "item": "stormreach_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_stormreach_sword",
+      "output": {
+        "item": "stormreach_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_stormreach_staff",
+      "output": {
+        "item": "stormreach_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_stormreach_bow",
+      "output": {
+        "item": "stormreach_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_stormreach_greatsword",
+      "output": {
+        "item": "stormreach_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_stormreach_daggers",
+      "output": {
+        "item": "stormreach_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_stormreach_grimoire",
+      "output": {
+        "item": "stormreach_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach"
+    },
+    {
+      "id": "craft_hollow_armor",
+      "output": {
+        "item": "hollow_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 6
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "brew_hollow_tonic",
+      "output": {
+        "item": "hollow_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_hollow_sword",
+      "output": {
+        "item": "hollow_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_hollow_staff",
+      "output": {
+        "item": "hollow_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_hollow_bow",
+      "output": {
+        "item": "hollow_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_hollow_greatsword",
+      "output": {
+        "item": "hollow_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_hollow_daggers",
+      "output": {
+        "item": "hollow_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_hollow_grimoire",
+      "output": {
+        "item": "hollow_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "hollow_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_hollow"
+    },
+    {
+      "id": "craft_astral_armor",
+      "output": {
+        "item": "astral_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 6
+        },
+        {
+          "item": "astral_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "brew_astral_tonic",
+      "output": {
+        "item": "astral_tonic",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 2
+        },
+        {
+          "item": "water",
+          "qty": 1
+        }
+      ],
+      "station": "alchemy",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_astral_sword",
+      "output": {
+        "item": "astral_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "astral_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_astral_staff",
+      "output": {
+        "item": "astral_staff",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "astral_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_astral_bow",
+      "output": {
+        "item": "astral_bow",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "astral_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_astral_greatsword",
+      "output": {
+        "item": "astral_greatsword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "astral_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_astral_daggers",
+      "output": {
+        "item": "astral_daggers",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "astral_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_astral_grimoire",
+      "output": {
+        "item": "astral_grimoire",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "astral_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral"
+    }
+  ],
+  "biomes": [
+    {
+      "id": "verdant",
+      "name": "Verdant Meadows",
+      "element": "nature",
+      "rarity": "Uncommon",
+      "visual": "Rumput hijau, hutan hangat, sungai dan reruntuhan tertutup lumut.",
+      "unlock": "start",
+      "plant": {
+        "name": "Moonleaf",
+        "seed": "verdant_seed",
+        "output": "verdant_crop",
+        "growthSeconds": 45,
+        "harvestQty": 2,
+        "guaranteedSeedReturn": 1,
+        "bonusSeedChance": 0.25,
+        "growthStages": [
+          "seedling",
+          "growing",
+          "mature"
+        ],
+        "unlockPlot": "visit_verdant"
+      },
+      "gatherNode": {
+        "item": "verdant_ore",
+        "qty": 2,
+        "respawnSeconds": 25
+      },
+      "enemies": [
+        "verdant_mob1",
+        "verdant_mob2"
+      ],
+      "dungeon": {
+        "name": "Reruntuhan Akar",
+        "boss": "verdant_boss",
+        "rooms": 3,
+        "clearReward": {
+          "item": "verdant_ore",
+          "qty": 4
+        },
+        "exit": "sanctuary"
+      },
+      "nextBiome": "ashen"
+    },
+    {
+      "id": "ashen",
+      "name": "Ashen Highlands",
+      "element": "fire",
+      "rarity": "Rare",
+      "visual": "Tanah hitam, lava, batu merah dan hujan abu.",
+      "unlock": "verdant_seal",
+      "plant": {
+        "name": "Ember Bloom",
+        "seed": "ashen_seed",
+        "output": "ashen_crop",
+        "growthSeconds": 70,
+        "harvestQty": 3,
+        "guaranteedSeedReturn": 1,
+        "bonusSeedChance": 0.25,
+        "growthStages": [
+          "seedling",
+          "growing",
+          "mature"
+        ],
+        "unlockPlot": "visit_ashen"
+      },
+      "gatherNode": {
+        "item": "ashen_ore",
+        "qty": 2,
+        "respawnSeconds": 25
+      },
+      "enemies": [
+        "ashen_mob1",
+        "ashen_mob2"
+      ],
+      "dungeon": {
+        "name": "Katedral Magma",
+        "boss": "ashen_boss",
+        "rooms": 3,
+        "clearReward": {
+          "item": "ashen_ore",
+          "qty": 4
+        },
+        "exit": "sanctuary"
+      },
+      "nextBiome": "frostveil"
+    },
+    {
+      "id": "frostveil",
+      "name": "Frostveil Peaks",
+      "element": "ice",
+      "rarity": "Epic",
+      "visual": "Salju, danau beku, gua kristal dan angin putih.",
+      "unlock": "ashen_seal",
+      "plant": {
+        "name": "Frost Lily",
+        "seed": "frostveil_seed",
+        "output": "frostveil_crop",
+        "growthSeconds": 100,
+        "harvestQty": 3,
+        "guaranteedSeedReturn": 1,
+        "bonusSeedChance": 0.25,
+        "growthStages": [
+          "seedling",
+          "growing",
+          "mature"
+        ],
+        "unlockPlot": "visit_frostveil"
+      },
+      "gatherNode": {
+        "item": "frostveil_ore",
+        "qty": 2,
+        "respawnSeconds": 25
+      },
+      "enemies": [
+        "frostveil_mob1",
+        "frostveil_mob2"
+      ],
+      "dungeon": {
+        "name": "Makam Kristal",
+        "boss": "frostveil_boss",
+        "rooms": 3,
+        "clearReward": {
+          "item": "frostveil_ore",
+          "qty": 4
+        },
+        "exit": "sanctuary"
+      },
+      "nextBiome": "stormreach"
+    },
+    {
+      "id": "stormreach",
+      "name": "Stormreach Isles",
+      "element": "lightning",
+      "rarity": "Legendary",
+      "visual": "Pulau terapung, jembatan batu, awan dan kilatan petir.",
+      "unlock": "frostveil_seal",
+      "plant": {
+        "name": "Storm Orchid",
+        "seed": "stormreach_seed",
+        "output": "stormreach_crop",
+        "growthSeconds": 130,
+        "harvestQty": 4,
+        "guaranteedSeedReturn": 1,
+        "bonusSeedChance": 0.25,
+        "growthStages": [
+          "seedling",
+          "growing",
+          "mature"
+        ],
+        "unlockPlot": "visit_stormreach"
+      },
+      "gatherNode": {
+        "item": "stormreach_ore",
+        "qty": 2,
+        "respawnSeconds": 25
+      },
+      "enemies": [
+        "stormreach_mob1",
+        "stormreach_mob2"
+      ],
+      "dungeon": {
+        "name": "Menara Guntur",
+        "boss": "stormreach_boss",
+        "rooms": 3,
+        "clearReward": {
+          "item": "stormreach_ore",
+          "qty": 4
+        },
+        "exit": "sanctuary"
+      },
+      "nextBiome": "hollow"
+    },
+    {
+      "id": "hollow",
+      "name": "Hollow Wilds",
+      "element": "void",
+      "rarity": "Mythic",
+      "visual": "Hutan terkutuk, kabut ungu, akar raksasa dan portal rusak.",
+      "unlock": "stormreach_seal",
+      "plant": {
+        "name": "Void Blossom",
+        "seed": "hollow_seed",
+        "output": "hollow_crop",
+        "growthSeconds": 165,
+        "harvestQty": 4,
+        "guaranteedSeedReturn": 1,
+        "bonusSeedChance": 0.25,
+        "growthStages": [
+          "seedling",
+          "growing",
+          "mature"
+        ],
+        "unlockPlot": "visit_hollow"
+      },
+      "gatherNode": {
+        "item": "hollow_ore",
+        "qty": 2,
+        "respawnSeconds": 25
+      },
+      "enemies": [
+        "hollow_mob1",
+        "hollow_mob2"
+      ],
+      "dungeon": {
+        "name": "Kuil Hampa",
+        "boss": "hollow_boss",
+        "rooms": 3,
+        "clearReward": {
+          "item": "hollow_ore",
+          "qty": 4
+        },
+        "exit": "sanctuary"
+      },
+      "nextBiome": "astral"
+    },
+    {
+      "id": "astral",
+      "name": "Astral Dominion",
+      "element": "divine",
+      "rarity": "Divine",
+      "visual": "Kuil langit, awan emas, bintang dan batu melayang.",
+      "unlock": "hollow_seal",
+      "plant": {
+        "name": "Celestial Lotus",
+        "seed": "astral_seed",
+        "output": "astral_crop",
+        "growthSeconds": 210,
+        "harvestQty": 5,
+        "guaranteedSeedReturn": 1,
+        "bonusSeedChance": 0.25,
+        "growthStages": [
+          "seedling",
+          "growing",
+          "mature"
+        ],
+        "unlockPlot": "visit_astral"
+      },
+      "gatherNode": {
+        "item": "astral_ore",
+        "qty": 2,
+        "respawnSeconds": 25
+      },
+      "enemies": [
+        "astral_mob1",
+        "astral_mob2"
+      ],
+      "dungeon": {
+        "name": "Observatorium Abadi",
+        "boss": "astral_boss",
+        "rooms": 3,
+        "clearReward": {
+          "item": "astral_ore",
+          "qty": 4
+        },
+        "exit": "sanctuary"
+      },
+      "nextBiome": null
+    }
+  ],
+  "enemies": [
+    {
+      "id": "verdant_mob1",
+      "name": "Slime Lumut",
+      "biome": "verdant",
+      "role": "melee",
+      "hp": 35,
+      "damage": 5,
+      "behavior": "Mendekat, wind-up 0.7 detik, serang jarak dekat lalu jeda.",
+      "loot": [
+        {
+          "item": "verdant_ore",
+          "qty": 1,
+          "chance": 1
+        },
+        {
+          "item": "verdant_seed",
+          "qty": 1,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "verdant_mob2",
+      "name": "Serigala Briar",
+      "biome": "verdant",
+      "role": "ranged_or_brute",
+      "hp": 50,
+      "damage": 7,
+      "behavior": "Serangan terarah dengan telegraph; bergerak atau mundur sebelum menyerang lagi.",
+      "loot": [
+        {
+          "item": "verdant_ore",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "verdant_seed",
+          "qty": 1,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "verdant_boss",
+      "name": "Grove Warden",
+      "biome": "verdant",
+      "role": "boss",
+      "hp": 220,
+      "damage": 12,
+      "behavior": "Akar merambat, serangan banting dan zona duri.",
+      "phaseThresholds": [
+        0.65,
+        0.3
+      ],
+      "loot": [
+        {
+          "item": "verdant_seal",
+          "qty": 1,
+          "chance": 1,
+          "firstClearOnly": true
+        },
+        {
+          "item": "verdant_seed",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "verdant_ore",
+          "qty": 5,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "ashen_mob1",
+      "name": "Imp Bara",
+      "biome": "ashen",
+      "role": "melee",
+      "hp": 65,
+      "damage": 9,
+      "behavior": "Mendekat, wind-up 0.7 detik, serang jarak dekat lalu jeda.",
+      "loot": [
+        {
+          "item": "ashen_ore",
+          "qty": 1,
+          "chance": 1
+        },
+        {
+          "item": "ashen_seed",
+          "qty": 1,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "ashen_mob2",
+      "name": "Golem Abu",
+      "biome": "ashen",
+      "role": "ranged_or_brute",
+      "hp": 85,
+      "damage": 12,
+      "behavior": "Serangan terarah dengan telegraph; bergerak atau mundur sebelum menyerang lagi.",
+      "loot": [
+        {
+          "item": "ashen_ore",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "ashen_seed",
+          "qty": 1,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ashen_boss",
+      "name": "Flame Guardian",
+      "biome": "ashen",
+      "role": "boss",
+      "hp": 430,
+      "damage": 19,
+      "behavior": "Gelombang api, meteor bertanda dan lantai magma.",
+      "phaseThresholds": [
+        0.65,
+        0.3
+      ],
+      "loot": [
+        {
+          "item": "ashen_seal",
+          "qty": 1,
+          "chance": 1,
+          "firstClearOnly": true
+        },
+        {
+          "item": "ashen_seed",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "ashen_ore",
+          "qty": 5,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "frostveil_mob1",
+      "name": "Serigala Es",
+      "biome": "frostveil",
+      "role": "melee",
+      "hp": 105,
+      "damage": 14,
+      "behavior": "Mendekat, wind-up 0.7 detik, serang jarak dekat lalu jeda.",
+      "loot": [
+        {
+          "item": "frostveil_ore",
+          "qty": 1,
+          "chance": 1
+        },
+        {
+          "item": "frostveil_seed",
+          "qty": 1,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "frostveil_mob2",
+      "name": "Wraith Salju",
+      "biome": "frostveil",
+      "role": "ranged_or_brute",
+      "hp": 135,
+      "damage": 18,
+      "behavior": "Serangan terarah dengan telegraph; bergerak atau mundur sebelum menyerang lagi.",
+      "loot": [
+        {
+          "item": "frostveil_ore",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "frostveil_seed",
+          "qty": 1,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "frostveil_boss",
+      "name": "Glacier Sentinel",
+      "biome": "frostveil",
+      "role": "boss",
+      "hp": 750,
+      "damage": 27,
+      "behavior": "Dinding es, proyektil dan area beku yang dapat dihindari.",
+      "phaseThresholds": [
+        0.65,
+        0.3
+      ],
+      "loot": [
+        {
+          "item": "frostveil_seal",
+          "qty": 1,
+          "chance": 1,
+          "firstClearOnly": true
+        },
+        {
+          "item": "frostveil_seed",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "frostveil_ore",
+          "qty": 5,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "stormreach_mob1",
+      "name": "Sprite Petir",
+      "biome": "stormreach",
+      "role": "melee",
+      "hp": 160,
+      "damage": 20,
+      "behavior": "Mendekat, wind-up 0.7 detik, serang jarak dekat lalu jeda.",
+      "loot": [
+        {
+          "item": "stormreach_ore",
+          "qty": 1,
+          "chance": 1
+        },
+        {
+          "item": "stormreach_seed",
+          "qty": 1,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "stormreach_mob2",
+      "name": "Sentinel Angin",
+      "biome": "stormreach",
+      "role": "ranged_or_brute",
+      "hp": 200,
+      "damage": 25,
+      "behavior": "Serangan terarah dengan telegraph; bergerak atau mundur sebelum menyerang lagi.",
+      "loot": [
+        {
+          "item": "stormreach_ore",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "stormreach_seed",
+          "qty": 1,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "stormreach_boss",
+      "name": "Tempest Sovereign",
+      "biome": "stormreach",
+      "role": "boss",
+      "hp": 1150,
+      "damage": 37,
+      "behavior": "Petir berantai, tiang konduktor dan lompatan antar platform.",
+      "phaseThresholds": [
+        0.65,
+        0.3
+      ],
+      "loot": [
+        {
+          "item": "stormreach_seal",
+          "qty": 1,
+          "chance": 1,
+          "firstClearOnly": true
+        },
+        {
+          "item": "stormreach_seed",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "stormreach_ore",
+          "qty": 5,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "hollow_mob1",
+      "name": "Shade",
+      "biome": "hollow",
+      "role": "melee",
+      "hp": 240,
+      "damage": 27,
+      "behavior": "Mendekat, wind-up 0.7 detik, serang jarak dekat lalu jeda.",
+      "loot": [
+        {
+          "item": "hollow_ore",
+          "qty": 1,
+          "chance": 1
+        },
+        {
+          "item": "hollow_seed",
+          "qty": 1,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "hollow_mob2",
+      "name": "Briar Terinfeksi",
+      "biome": "hollow",
+      "role": "ranged_or_brute",
+      "hp": 290,
+      "damage": 33,
+      "behavior": "Serangan terarah dengan telegraph; bergerak atau mundur sebelum menyerang lagi.",
+      "loot": [
+        {
+          "item": "hollow_ore",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "hollow_seed",
+          "qty": 1,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "hollow_boss",
+      "name": "Hollow Monarch",
+      "biome": "hollow",
+      "role": "boss",
+      "hp": 1650,
+      "damage": 48,
+      "behavior": "Portal bayangan, tarikan gravitasi dan tiruan boss.",
+      "phaseThresholds": [
+        0.65,
+        0.3
+      ],
+      "loot": [
+        {
+          "item": "hollow_seal",
+          "qty": 1,
+          "chance": 1,
+          "firstClearOnly": true
+        },
+        {
+          "item": "hollow_seed",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 5,
+          "chance": 1
+        }
+      ]
+    },
+    {
+      "id": "astral_mob1",
+      "name": "Penjaga Astral",
+      "biome": "astral",
+      "role": "melee",
+      "hp": 330,
+      "damage": 35,
+      "behavior": "Mendekat, wind-up 0.7 detik, serang jarak dekat lalu jeda.",
+      "loot": [
+        {
+          "item": "astral_ore",
+          "qty": 1,
+          "chance": 1
+        },
+        {
+          "item": "astral_seed",
+          "qty": 1,
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "astral_mob2",
+      "name": "Seraph Golem",
+      "biome": "astral",
+      "role": "ranged_or_brute",
+      "hp": 410,
+      "damage": 43,
+      "behavior": "Serangan terarah dengan telegraph; bergerak atau mundur sebelum menyerang lagi.",
+      "loot": [
+        {
+          "item": "astral_ore",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "astral_seed",
+          "qty": 1,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "astral_boss",
+      "name": "Astral Architect",
+      "biome": "astral",
+      "role": "boss",
+      "hp": 2400,
+      "damage": 60,
+      "behavior": "Rune bercahaya, sinar terarah dan zona aman berpindah.",
+      "phaseThresholds": [
+        0.65,
+        0.3
+      ],
+      "loot": [
+        {
+          "item": "astral_seal",
+          "qty": 1,
+          "chance": 1,
+          "firstClearOnly": true
+        },
+        {
+          "item": "astral_seed",
+          "qty": 2,
+          "chance": 1
+        },
+        {
+          "item": "astral_ore",
+          "qty": 5,
+          "chance": 1
+        }
+      ]
+    }
+  ]
+}

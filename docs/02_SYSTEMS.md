@@ -1,6 +1,6 @@
 # Mekanik dan aturan runtime (draft)
 ## Avatar & equipment
-R15 default movement/respawn, avatar bebas; pilihan rambut, pakaian, armor dan kosmetik dapat disimpan. Weapon equip mengganti model di tangan dan moveset. Armor satu slot set di versi awal agar sederhana; tidak mengubah wajah pemain. Preview sebelum equip. Tidak ada pembelian avatar marketplace; gunakan penampilan pengguna atau customization yang tersedia gratis. Gear tidak hilang ketika mati. Nama item Inggris; deskripsi UI Indonesia.
+R15 default movement/respawn, avatar bebas; pilihan rambut, pakaian, armor dan kosmetik dapat disimpan. Weapon equip mengganti model di tangan dan moveset. Armor satu slot set di versi awal agar sederhana; tidak mengubah wajah pemain. Preview sebelum equip. Gunakan penampilan pengguna atau pilihan kustomisasi yang tersedia; tidak perlu integrasi marketplace avatar. Gear tidak hilang ketika mati. Nama item Inggris; deskripsi UI Indonesia.
 
 ## Inventory & crafting
 - Inventory memiliki tab All, Seeds, Materials, Weapons, Armor, Consumables, Keys; material stack max 99, potion 20, equipment satu unit. Storage overflow aman; tidak menghapus loot saat penuh. Tidak perlu limit berat pada awal.

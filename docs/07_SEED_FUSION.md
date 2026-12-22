@@ -1,9 +1,9 @@
-# Seed Fusion & Elemental Gear v0.3
+# Seed Fusion & Elemental Gear v0.4
 
 Dokumen ini menggantikan aturan v0.2. [catalog.json](../data/catalog.json) adalah sumber data otoritatif. Rarity menentukan tier kekuatan/kompleksitas visual; afinitas menentukan elemen, status, warna, bentuk gear dan playstyle. Biome menentukan gate progression/mineral, bukan elemen yang boleh ditanam.
 
 ## Matrix afinitas utama
-Tujuh afinitas setara pada setiap tier, dari Uncommon sampai Divine. Water berbeda dengan Ice. Element ID legacy `divine` ditampilkan sebagai Celestial (cahaya/bintang), bukan rarity Divine. Common gear latihan tanpa afinitas tetap seperti sebelumnya. Semua ID lama, aset lama dan 15 resep fusion lama dipertahankan. 2 varian ekstra per tier Uncommon–Legendary (strain elemen asal biome) tetap dapat ditanam/diracik; tidak memiliki power tambahan.
+Delapan afinitas setara pada setiap tier, dari Uncommon sampai Divine. Water berbeda dengan Ice. Element ID legacy `divine` ditampilkan sebagai Celestial (cahaya/bintang), bukan rarity Divine. Common gear latihan tanpa afinitas tetap seperti sebelumnya. Semua ID lama, aset lama dan 15 resep fusion lama dipertahankan. 2 varian ekstra per tier Uncommon–Legendary (strain elemen asal biome) tetap dapat ditanam/diracik; tidak memiliki power tambahan.
 
 | Afinitas | Uncommon | Rare | Epic | Legendary | Mythic | Divine |
 |---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Tujuh afinitas setara pada setiap tier, dari Uncommon sampai Divine. Water berbe
 | Lightning | Sparkgrass | Static Bloom | Thunderpetal | Voltbud | Storm Orchid | Heavenly Thunder |
 | Void | Shadebud | Duskbell | Riftvine | Eclipse Bloom | Void Blossom | Primordial Abyss |
 | Celestial | Glowseed | Dawnpetal | Astral Fern | Starcrown | Celestial Lotus | Genesis Heart |
+| Fusion | Mistbud | Coilbell | Surge Lily | Tempest Lotus | Chimera Bloom | Confluence Tree |
 
 ## Pertumbuhan dan material panen
 | Benih | Rarity | Afinitas | Material | Waktu | Panen terjamin | Visual |
@@ -68,17 +69,23 @@ Tujuh afinitas setara pada setiap tier, dari Uncommon sampai Divine. Water berbe
 | Eternal Winter Seed | Divine | Ice | Winter Aether | 240s | 5 material + 1 seed | Siluet sakral, animasi panen kosmik unik. Kristal es biru-putih, kabut dan salju. |
 | Heavenly Thunder Seed | Divine | Lightning | Thunder Aether | 240s | 5 material + 1 seed | Siluet sakral, animasi panen kosmik unik. Konduktor emas-biru, busur listrik. |
 | Primordial Abyss Seed | Divine | Void | Abyss Aether | 240s | 5 material + 1 seed | Siluet sakral, animasi panen kosmik unik. Kristal gelap, rune ungu dan gravitasi. |
+| Mistbud Seed | Uncommon | Fusion | Mist Bead | 45s | 2 material + 2 seed | Kuncup tembaga menahan setetes air bermuatan. |
+| Coilbell Seed | Rare | Fusion | Coil Thread | 70s | 3 material + 2 seed | Lonceng berembun dengan filamen panas di dalamnya. |
+| Surge Lily Seed | Epic | Fusion | Surge Glass | 100s | 3 material + 2 seed | Kelopak kaca membuka katup uap yang memercik biru. |
+| Tempest Lotus Seed | Legendary | Fusion | Tempest Prism | 130s | 4 material + 2 seed | Cincin uap berputar di sekeliling tiga putik menyala. |
+| Chimera Bloom Seed | Mythic | Fusion | Chimera Core | 180s | 4 material + 1 seed | Tiga mahkota berbagi satu inti berdenyut di tengah kabut. |
+| Confluence Tree Seed | Divine | Fusion | Confluence Aether | 240s | 5 material + 1 seed | Air mengalir naik menuju kanopi api yang dijahit petir emas. |
 
-Uncommon–Legendary mengembalikan dua benih; Mythic/Divine satu. Tidak ada RNG untuk reproduksi dasar. Enam model lama (Moonleaf, Ember Bloom, Frost Lily, Storm Orchid, Void Blossom, Celestial Lotus) tetap Mythic; jangan regenerate, downgrade, atau ubah ID/model. Water Mythic baru melengkapi tujuh afinitas. Growth timer server, hasil panen sekali, offline growth sesuai save, visual tier dibedakan, Reduce VFX tersedia.
+Uncommon–Legendary mengembalikan dua benih; Mythic/Divine satu. Tidak ada RNG untuk reproduksi dasar. Enam model lama (Moonleaf, Ember Bloom, Frost Lily, Storm Orchid, Void Blossom, Celestial Lotus) tetap Mythic; jangan regenerate, downgrade, atau ubah ID/model. Abyssal Lotus dan Chimera Bloom melengkapi delapan afinitas Mythic. Growth timer server, hasil panen sekali, offline growth sesuai save, visual tier dibedakan, Reduce VFX tersedia.
 
 ## Akses & progression
-- Semua tujuh primary Uncommon tersedia di starter grant satu kali sesuai `starterSeeds`; cache Verdant berisi semua Uncommon (termasuk varian lama) sekali per kunjungan pertama. Untuk save lama, beri satu primary yang belum dimiliki/ditanam/tercatat diperoleh sekali melalui migration flag. Jangan menghapus inventory, plots atau unlock lama.
+- Semua delapan primary Uncommon tersedia di starter grant satu kali sesuai `starterSeeds`; cache Verdant berisi semua Uncommon (termasuk varian lama) sekali per kunjungan pertama. Untuk save lama, beri satu primary yang belum dimiliki/ditanam/tercatat diperoleh sekali melalui migration flag. Jangan menghapus inventory, plots atau unlock lama.
 - Plot tier dibuka oleh kunjungan biome terkait, dapat menanam **semua** afinitas tier itu. Tidak perlu plot terpisah per elemen. Mineral biome bersifat penguat tier universal: Grove Resin, Cinder Ore, Glacier Shard, Thunder Alloy, Obsidian Echo, Starsteel. Mineral hanya menentukan tier, crop menentukan afinitas. Boss/portal tetap memakai segel lama.
 - Rare–Mythic: primary diperoleh melalui fusion afinitas yang sama; cache/loot lama tetap sebagai alternatif untuk strain asli. Tidak perlu beralih elemen untuk naik level. Fusion tidak membuka portal, tier tujuan tetap membutuhkan kunjungan.
-- Divine: 7 shrine reward (satu per afinitas), masing-masing misi tiga rune di Astral, dapat dilakukan sebelum final boss. Genesis Heart tetap hadiah Celestial dari Shrine of Genesis; enam shrine lainnya menggunakan encounter/ritual reusable, tidak perlu tujuh map terpisah. Tidak ada drop monster, jual, kombinasi masuk/keluar. Klaim satu kali per shrine, per seed stack 1, maksimal satu plot aktif per ID Divine. Panen 5 material + 1 benih pengganti. Recovery server jika klaim valid, seed/plot/transaksi in-flight tidak ada, bukan cara duplikasi. `specialSeedRewards[]` canonical; `specialSeedReward` alias Genesis lama, jangan klaim dua kali.
+- Divine: 8 shrine reward (satu per afinitas), masing-masing misi tiga rune di Astral, dapat dilakukan sebelum final boss. Genesis Heart tetap hadiah Celestial dari Shrine of Genesis; tujuh shrine lainnya menggunakan encounter/ritual reusable, tidak perlu delapan map terpisah. Tidak ada drop monster, jual, kombinasi masuk/keluar. Klaim satu kali per shrine, per seed stack 1, maksimal satu plot aktif per ID Divine. Panen 5 material + 1 benih pengganti. Recovery server jika klaim valid, seed/plot/transaksi in-flight tidak ada, bukan cara duplikasi. `specialSeedRewards[]` canonical; `specialSeedReward` alias Genesis lama, jangan klaim dua kali.
 
 ## Seed Forge — sistem deterministik
-Dua primary yang sama → primary elemen yang sama di tier berikut. Dua seed berbeda mengikuti 15 recipe hibrida lama, bukan kombinasi bebas: hanya bila terdaftar. Beberapa hibrida lama juga memakai dua varian identik Legendary. Urutan input bebas, output satu, tidak ada gold/RNG. Tidak ada fusion lintas tier, Mythic atau Divine sebagai input, Divine sebagai output. Semua 42 resep:
+Dua primary yang sama → primary elemen yang sama di tier berikut. Pasangan berbeda mengikuti resep terdaftar, termasuk empat jalur silang menuju Fusion. Beberapa hibrida lama juga memakai dua varian identik Legendary. Urutan input bebas, output satu, tidak ada gold/RNG. Tidak ada fusion lintas tier, Mythic atau Divine sebagai input, Divine sebagai output. Semua 50 resep:
 | Input | Output | Rarity | Unlock |
 |---|---|---|---|
 | 1 × Mossbud Seed + 1 × Thornbean Seed | Cinderbud Seed | Rare | Ashen Highlands |
@@ -123,6 +130,14 @@ Dua primary yang sama → primary elemen yang sama di tier berikut. Dua seed ber
 | 2 × Crown of Rime Seed | Frost Lily Seed | Mythic | Hollow Wilds |
 | 2 × Eclipse Bloom Seed | Void Blossom Seed | Mythic | Hollow Wilds |
 | 2 × Starcrown Seed | Celestial Lotus Seed | Mythic | Hollow Wilds |
+| 2 × Mistbud Seed | Coilbell Seed | Rare | Ashen Highlands |
+| 1 × Flarebud Seed + 1 × Dewdrop Seed | Coilbell Seed | Rare | Ashen Highlands |
+| 2 × Coilbell Seed | Surge Lily Seed | Epic | Frostveil Peaks |
+| 1 × Ripplebell Seed + 1 × Static Bloom Seed | Surge Lily Seed | Epic | Frostveil Peaks |
+| 2 × Surge Lily Seed | Tempest Lotus Seed | Legendary | Stormreach Isles |
+| 1 × Pyrelily Seed + 1 × Thunderpetal Seed | Tempest Lotus Seed | Legendary | Stormreach Isles |
+| 2 × Tempest Lotus Seed | Chimera Bloom Seed | Mythic | Hollow Wilds |
+| 1 × Tempest Lotus Seed + 1 × Voltbud Seed | Chimera Bloom Seed | Mythic | Hollow Wilds |
 
 Server validasi jarak, seed ID dan qty, recipe, gate, kapasitas, lalu atomic consume/grant. Preview output dan alasan gagal; jangan konsumsi jika invalid. Journal discovery disimpan. Prioritaskan test jalur primary dulu, lalu hibrida lama.
 
@@ -137,10 +152,14 @@ Tiap kombinasi tier × afinitas menyediakan enam weapon archetype (Sword, Staff,
 | Lightning | Shock | Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud; tidak rekursif. | Konduktor emas-biru, busur listrik |
 | Void | Rift | Menarik musuh biasa ke pusat efek; boss tidak tertarik. | Kristal gelap, rune ungu dan gravitasi |
 | Celestial | Radiance | Memulihkan 5% HP maksimum, cooldown internal 12 detik. | Cahaya bintang putih-emas dan rune kosmik |
+| Fusion | Overload | Skill menandai sasaran selama 4 detik. Serangan dasar Fusion berikutnya menghabiskan tanda dan menambah 25% damage dasar serangan itu. | Tembaga panas, uap toska dan busur listrik emas. |
 
 Status hanya dipicu skill sesuai aturan combat, tidak stacking/recursive; boss tahan hard CC. Tidak ada elemen "paling tinggi", kelemahan situasional boleh diuji tetapi tidak boleh mengunci progres pada satu elemen. Armor baseline defense/HP sama tiap rarity; beda rupa dahulu. Balance status melalui playtest, khususnya Radiance dan Soaked, bukan menambahkan angka tanpa uji.
 
 ## Runtime & implementasi
 - `plants[]`, `affinitySeedMatrix`, `affinities`, `seedFusion.recipes`, `biomes[].plants`, `starterSeeds`, `specialSeedRewards` canonical. `biomes[].plant` hanya primary lama untuk kompatibilitas. Jangan mengasumsikan satu plant/elemen per biome. Recipe output bisa punya lebih dari satu resep; lookup by recipe ID, bukan output ID. UI filter dua dimensi rarity dan affinity.
-- Semua nama/angka baru draft. Katalog besar adalah daftar rencana, bukan tugas generate 258 model sekarang. Implement prototype → validate → polish → expand, mulai 2 afinitas berbeda (Nature dan Fire atau Water) dengan satu weapon/armor dan tiga plot; lalu tambah template reusable lintas afinitas. Jangan hapus asset yang sudah jadi.
-- Acceptance: 7 afinitas × 6 tier, 50 plants, 42 fusion unik, tiap crop punya gear sesuai, tiap tier/archetype base stats setara, klaim 7 shrine tidak duplikat, Divine tidak masuk/keluar fusion, save/load dan gate aman. Uji di Studio sebelum klaim berfungsi.
+- Semua nama/angka baru draft. Katalog besar adalah daftar rencana, bukan tugas generate 294 model sekarang. Implement prototype → validate → polish → expand, mulai 2 afinitas berbeda (Nature dan Fire atau Water) dengan satu weapon/armor dan tiga plot; lalu tambah template reusable lintas afinitas. Jangan hapus asset yang sudah jadi.
+- Acceptance: 8 afinitas × 6 tier, 56 plants, 50 fusion unik, tiap crop punya gear sesuai, tiap tier/archetype base stats setara, klaim 8 shrine tidak duplikat, Divine tidak masuk/keluar fusion, save/load dan gate aman. Uji di Studio sebelum klaim berfungsi.
+
+
+Lihat [Fusion dan Overload](08_FUSION.md) untuk jalur silang, aturan combat dan daftar gear.

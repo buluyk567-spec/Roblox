@@ -26,5 +26,5 @@ Jangan mengorbankan keamanan aset pihak ketiga. Repo ini public: jangan upload c
 ## Update v0.2
 Pertahankan enam visual benih lama sebagai Mythic, ID tetap. Gunakan Seed Forge dan katalog baru, uji satu mekanik → validate → polish → expand. Jangan generate ulang aset lama atau memindahkan seluruh isi Studio tanpa inspeksi. Lihat docs/07_SEED_FUSION.md.
 
-## Update v0.3
-Seluruh tier punya tujuh afinitas. Gunakan template data-driven, jangan membuat 258 weapon model sekaligus. Pertahankan aset/ID lama dan uji dua afinitas yang berbeda pada tier sama sebelum expand; baca docs/07_SEED_FUSION.md.
+## Update v0.4
+Seluruh tier punya delapan afinitas. Gunakan template data-driven, jangan membuat 294 weapon model sekaligus. Pertahankan aset/ID lama dan uji dua afinitas yang berbeda pada tier sama sebelum expand; baca docs/07_SEED_FUSION.md.

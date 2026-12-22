@@ -1,8 +1,44 @@
-# Katalog Item Edenforge v0.3
+# Katalog Item Edenforge v0.4
 
 Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtest; lihat [Seed Fusion & Elemental Gear](07_SEED_FUSION.md). Afinitas terpisah dari rarity; semua model baru masih rencana.
 
 ## Senjata
+| Steamcut | Uncommon | Fusion | Bilah beralur uap dari Mist Bead dan Grove Resin. Crescent Slash memicu Overload. Damage 8, interval 0.8s, CD 6s. | Forge 4 × Mist Bead + 3 × Grove Resin |
+| Wisp Rod | Uncommon | Fusion | Tongkat berinti tiga cincin dari Mist Bead dan Grove Resin. Arcane Burst memicu Overload. Damage 7, interval 0.95s, CD 7s. | Forge 4 × Mist Bead + 3 × Grove Resin |
+| Vaporstring | Uncommon | Fusion | Busur bertali listrik dari Mist Bead dan Grove Resin. Piercing Shot memicu Overload. Damage 8, interval 1s, CD 8s. | Forge 4 × Mist Bead + 3 × Grove Resin |
+| Boiler Blade | Uncommon | Fusion | Pedang besar berpunggung katup dari Mist Bead dan Grove Resin. Earthbreaker memicu Overload. Damage 13, interval 1.65s, CD 10s. | Forge 4 × Mist Bead + 3 × Grove Resin |
+| Hiss Twins | Uncommon | Fusion | Belati kembar air dan api dari Mist Bead dan Grove Resin. Phantom Rush memicu Overload. Damage 5, interval 0.46s, CD 7s. | Forge 4 × Mist Bead + 3 × Grove Resin |
+| Mist Primer | Uncommon | Fusion | Buku bersirkuit segitiga dari Mist Bead dan Grove Resin. Sigil Field memicu Overload. Damage 6, interval 1.1s, CD 9s. | Forge 4 × Mist Bead + 3 × Grove Resin |
+| Coil Saber | Rare | Fusion | Bilah beralur uap dari Coil Thread dan Cinder Ore. Crescent Slash memicu Overload. Damage 13, interval 0.8s, CD 6s. | Forge 4 × Coil Thread + 3 × Cinder Ore |
+| Kettleheart | Rare | Fusion | Tongkat berinti tiga cincin dari Coil Thread dan Cinder Ore. Arcane Burst memicu Overload. Damage 11, interval 0.95s, CD 7s. | Forge 4 × Coil Thread + 3 × Cinder Ore |
+| Arcstring | Rare | Fusion | Busur bertali listrik dari Coil Thread dan Cinder Ore. Piercing Shot memicu Overload. Damage 12, interval 1s, CD 8s. | Forge 4 × Coil Thread + 3 × Cinder Ore |
+| Piston Edge | Rare | Fusion | Pedang besar berpunggung katup dari Coil Thread dan Cinder Ore. Earthbreaker memicu Overload. Damage 21, interval 1.65s, CD 10s. | Forge 4 × Coil Thread + 3 × Cinder Ore |
+| Spark Fangs | Rare | Fusion | Belati kembar air dan api dari Coil Thread dan Cinder Ore. Phantom Rush memicu Overload. Damage 8, interval 0.46s, CD 7s. | Forge 4 × Coil Thread + 3 × Cinder Ore |
+| Coil Codex | Rare | Fusion | Buku bersirkuit segitiga dari Coil Thread dan Cinder Ore. Sigil Field memicu Overload. Damage 10, interval 1.1s, CD 9s. | Forge 4 × Coil Thread + 3 × Cinder Ore |
+| Flashpoint | Epic | Fusion | Bilah beralur uap dari Surge Glass dan Glacier Shard. Crescent Slash memicu Overload. Damage 20, interval 0.8s, CD 6s. | Forge 4 × Surge Glass + 3 × Glacier Shard |
+| Geyser Spire | Epic | Fusion | Tongkat berinti tiga cincin dari Surge Glass dan Glacier Shard. Arcane Burst memicu Overload. Damage 17, interval 0.95s, CD 7s. | Forge 4 × Surge Glass + 3 × Glacier Shard |
+| Pressure Bow | Epic | Fusion | Busur bertali listrik dari Surge Glass dan Glacier Shard. Piercing Shot memicu Overload. Damage 19, interval 1s, CD 8s. | Forge 4 × Surge Glass + 3 × Glacier Shard |
+| Caldera Breaker | Epic | Fusion | Pedang besar berpunggung katup dari Surge Glass dan Glacier Shard. Earthbreaker memicu Overload. Damage 33, interval 1.65s, CD 10s. | Forge 4 × Surge Glass + 3 × Glacier Shard |
+| Pulse Twins | Epic | Fusion | Belati kembar air dan api dari Surge Glass dan Glacier Shard. Phantom Rush memicu Overload. Damage 12, interval 0.46s, CD 7s. | Forge 4 × Surge Glass + 3 × Glacier Shard |
+| Surge Atlas | Epic | Fusion | Buku bersirkuit segitiga dari Surge Glass dan Glacier Shard. Sigil Field memicu Overload. Damage 16, interval 1.1s, CD 9s. | Forge 4 × Surge Glass + 3 × Glacier Shard |
+| Storm Crucible | Legendary | Fusion | Bilah beralur uap dari Tempest Prism dan Thunder Alloy. Crescent Slash memicu Overload. Damage 30, interval 0.8s, CD 6s. | Forge 4 × Tempest Prism + 3 × Thunder Alloy |
+| Cloudburst | Legendary | Fusion | Tongkat berinti tiga cincin dari Tempest Prism dan Thunder Alloy. Arcane Burst memicu Overload. Damage 26, interval 0.95s, CD 7s. | Forge 4 × Tempest Prism + 3 × Thunder Alloy |
+| Thunderwake | Legendary | Fusion | Busur bertali listrik dari Tempest Prism dan Thunder Alloy. Piercing Shot memicu Overload. Damage 29, interval 1s, CD 8s. | Forge 4 × Tempest Prism + 3 × Thunder Alloy |
+| Cyclone Anvil | Legendary | Fusion | Pedang besar berpunggung katup dari Tempest Prism dan Thunder Alloy. Earthbreaker memicu Overload. Damage 50, interval 1.65s, CD 10s. | Forge 4 × Tempest Prism + 3 × Thunder Alloy |
+| Jetstream | Legendary | Fusion | Belati kembar air dan api dari Tempest Prism dan Thunder Alloy. Phantom Rush memicu Overload. Damage 17, interval 0.46s, CD 7s. | Forge 4 × Tempest Prism + 3 × Thunder Alloy |
+| Eye of the Storm | Legendary | Fusion | Buku bersirkuit segitiga dari Tempest Prism dan Thunder Alloy. Sigil Field memicu Overload. Damage 24, interval 1.1s, CD 9s. | Forge 4 × Tempest Prism + 3 × Thunder Alloy |
+| Chimera Fang | Mythic | Fusion | Bilah beralur uap dari Chimera Core dan Obsidian Echo. Crescent Slash memicu Overload. Damage 43, interval 0.8s, CD 6s. | Forge 4 × Chimera Core + 3 × Obsidian Echo |
+| Triune Scepter | Mythic | Fusion | Tongkat berinti tiga cincin dari Chimera Core dan Obsidian Echo. Arcane Burst memicu Overload. Damage 37, interval 0.95s, CD 7s. | Forge 4 × Chimera Core + 3 × Obsidian Echo |
+| Plasma Harp | Mythic | Fusion | Busur bertali listrik dari Chimera Core dan Obsidian Echo. Piercing Shot memicu Overload. Damage 41, interval 1s, CD 8s. | Forge 4 × Chimera Core + 3 × Obsidian Echo |
+| Reactor's Wrath | Mythic | Fusion | Pedang besar berpunggung katup dari Chimera Core dan Obsidian Echo. Earthbreaker memicu Overload. Damage 71, interval 1.65s, CD 10s. | Forge 4 × Chimera Core + 3 × Obsidian Echo |
+| Phase Shifters | Mythic | Fusion | Belati kembar air dan api dari Chimera Core dan Obsidian Echo. Phantom Rush memicu Overload. Damage 25, interval 0.46s, CD 7s. | Forge 4 × Chimera Core + 3 × Obsidian Echo |
+| Chimera Testament | Mythic | Fusion | Buku bersirkuit segitiga dari Chimera Core dan Obsidian Echo. Sigil Field memicu Overload. Damage 34, interval 1.1s, CD 9s. | Forge 4 × Chimera Core + 3 × Obsidian Echo |
+| Dawn of Three | Divine | Fusion | Bilah beralur uap dari Confluence Aether dan Starsteel. Crescent Slash memicu Overload. Damage 60, interval 0.8s, CD 6s. | Forge 4 × Confluence Aether + 3 × Starsteel |
+| Axis of Creation | Divine | Fusion | Tongkat berinti tiga cincin dari Confluence Aether dan Starsteel. Arcane Burst memicu Overload. Damage 51, interval 0.95s, CD 7s. | Forge 4 × Confluence Aether + 3 × Starsteel |
+| Horizon Thread | Divine | Fusion | Busur bertali listrik dari Confluence Aether dan Starsteel. Piercing Shot memicu Overload. Damage 57, interval 1s, CD 8s. | Forge 4 × Confluence Aether + 3 × Starsteel |
+| World Crucible | Divine | Fusion | Pedang besar berpunggung katup dari Confluence Aether dan Starsteel. Earthbreaker memicu Overload. Damage 99, interval 1.65s, CD 10s. | Forge 4 × Confluence Aether + 3 × Starsteel |
+| Binary Suns | Divine | Fusion | Belati kembar air dan api dari Confluence Aether dan Starsteel. Phantom Rush memicu Overload. Damage 35, interval 0.46s, CD 7s. | Forge 4 × Confluence Aether + 3 × Starsteel |
+| Genesis Circuit | Divine | Fusion | Buku bersirkuit segitiga dari Confluence Aether dan Starsteel. Sigil Field memicu Overload. Damage 48, interval 1.1s, CD 9s. | Forge 4 × Confluence Aether + 3 × Starsteel |
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
 |---|---|---|---|---|---|
@@ -266,6 +302,12 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | Primordial Abyss Grimoire | Divine | Void | Senjata Grimoire Void dari Abyss Aether dan Starsteel. Combat; Sigil Field, efek Rift. Damage 48; interval 1.1s; Sigil Field, CD 9s. | forge: 4 Abyss Aether + 3 Starsteel |
 
 ## Armor
+| Mistweave | Uncommon | Fusion | Pelat berlapis dengan tiga saluran energi dari Mist Bead dan Grove Resin. Menambah pertahanan dan HP maksimum. DEF +3, HP +10. | Forge 6 × Mist Bead + 4 × Grove Resin |
+| Coilguard | Rare | Fusion | Pelat berlapis dengan tiga saluran energi dari Coil Thread dan Cinder Ore. Menambah pertahanan dan HP maksimum. DEF +6, HP +20. | Forge 6 × Coil Thread + 4 × Cinder Ore |
+| Surgeplate | Epic | Fusion | Pelat berlapis dengan tiga saluran energi dari Surge Glass dan Glacier Shard. Menambah pertahanan dan HP maksimum. DEF +10, HP +35. | Forge 6 × Surge Glass + 4 × Glacier Shard |
+| Tempest Carapace | Legendary | Fusion | Pelat berlapis dengan tiga saluran energi dari Tempest Prism dan Thunder Alloy. Menambah pertahanan dan HP maksimum. DEF +15, HP +50. | Forge 6 × Tempest Prism + 4 × Thunder Alloy |
+| Chimera Exoshell | Mythic | Fusion | Pelat berlapis dengan tiga saluran energi dari Chimera Core dan Obsidian Echo. Menambah pertahanan dan HP maksimum. DEF +21, HP +70. | Forge 6 × Chimera Core + 4 × Obsidian Echo |
+| Confluence Raiment | Divine | Fusion | Pelat berlapis dengan tiga saluran energi dari Confluence Aether dan Starsteel. Menambah pertahanan dan HP maksimum. DEF +28, HP +95. | Forge 6 × Confluence Aether + 4 × Starsteel |
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
 |---|---|---|---|---|---|
@@ -313,6 +355,12 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | Primordial Abyss Regalia | Divine | Void | Set armor Void dari Abyss Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Abyss Aether + 4 Starsteel |
 
 ## Benih
+| Mistbud Seed | Uncommon | Fusion | Kuncup tembaga menahan setetes air bermuatan. Panen Mist Bead untuk gear Fusion Uncommon. 45s, 2 × Mist Bead + 2 benih. | Starter atau cache Verdant dan panen |
+| Coilbell Seed | Rare | Fusion | Lonceng berembun dengan filamen panas di dalamnya. Panen Coil Thread untuk gear Fusion Rare. 70s, 3 × Coil Thread + 2 benih. | Seed Forge, jalur Fusion atau silang dan panen |
+| Surge Lily Seed | Epic | Fusion | Kelopak kaca membuka katup uap yang memercik biru. Panen Surge Glass untuk gear Fusion Epic. 100s, 3 × Surge Glass + 2 benih. | Seed Forge, jalur Fusion atau silang dan panen |
+| Tempest Lotus Seed | Legendary | Fusion | Cincin uap berputar di sekeliling tiga putik menyala. Panen Tempest Prism untuk gear Fusion Legendary. 130s, 4 × Tempest Prism + 2 benih. | Seed Forge, jalur Fusion atau silang dan panen |
+| Chimera Bloom Seed | Mythic | Fusion | Tiga mahkota berbagi satu inti berdenyut di tengah kabut. Panen Chimera Core untuk gear Fusion Mythic. 180s, 4 × Chimera Core + 1 benih. | Seed Forge, jalur Fusion atau silang dan panen |
+| Confluence Tree Seed | Divine | Fusion | Air mengalir naik menuju kanopi api yang dijahit petir emas. Panen Confluence Aether untuk gear Fusion Divine. 240s, 5 × Confluence Aether + 1 benih. | Shrine of Confluence dan panen |
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
 |---|---|---|---|---|---|
@@ -368,6 +416,12 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | Primordial Abyss Seed | Divine | Void | Benih Primordial Abyss, flora Void kelas Divine. Tanam pada plot Divine untuk material Void. 240s; 5 Abyss Aether + 1 benih. | Shrine Void di Astral Dominion; klaim satu kali, panen |
 
 ## Material
+| Mist Bead | Uncommon | Fusion | Kondensat Mistbud yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Uncommon. | Panen Mistbud |
+| Coil Thread | Rare | Fusion | Kondensat Coilbell yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Rare. | Panen Coilbell |
+| Surge Glass | Epic | Fusion | Kondensat Surge Lily yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Epic. | Panen Surge Lily |
+| Tempest Prism | Legendary | Fusion | Kondensat Tempest Lotus yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Legendary. | Panen Tempest Lotus |
+| Chimera Core | Mythic | Fusion | Kondensat Chimera Bloom yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Mythic. | Panen Chimera Bloom |
+| Confluence Aether | Divine | Fusion | Kondensat Confluence Tree yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Divine. | Panen Confluence Tree |
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
 |---|---|---|---|---|---|

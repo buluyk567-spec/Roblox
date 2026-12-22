@@ -38,5 +38,7 @@ Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, origi
 
 Seed Forge: tampilkan "Kombinasi berhasil", "Jelajahi biome tujuan terlebih dahulu", "Kombinasi tidak tersedia", "Benih Divine tidak dapat dikombinasikan". Visual hierarchy serta panen mengikuti [07_SEED_FUSION.md](07_SEED_FUSION.md).
 
-## Afinitas v0.3
-Tampilkan label rarity dan ikon/label afinitas secara terpisah pada Garden, Inventory, Seed Forge dan Forge. Celestial adalah nama elemen ID divine, tidak selalu rarity Divine. Recipe list memakai recipe ID dan dapat menampilkan beberapa recipe per output. Shrine menampilkan 7 hadiah Divine dan status masing-masing. Tidak ada label bahwa Fire/Water/Nature dll eksklusif pada tier tertentu.
+## Afinitas v0.4
+Tampilkan label rarity dan ikon/label afinitas secara terpisah pada Garden, Inventory, Seed Forge dan Forge. Celestial adalah nama elemen ID divine, tidak selalu rarity Divine. Recipe list memakai recipe ID dan dapat menampilkan beberapa recipe per output. Shrine menampilkan 8 hadiah Divine dan status masing-masing. Tidak ada label bahwa Fire/Water/Nature dll eksklusif pada tier tertentu.
+
+Fusion memakai ikon tiga garis. Bedakan nama afinitas dari tombol Gabungkan Benih. Lihat [indikator Overload](08_FUSION.md).

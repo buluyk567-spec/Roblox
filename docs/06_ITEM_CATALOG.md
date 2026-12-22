@@ -2,7 +2,12 @@
 
 Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtest; lihat [Seed Fusion & Elemental Gear](07_SEED_FUSION.md). Afinitas terpisah dari rarity; semua model baru masih rencana.
 
+[Senjata](#senjata) · [Armor](#armor) · [Benih](#benih) · [Material](#material) · [Ramuan](#ramuan) · [Key Item](#key-item) · [Tool](#tool)
+
 ## Senjata
+
+| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
+|---|---|---|---|---|
 | Steamcut | Uncommon | Fusion | Bilah beralur uap dari Mist Bead dan Grove Resin. Crescent Slash memicu Overload. Damage 8, interval 0.8s, CD 6s. | Forge 4 × Mist Bead + 3 × Grove Resin |
 | Wisp Rod | Uncommon | Fusion | Tongkat berinti tiga cincin dari Mist Bead dan Grove Resin. Arcane Burst memicu Overload. Damage 7, interval 0.95s, CD 7s. | Forge 4 × Mist Bead + 3 × Grove Resin |
 | Vaporstring | Uncommon | Fusion | Busur bertali listrik dari Mist Bead dan Grove Resin. Piercing Shot memicu Overload. Damage 8, interval 1s, CD 8s. | Forge 4 × Mist Bead + 3 × Grove Resin |
@@ -39,9 +44,6 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | World Crucible | Divine | Fusion | Pedang besar berpunggung katup dari Confluence Aether dan Starsteel. Earthbreaker memicu Overload. Damage 99, interval 1.65s, CD 10s. | Forge 4 × Confluence Aether + 3 × Starsteel |
 | Binary Suns | Divine | Fusion | Belati kembar air dan api dari Confluence Aether dan Starsteel. Phantom Rush memicu Overload. Damage 35, interval 0.46s, CD 7s. | Forge 4 × Confluence Aether + 3 × Starsteel |
 | Genesis Circuit | Divine | Fusion | Buku bersirkuit segitiga dari Confluence Aether dan Starsteel. Sigil Field memicu Overload. Damage 48, interval 1.1s, CD 9s. | Forge 4 × Confluence Aether + 3 × Starsteel |
-
-| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
 | Training Sword | Common | — | Equipment latihan tanpa afinitas elemen. Tebasan jarak dekat seimbang. Serangan dasar dan Crescent Slash. Damage 5; interval 0.8s; Crescent Slash, CD 6s. | forge: 3 Timber + 2 Rough Stone |
 | Training Staff | Common | — | Equipment latihan tanpa afinitas elemen. Serangan sihir jarak jauh. Serangan dasar dan Arcane Burst. Damage 4; interval 0.95s; Arcane Burst, CD 7s. | forge: 3 Timber + 2 Rough Stone |
 | Training Bow | Common | — | Equipment latihan tanpa afinitas elemen. Serangan jarak jauh presisi. Serangan dasar dan Piercing Shot. Damage 5; interval 1s; Piercing Shot, CD 8s. | forge: 3 Timber + 2 Rough Stone |
@@ -302,15 +304,15 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | Primordial Abyss Grimoire | Divine | Void | Senjata Grimoire Void dari Abyss Aether dan Starsteel. Combat; Sigil Field, efek Rift. Damage 48; interval 1.1s; Sigil Field, CD 9s. | forge: 4 Abyss Aether + 3 Starsteel |
 
 ## Armor
+
+| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
+|---|---|---|---|---|
 | Mistweave | Uncommon | Fusion | Pelat berlapis dengan tiga saluran energi dari Mist Bead dan Grove Resin. Menambah pertahanan dan HP maksimum. DEF +3, HP +10. | Forge 6 × Mist Bead + 4 × Grove Resin |
 | Coilguard | Rare | Fusion | Pelat berlapis dengan tiga saluran energi dari Coil Thread dan Cinder Ore. Menambah pertahanan dan HP maksimum. DEF +6, HP +20. | Forge 6 × Coil Thread + 4 × Cinder Ore |
 | Surgeplate | Epic | Fusion | Pelat berlapis dengan tiga saluran energi dari Surge Glass dan Glacier Shard. Menambah pertahanan dan HP maksimum. DEF +10, HP +35. | Forge 6 × Surge Glass + 4 × Glacier Shard |
 | Tempest Carapace | Legendary | Fusion | Pelat berlapis dengan tiga saluran energi dari Tempest Prism dan Thunder Alloy. Menambah pertahanan dan HP maksimum. DEF +15, HP +50. | Forge 6 × Tempest Prism + 4 × Thunder Alloy |
 | Chimera Exoshell | Mythic | Fusion | Pelat berlapis dengan tiga saluran energi dari Chimera Core dan Obsidian Echo. Menambah pertahanan dan HP maksimum. DEF +21, HP +70. | Forge 6 × Chimera Core + 4 × Obsidian Echo |
 | Confluence Raiment | Divine | Fusion | Pelat berlapis dengan tiga saluran energi dari Confluence Aether dan Starsteel. Menambah pertahanan dan HP maksimum. DEF +28, HP +95. | Forge 6 × Confluence Aether + 4 × Starsteel |
-
-| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
 | Briarweave | Uncommon | Nature | Set armor berafinitas nature dengan detail visual khas biome. Pelat dan lapisan dari Moss Fiber, Briar Thorn, Ironfern Bark. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 2 Moss Fiber + 2 Briar Thorn + 2 Ironfern Bark + 4 Grove Resin; forge: 6 Moss Fiber + 4 Grove Resin |
 | Cinderhide | Rare | Fire | Set armor berafinitas fire dengan detail visual khas biome. Pelat dan lapisan dari Cinder Pollen, Ember Husk, Charcoal Tendril. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 2 Cinder Pollen + 2 Ember Husk + 2 Charcoal Tendril + 4 Cinder Ore; forge: 6 Cinder Pollen + 4 Cinder Ore |
 | Frostguard | Epic | Ice | Set armor berafinitas ice dengan detail visual khas biome. Pelat dan lapisan dari Rime Crystal, Snowglass Petal, Glacial Spine. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 2 Rime Crystal + 2 Snowglass Petal + 2 Glacial Spine + 4 Glacier Shard; forge: 6 Rime Crystal + 4 Glacier Shard |
@@ -355,15 +357,15 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | Primordial Abyss Regalia | Divine | Void | Set armor Void dari Abyss Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Abyss Aether + 4 Starsteel |
 
 ## Benih
+
+| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
+|---|---|---|---|---|
 | Mistbud Seed | Uncommon | Fusion | Kuncup tembaga menahan setetes air bermuatan. Panen Mist Bead untuk gear Fusion Uncommon. 45s, 2 × Mist Bead + 2 benih. | Starter atau cache Verdant dan panen |
 | Coilbell Seed | Rare | Fusion | Lonceng berembun dengan filamen panas di dalamnya. Panen Coil Thread untuk gear Fusion Rare. 70s, 3 × Coil Thread + 2 benih. | Seed Forge, jalur Fusion atau silang dan panen |
 | Surge Lily Seed | Epic | Fusion | Kelopak kaca membuka katup uap yang memercik biru. Panen Surge Glass untuk gear Fusion Epic. 100s, 3 × Surge Glass + 2 benih. | Seed Forge, jalur Fusion atau silang dan panen |
 | Tempest Lotus Seed | Legendary | Fusion | Cincin uap berputar di sekeliling tiga putik menyala. Panen Tempest Prism untuk gear Fusion Legendary. 130s, 4 × Tempest Prism + 2 benih. | Seed Forge, jalur Fusion atau silang dan panen |
 | Chimera Bloom Seed | Mythic | Fusion | Tiga mahkota berbagi satu inti berdenyut di tengah kabut. Panen Chimera Core untuk gear Fusion Mythic. 180s, 4 × Chimera Core + 1 benih. | Seed Forge, jalur Fusion atau silang dan panen |
 | Confluence Tree Seed | Divine | Fusion | Air mengalir naik menuju kanopi api yang dijahit petir emas. Panen Confluence Aether untuk gear Fusion Divine. 240s, 5 × Confluence Aether + 1 benih. | Shrine of Confluence dan panen |
-
-| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
 | Moonleaf Seed | Mythic | Nature | Benih Mythic Moonleaf, flora kuno yang menyimpan kekuatan nature. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s; 4 Daun Moonleaf + 1 benih. | Seed Fusion Legendary di Hollow Wilds; panen |
 | Ember Bloom Seed | Mythic | Fire | Benih Mythic Ember Bloom, flora kuno yang menyimpan kekuatan fire. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s; 4 Kelopak Ember + 1 benih. | Seed Fusion Legendary di Hollow Wilds; panen |
 | Frost Lily Seed | Mythic | Ice | Benih Mythic Frost Lily, flora kuno yang menyimpan kekuatan ice. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s; 4 Kristal Frost + 1 benih. | Seed Fusion Legendary di Hollow Wilds; panen |
@@ -416,15 +418,15 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 | Primordial Abyss Seed | Divine | Void | Benih Primordial Abyss, flora Void kelas Divine. Tanam pada plot Divine untuk material Void. 240s; 5 Abyss Aether + 1 benih. | Shrine Void di Astral Dominion; klaim satu kali, panen |
 
 ## Material
+
+| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
+|---|---|---|---|---|
 | Mist Bead | Uncommon | Fusion | Kondensat Mistbud yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Uncommon. | Panen Mistbud |
 | Coil Thread | Rare | Fusion | Kondensat Coilbell yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Rare. | Panen Coilbell |
 | Surge Glass | Epic | Fusion | Kondensat Surge Lily yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Epic. | Panen Surge Lily |
 | Tempest Prism | Legendary | Fusion | Kondensat Tempest Lotus yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Legendary. | Panen Tempest Lotus |
 | Chimera Core | Mythic | Fusion | Kondensat Chimera Bloom yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Mythic. | Panen Chimera Bloom |
 | Confluence Aether | Divine | Fusion | Kondensat Confluence Tree yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Divine. | Panen Confluence Tree |
-
-| Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
 | Timber | Common | — | Kayu kering yang mudah dibentuk. Crafting dasar. | Forage ranting di Verdant Meadows |
 | Rough Stone | Common | — | Batu kasar yang kokoh untuk perkakas awal. Crafting dasar. | Forage bebatuan di Verdant Meadows |
 | Spring Water | Common | — | Air bersih dari mata air sanctuary. Meracik potion. | Mata air sanctuary; tanpa biaya |
@@ -488,7 +490,7 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 ## Ramuan
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Minor Tonic | Common | — | Ramuan dari Mossbud dengan energi nature. Pulihkan 30 HP, cooldown potion 12 detik. | alchemy: 2 Moss Fiber + 1 Spring Water |
 | Briar Tonic | Uncommon | — | Ramuan dari Mossbud dengan energi nature. Pulihkan 40 HP; cooldown potion bersama 12 detik. | alchemy: 2 Moss Fiber + 1 Spring Water |
 | Ember Tonic | Rare | — | Ramuan dari Cinderbud dengan energi fire. Pulihkan 55 HP; cooldown potion bersama 12 detik. | alchemy: 2 Cinder Pollen + 1 Spring Water |
@@ -500,7 +502,7 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 ## Key Item
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Segel Tunas | Uncommon | — | Bukti kemenangan atas Grove Warden. Membuka portal wilayah berikutnya. | Drop terjamin pertama dari Grove Warden |
 | Segel Bara | Rare | — | Bukti kemenangan atas Flame Guardian. Membuka portal wilayah berikutnya. | Drop terjamin pertama dari Flame Guardian |
 | Segel Embun Beku | Epic | — | Bukti kemenangan atas Glacier Sentinel. Membuka portal wilayah berikutnya. | Drop terjamin pertama dari Glacier Sentinel |
@@ -511,5 +513,5 @@ Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtes
 ## Tool
 
 | Nama | Rarity | Afinitas | Deskripsi / fungsi | Resep atau sumber |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Field Kit | Common | — | Peralatan tangan untuk merawat tanah. Menanam dan memanen; tidak habis. | Starter |

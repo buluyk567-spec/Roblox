@@ -9,6 +9,7 @@ UI harus usable, bukan sekadar mockup. Fantasy UI: latar gelap semi transparan, 
 | Item detail | Icon, name, rarity, item type, description, use, source, stats, skill dan cooldown; perbandingan equipped gear |
 | Forge | Filter weapon/armor; daftar recipe, item preview, owned vs required, Craft, status unlock, compare |
 | Garden | Plot list, seed selector, growth stage, countdown, harvest action, yield |
+| Seed Forge | Dua slot benih, preview hasil, syarat biome, Recipe Journal, Combine, alasan gagal; Divine/Mythic tidak dapat dipilih |
 | Alchemy | Recipe potion, heal amount, ingredients, craft |
 | Wardrobe | Avatar preview, kosmetik yang dimiliki, equip, reset avatar default |
 | Portal | Biome cards, unlocked/locked, syarat segel, enter, return |
@@ -21,11 +22,11 @@ Common #9CA3AF; Uncommon #38B774; Rare #409EFF; Epic #A46BFF; Legendary #FFBA46;
 
 ## Contoh tooltip player-facing
 **Briarblade — Uncommon | Sword | Nature**
-"Senjata Sword yang ditempa dari Daun Moonleaf dan Grove Resin. Tebasan jarak dekat seimbang."
+"Senjata Sword yang ditempa dari Moss Fiber dan Grove Resin. Tebasan jarak dekat seimbang."
 Damage 8 • interval 0.8s • Crescent Slash (6 detik cooldown) • efek Rooted.
-Recipe: 4 Daun Moonleaf + 3 Grove Resin (Forge, unlock panen Verdant).
-**Ember Bloom Seed — Rare | Seed**
-"Benih Ember Bloom yang membawa afinitas fire." Tanam di plot Ashen. Waktu 70 detik; panen 3 Kelopak Ember + 1 benih terjamin.
+Recipe: 4 Moss Fiber + 3 Grove Resin (Forge, unlock panen Verdant).
+**Cinderbud Seed — Rare | Seed**
+"Benih Cinderbud yang membawa afinitas fire." Tanam di plot Ashen. Waktu 70 detik; panen 3 Cinder Pollen + 2 benih terjamin.
 **Segel Tunas — Uncommon | Key**
 "Bukti kemenangan atas Grove Warden." Membuka Ashen Highlands. Tidak habis saat digunakan.
 
@@ -33,4 +34,6 @@ Recipe: 4 Daun Moonleaf + 3 Grove Resin (Forge, unlock panen Verdant).
 "Material belum cukup"; "Benih berhasil ditanam"; "Siap dipanen"; "Item berhasil dibuat"; "Inventory penuh — hadiah dikirim ke storage"; "Segel diperlukan"; "Portal gagal dimuat — coba lagi"; "Progress sesi ini tidak disimpan" (hanya ketika save fallback).
 
 ## Weapon VFX guide
-Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, original/simple textures serta SFX yang punya izin. Efek tingkat tinggi: spawn ring saat charging, impact burst, audio cue, cleanup; telegraph tidak boleh tertutup. Gunakan schema element + rarity + weaponType agar weapon baru tidak perlu code VFX baru. Jangan membuat 42 senjata dengan enam script duplikat. Preview VFX di dummy dan uji camera shake/reduced mode. Visual palette berdasarkan data katalog. Hindari flashing berlebihan.
+Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, original/simple textures serta SFX yang punya izin. Efek tingkat tinggi: spawn ring saat charging, impact burst, audio cue, cleanup; telegraph tidak boleh tertutup. Gunakan schema element + rarity + weaponType agar weapon baru tidak perlu code VFX baru. Jangan membuat 47 senjata dengan enam script duplikat. Preview VFX di dummy dan uji camera shake/reduced mode. Visual palette berdasarkan data katalog. Hindari flashing berlebihan.
+
+Seed Forge: tampilkan "Kombinasi berhasil", "Jelajahi biome tujuan terlebih dahulu", "Kombinasi tidak tersedia", "Benih Divine tidak dapat dikombinasikan". Visual hierarchy serta panen mengikuti [07_SEED_FUSION.md](07_SEED_FUSION.md).

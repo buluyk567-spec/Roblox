@@ -1,7 +1,7 @@
 {
-  "version": "0.1-draft",
+  "version": "0.2",
   "language": "id-ID",
-  "notes": "Semua nama, waktu, damage, drop dan balance adalah rancangan awal untuk playtest. ID stabil; tidak ada Roblox asset ID palsu. Nama item Inggris, tooltip Indonesia.",
+  "notes": "Semua nama, waktu, damage, drop dan balance adalah rancangan awal untuk playtest. ID stabil; tidak ada Roblox asset ID palsu. Nama item Inggris, tooltip Indonesia. v0.2: plants adalah sumber otoritatif seed-to-harvest; biome.plant hanya primary kompatibilitas; biome.plants daftar ID. Enam seed lama naik Mythic tanpa mengganti ID/model. Semua stat baru masih draft.",
   "items": [
     {
       "id": "wood",
@@ -174,7 +174,7 @@
       "name": "Minor Tonic",
       "category": "consumable",
       "rarity": "Common",
-      "description": "Ramuan sederhana dengan aroma daun segar.",
+      "description": "Ramuan dari Mossbud dengan energi nature.",
       "use": "Pulihkan 30 HP, cooldown potion 12 detik.",
       "stack": 20,
       "source": "Alchemy"
@@ -183,21 +183,23 @@
       "id": "verdant_seed",
       "name": "Moonleaf Seed",
       "category": "seed",
-      "rarity": "Uncommon",
-      "description": "Benih Moonleaf yang membawa afinitas nature.",
-      "use": "Tanam pada plot yang telah terbuka.",
+      "rarity": "Mythic",
+      "description": "Benih Mythic Moonleaf, flora kuno yang menyimpan kekuatan nature.",
+      "use": "Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic.",
       "stack": 99,
-      "source": "Forage benih pertama di pintu masuk Verdant Meadows; musuh biasa; panen"
+      "source": "Seed Fusion Legendary di Hollow Wilds; panen",
+      "element": "nature"
     },
     {
       "id": "verdant_crop",
       "name": "Daun Moonleaf",
       "category": "material",
-      "rarity": "Uncommon",
-      "description": "Embun hijau yang berpendar di bawah cahaya bulan.",
-      "use": "Material inti crafting nature dan potion.",
+      "rarity": "Mythic",
+      "description": "Embun hijau yang berpendar di bawah cahaya bulan. Mengandung energi Mythic yang stabil untuk menempa relik.",
+      "use": "Material utama gear Mythic nature; ditempa bersama Obsidian Echo.",
       "stack": 99,
-      "source": "Panen Moonleaf"
+      "source": "Panen Moonleaf",
+      "element": "nature"
     },
     {
       "id": "verdant_ore",
@@ -225,20 +227,21 @@
       "name": "Briarweave",
       "category": "armor",
       "rarity": "Uncommon",
-      "description": "Set armor berafinitas nature dengan detail visual khas biome.",
+      "description": "Set armor berafinitas nature dengan detail visual khas biome. Pelat dan lapisan dari Moss Fiber, Briar Thorn, Ironfern Bark.",
       "use": "Menambah pertahanan dan HP maksimum.",
       "defense": 3,
       "maxHPBonus": 10,
       "stack": 1,
       "source": "Forge",
-      "visual": "Hijau zamrud, daun dan sulur."
+      "visual": "Hijau zamrud, daun dan sulur.",
+      "element": "nature"
     },
     {
       "id": "verdant_tonic",
       "name": "Briar Tonic",
       "category": "consumable",
       "rarity": "Uncommon",
-      "description": "Ramuan dari Moonleaf dengan energi nature.",
+      "description": "Ramuan dari Mossbud dengan energi nature.",
       "use": "Pulihkan 40 HP; cooldown potion bersama 12 detik.",
       "stack": 20,
       "heal": 40,
@@ -249,7 +252,7 @@
       "name": "Briarblade",
       "category": "weapon",
       "rarity": "Uncommon",
-      "description": "Senjata Sword yang ditempa dari Daun Moonleaf dan Grove Resin. Tebasan jarak dekat seimbang.",
+      "description": "Senjata Sword yang ditempa dari Moss Fiber dan Grove Resin. Tebasan jarak dekat seimbang.",
       "use": "Eksplorasi, combat dan skill Crescent Slash nature.",
       "stack": 1,
       "source": "Forge",
@@ -271,7 +274,7 @@
       "name": "Moonroot Staff",
       "category": "weapon",
       "rarity": "Uncommon",
-      "description": "Senjata Staff yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan sihir jarak jauh.",
+      "description": "Senjata Staff yang ditempa dari Moss Fiber dan Grove Resin. Serangan sihir jarak jauh.",
       "use": "Eksplorasi, combat dan skill Arcane Burst nature.",
       "stack": 1,
       "source": "Forge",
@@ -293,7 +296,7 @@
       "name": "Thornstring",
       "category": "weapon",
       "rarity": "Uncommon",
-      "description": "Senjata Bow yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan jarak jauh presisi.",
+      "description": "Senjata Bow yang ditempa dari Briar Thorn dan Grove Resin. Serangan jarak jauh presisi.",
       "use": "Eksplorasi, combat dan skill Piercing Shot nature.",
       "stack": 1,
       "source": "Forge",
@@ -315,7 +318,7 @@
       "name": "Oakbreaker",
       "category": "weapon",
       "rarity": "Uncommon",
-      "description": "Senjata Greatsword yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan berat dengan stagger.",
+      "description": "Senjata Greatsword yang ditempa dari Ironfern Bark dan Grove Resin. Serangan berat dengan stagger.",
       "use": "Eksplorasi, combat dan skill Earthbreaker nature.",
       "stack": 1,
       "source": "Forge",
@@ -337,7 +340,7 @@
       "name": "Fernfangs",
       "category": "weapon",
       "rarity": "Uncommon",
-      "description": "Senjata Twin Daggers yang ditempa dari Daun Moonleaf dan Grove Resin. Serangan cepat dan mobilitas.",
+      "description": "Senjata Twin Daggers yang ditempa dari Briar Thorn dan Grove Resin. Serangan cepat dan mobilitas.",
       "use": "Eksplorasi, combat dan skill Phantom Rush nature.",
       "stack": 1,
       "source": "Forge",
@@ -359,7 +362,7 @@
       "name": "Book of Sprouts",
       "category": "weapon",
       "rarity": "Uncommon",
-      "description": "Senjata Grimoire yang ditempa dari Daun Moonleaf dan Grove Resin. Sihir area dan serangan taktis.",
+      "description": "Senjata Grimoire yang ditempa dari Ironfern Bark dan Grove Resin. Sihir area dan serangan taktis.",
       "use": "Eksplorasi, combat dan skill Sigil Field nature.",
       "stack": 1,
       "source": "Forge",
@@ -380,21 +383,23 @@
       "id": "ashen_seed",
       "name": "Ember Bloom Seed",
       "category": "seed",
-      "rarity": "Rare",
-      "description": "Benih Ember Bloom yang membawa afinitas fire.",
-      "use": "Tanam pada plot yang telah terbuka.",
+      "rarity": "Mythic",
+      "description": "Benih Mythic Ember Bloom, flora kuno yang menyimpan kekuatan fire.",
+      "use": "Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic.",
       "stack": 99,
-      "source": "Forage benih pertama di pintu masuk Ashen Highlands; musuh biasa; panen"
+      "source": "Seed Fusion Legendary di Hollow Wilds; panen",
+      "element": "fire"
     },
     {
       "id": "ashen_crop",
       "name": "Kelopak Ember",
       "category": "material",
-      "rarity": "Rare",
-      "description": "Kelopak hangat yang menyimpan bara tanpa membakar tangan.",
-      "use": "Material inti crafting fire dan potion.",
+      "rarity": "Mythic",
+      "description": "Kelopak hangat yang menyimpan bara tanpa membakar tangan. Mengandung energi Mythic yang stabil untuk menempa relik.",
+      "use": "Material utama gear Mythic fire; ditempa bersama Obsidian Echo.",
       "stack": 99,
-      "source": "Panen Ember Bloom"
+      "source": "Panen Ember Bloom",
+      "element": "fire"
     },
     {
       "id": "ashen_ore",
@@ -422,20 +427,21 @@
       "name": "Cinderhide",
       "category": "armor",
       "rarity": "Rare",
-      "description": "Set armor berafinitas fire dengan detail visual khas biome.",
+      "description": "Set armor berafinitas fire dengan detail visual khas biome. Pelat dan lapisan dari Cinder Pollen, Ember Husk, Charcoal Tendril.",
       "use": "Menambah pertahanan dan HP maksimum.",
       "defense": 6,
       "maxHPBonus": 20,
       "stack": 1,
       "source": "Forge",
-      "visual": "Bara jingga, asap tipis dan tebasan merah."
+      "visual": "Bara jingga, asap tipis dan tebasan merah.",
+      "element": "fire"
     },
     {
       "id": "ashen_tonic",
       "name": "Ember Tonic",
       "category": "consumable",
       "rarity": "Rare",
-      "description": "Ramuan dari Ember Bloom dengan energi fire.",
+      "description": "Ramuan dari Cinderbud dengan energi fire.",
       "use": "Pulihkan 55 HP; cooldown potion bersama 12 detik.",
       "stack": 20,
       "heal": 55,
@@ -446,7 +452,7 @@
       "name": "Ember Blade",
       "category": "weapon",
       "rarity": "Rare",
-      "description": "Senjata Sword yang ditempa dari Kelopak Ember dan Cinder Ore. Tebasan jarak dekat seimbang.",
+      "description": "Senjata Sword yang ditempa dari Cinder Pollen dan Cinder Ore. Tebasan jarak dekat seimbang.",
       "use": "Eksplorasi, combat dan skill Crescent Slash fire.",
       "stack": 1,
       "source": "Forge",
@@ -468,7 +474,7 @@
       "name": "Cinderheart Staff",
       "category": "weapon",
       "rarity": "Rare",
-      "description": "Senjata Staff yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan sihir jarak jauh.",
+      "description": "Senjata Staff yang ditempa dari Cinder Pollen dan Cinder Ore. Serangan sihir jarak jauh.",
       "use": "Eksplorasi, combat dan skill Arcane Burst fire.",
       "stack": 1,
       "source": "Forge",
@@ -490,7 +496,7 @@
       "name": "Ashflight",
       "category": "weapon",
       "rarity": "Rare",
-      "description": "Senjata Bow yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan jarak jauh presisi.",
+      "description": "Senjata Bow yang ditempa dari Ember Husk dan Cinder Ore. Serangan jarak jauh presisi.",
       "use": "Eksplorasi, combat dan skill Piercing Shot fire.",
       "stack": 1,
       "source": "Forge",
@@ -512,7 +518,7 @@
       "name": "Magma Cleaver",
       "category": "weapon",
       "rarity": "Rare",
-      "description": "Senjata Greatsword yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan berat dengan stagger.",
+      "description": "Senjata Greatsword yang ditempa dari Charcoal Tendril dan Cinder Ore. Serangan berat dengan stagger.",
       "use": "Eksplorasi, combat dan skill Earthbreaker fire.",
       "stack": 1,
       "source": "Forge",
@@ -534,7 +540,7 @@
       "name": "Flarefangs",
       "category": "weapon",
       "rarity": "Rare",
-      "description": "Senjata Twin Daggers yang ditempa dari Kelopak Ember dan Cinder Ore. Serangan cepat dan mobilitas.",
+      "description": "Senjata Twin Daggers yang ditempa dari Ember Husk dan Cinder Ore. Serangan cepat dan mobilitas.",
       "use": "Eksplorasi, combat dan skill Phantom Rush fire.",
       "stack": 1,
       "source": "Forge",
@@ -556,7 +562,7 @@
       "name": "Codex of Embers",
       "category": "weapon",
       "rarity": "Rare",
-      "description": "Senjata Grimoire yang ditempa dari Kelopak Ember dan Cinder Ore. Sihir area dan serangan taktis.",
+      "description": "Senjata Grimoire yang ditempa dari Charcoal Tendril dan Cinder Ore. Sihir area dan serangan taktis.",
       "use": "Eksplorasi, combat dan skill Sigil Field fire.",
       "stack": 1,
       "source": "Forge",
@@ -577,21 +583,23 @@
       "id": "frostveil_seed",
       "name": "Frost Lily Seed",
       "category": "seed",
-      "rarity": "Epic",
-      "description": "Benih Frost Lily yang membawa afinitas ice.",
-      "use": "Tanam pada plot yang telah terbuka.",
+      "rarity": "Mythic",
+      "description": "Benih Mythic Frost Lily, flora kuno yang menyimpan kekuatan ice.",
+      "use": "Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic.",
       "stack": 99,
-      "source": "Forage benih pertama di pintu masuk Frostveil Peaks; musuh biasa; panen"
+      "source": "Seed Fusion Legendary di Hollow Wilds; panen",
+      "element": "ice"
     },
     {
       "id": "frostveil_crop",
       "name": "Kristal Frost",
       "category": "material",
-      "rarity": "Epic",
-      "description": "Kristal dingin yang tumbuh di antara kelopak biru pucat.",
-      "use": "Material inti crafting ice dan potion.",
+      "rarity": "Mythic",
+      "description": "Kristal dingin yang tumbuh di antara kelopak biru pucat. Mengandung energi Mythic yang stabil untuk menempa relik.",
+      "use": "Material utama gear Mythic ice; ditempa bersama Obsidian Echo.",
       "stack": 99,
-      "source": "Panen Frost Lily"
+      "source": "Panen Frost Lily",
+      "element": "ice"
     },
     {
       "id": "frostveil_ore",
@@ -619,20 +627,21 @@
       "name": "Frostguard",
       "category": "armor",
       "rarity": "Epic",
-      "description": "Set armor berafinitas ice dengan detail visual khas biome.",
+      "description": "Set armor berafinitas ice dengan detail visual khas biome. Pelat dan lapisan dari Rime Crystal, Snowglass Petal, Glacial Spine.",
       "use": "Menambah pertahanan dan HP maksimum.",
       "defense": 10,
       "maxHPBonus": 35,
       "stack": 1,
       "source": "Forge",
-      "visual": "Kristal es, kabut biru dan serpihan salju."
+      "visual": "Kristal es, kabut biru dan serpihan salju.",
+      "element": "ice"
     },
     {
       "id": "frostveil_tonic",
       "name": "Frost Tonic",
       "category": "consumable",
       "rarity": "Epic",
-      "description": "Ramuan dari Frost Lily dengan energi ice.",
+      "description": "Ramuan dari Rimebud dengan energi ice.",
       "use": "Pulihkan 70 HP; cooldown potion bersama 12 detik.",
       "stack": 20,
       "heal": 70,
@@ -643,7 +652,7 @@
       "name": "Glacier Edge",
       "category": "weapon",
       "rarity": "Epic",
-      "description": "Senjata Sword yang ditempa dari Kristal Frost dan Glacier Shard. Tebasan jarak dekat seimbang.",
+      "description": "Senjata Sword yang ditempa dari Rime Crystal dan Glacier Shard. Tebasan jarak dekat seimbang.",
       "use": "Eksplorasi, combat dan skill Crescent Slash ice.",
       "stack": 1,
       "source": "Forge",
@@ -665,7 +674,7 @@
       "name": "Frostspire",
       "category": "weapon",
       "rarity": "Epic",
-      "description": "Senjata Staff yang ditempa dari Kristal Frost dan Glacier Shard. Serangan sihir jarak jauh.",
+      "description": "Senjata Staff yang ditempa dari Rime Crystal dan Glacier Shard. Serangan sihir jarak jauh.",
       "use": "Eksplorasi, combat dan skill Arcane Burst ice.",
       "stack": 1,
       "source": "Forge",
@@ -687,7 +696,7 @@
       "name": "Winterstring",
       "category": "weapon",
       "rarity": "Epic",
-      "description": "Senjata Bow yang ditempa dari Kristal Frost dan Glacier Shard. Serangan jarak jauh presisi.",
+      "description": "Senjata Bow yang ditempa dari Snowglass Petal dan Glacier Shard. Serangan jarak jauh presisi.",
       "use": "Eksplorasi, combat dan skill Piercing Shot ice.",
       "stack": 1,
       "source": "Forge",
@@ -709,7 +718,7 @@
       "name": "Icefall",
       "category": "weapon",
       "rarity": "Epic",
-      "description": "Senjata Greatsword yang ditempa dari Kristal Frost dan Glacier Shard. Serangan berat dengan stagger.",
+      "description": "Senjata Greatsword yang ditempa dari Glacial Spine dan Glacier Shard. Serangan berat dengan stagger.",
       "use": "Eksplorasi, combat dan skill Earthbreaker ice.",
       "stack": 1,
       "source": "Forge",
@@ -731,7 +740,7 @@
       "name": "Snowshards",
       "category": "weapon",
       "rarity": "Epic",
-      "description": "Senjata Twin Daggers yang ditempa dari Kristal Frost dan Glacier Shard. Serangan cepat dan mobilitas.",
+      "description": "Senjata Twin Daggers yang ditempa dari Snowglass Petal dan Glacier Shard. Serangan cepat dan mobilitas.",
       "use": "Eksplorasi, combat dan skill Phantom Rush ice.",
       "stack": 1,
       "source": "Forge",
@@ -753,7 +762,7 @@
       "name": "Chronicle of Rime",
       "category": "weapon",
       "rarity": "Epic",
-      "description": "Senjata Grimoire yang ditempa dari Kristal Frost dan Glacier Shard. Sihir area dan serangan taktis.",
+      "description": "Senjata Grimoire yang ditempa dari Glacial Spine dan Glacier Shard. Sihir area dan serangan taktis.",
       "use": "Eksplorasi, combat dan skill Sigil Field ice.",
       "stack": 1,
       "source": "Forge",
@@ -774,21 +783,23 @@
       "id": "stormreach_seed",
       "name": "Storm Orchid Seed",
       "category": "seed",
-      "rarity": "Legendary",
-      "description": "Benih Storm Orchid yang membawa afinitas lightning.",
-      "use": "Tanam pada plot yang telah terbuka.",
+      "rarity": "Mythic",
+      "description": "Benih Mythic Storm Orchid, flora kuno yang menyimpan kekuatan lightning.",
+      "use": "Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic.",
       "stack": 99,
-      "source": "Forage benih pertama di pintu masuk Stormreach Isles; musuh biasa; panen"
+      "source": "Seed Fusion Legendary di Hollow Wilds; panen",
+      "element": "lightning"
     },
     {
       "id": "stormreach_crop",
       "name": "Esensi Storm",
       "category": "material",
-      "rarity": "Legendary",
-      "description": "Serbuk bermuatan listrik yang berkelap-kelip saat badai.",
-      "use": "Material inti crafting lightning dan potion.",
+      "rarity": "Mythic",
+      "description": "Serbuk bermuatan listrik yang berkelap-kelip saat badai. Mengandung energi Mythic yang stabil untuk menempa relik.",
+      "use": "Material utama gear Mythic lightning; ditempa bersama Obsidian Echo.",
       "stack": 99,
-      "source": "Panen Storm Orchid"
+      "source": "Panen Storm Orchid",
+      "element": "lightning"
     },
     {
       "id": "stormreach_ore",
@@ -816,20 +827,21 @@
       "name": "Stormmantle",
       "category": "armor",
       "rarity": "Legendary",
-      "description": "Set armor berafinitas lightning dengan detail visual khas biome.",
+      "description": "Set armor berafinitas lightning dengan detail visual khas biome. Pelat dan lapisan dari Volt Core, Thunder Filament, Skycoil Shard.",
       "use": "Menambah pertahanan dan HP maksimum.",
       "defense": 15,
       "maxHPBonus": 50,
       "stack": 1,
       "source": "Forge",
-      "visual": "Petir kuning-biru dan kilatan singkat."
+      "visual": "Petir kuning-biru dan kilatan singkat.",
+      "element": "lightning"
     },
     {
       "id": "stormreach_tonic",
       "name": "Storm Tonic",
       "category": "consumable",
       "rarity": "Legendary",
-      "description": "Ramuan dari Storm Orchid dengan energi lightning.",
+      "description": "Ramuan dari Voltbud dengan energi lightning.",
       "use": "Pulihkan 85 HP; cooldown potion bersama 12 detik.",
       "stack": 20,
       "heal": 85,
@@ -840,7 +852,7 @@
       "name": "Tempest Edge",
       "category": "weapon",
       "rarity": "Legendary",
-      "description": "Senjata Sword yang ditempa dari Esensi Storm dan Thunder Alloy. Tebasan jarak dekat seimbang.",
+      "description": "Senjata Sword yang ditempa dari Volt Core dan Thunder Alloy. Tebasan jarak dekat seimbang.",
       "use": "Eksplorasi, combat dan skill Crescent Slash lightning.",
       "stack": 1,
       "source": "Forge",
@@ -862,7 +874,7 @@
       "name": "Stormcaller",
       "category": "weapon",
       "rarity": "Legendary",
-      "description": "Senjata Staff yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan sihir jarak jauh.",
+      "description": "Senjata Staff yang ditempa dari Volt Core dan Thunder Alloy. Serangan sihir jarak jauh.",
       "use": "Eksplorasi, combat dan skill Arcane Burst lightning.",
       "stack": 1,
       "source": "Forge",
@@ -884,7 +896,7 @@
       "name": "Skybolt",
       "category": "weapon",
       "rarity": "Legendary",
-      "description": "Senjata Bow yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan jarak jauh presisi.",
+      "description": "Senjata Bow yang ditempa dari Thunder Filament dan Thunder Alloy. Serangan jarak jauh presisi.",
       "use": "Eksplorasi, combat dan skill Piercing Shot lightning.",
       "stack": 1,
       "source": "Forge",
@@ -906,7 +918,7 @@
       "name": "Thunderfall",
       "category": "weapon",
       "rarity": "Legendary",
-      "description": "Senjata Greatsword yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan berat dengan stagger.",
+      "description": "Senjata Greatsword yang ditempa dari Skycoil Shard dan Thunder Alloy. Serangan berat dengan stagger.",
       "use": "Eksplorasi, combat dan skill Earthbreaker lightning.",
       "stack": 1,
       "source": "Forge",
@@ -928,7 +940,7 @@
       "name": "Volt Twins",
       "category": "weapon",
       "rarity": "Legendary",
-      "description": "Senjata Twin Daggers yang ditempa dari Esensi Storm dan Thunder Alloy. Serangan cepat dan mobilitas.",
+      "description": "Senjata Twin Daggers yang ditempa dari Thunder Filament dan Thunder Alloy. Serangan cepat dan mobilitas.",
       "use": "Eksplorasi, combat dan skill Phantom Rush lightning.",
       "stack": 1,
       "source": "Forge",
@@ -950,7 +962,7 @@
       "name": "Scripture of Storms",
       "category": "weapon",
       "rarity": "Legendary",
-      "description": "Senjata Grimoire yang ditempa dari Esensi Storm dan Thunder Alloy. Sihir area dan serangan taktis.",
+      "description": "Senjata Grimoire yang ditempa dari Skycoil Shard dan Thunder Alloy. Sihir area dan serangan taktis.",
       "use": "Eksplorasi, combat dan skill Sigil Field lightning.",
       "stack": 1,
       "source": "Forge",
@@ -972,20 +984,22 @@
       "name": "Void Blossom Seed",
       "category": "seed",
       "rarity": "Mythic",
-      "description": "Benih Void Blossom yang membawa afinitas void.",
-      "use": "Tanam pada plot yang telah terbuka.",
+      "description": "Benih Mythic Void Blossom, flora kuno yang menyimpan kekuatan void.",
+      "use": "Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic.",
       "stack": 99,
-      "source": "Forage benih pertama di pintu masuk Hollow Wilds; musuh biasa; panen"
+      "source": "Seed Fusion Legendary di Hollow Wilds; panen; cache Hollow dan loot setempat",
+      "element": "void"
     },
     {
       "id": "hollow_crop",
       "name": "Fragmen Void",
       "category": "material",
       "rarity": "Mythic",
-      "description": "Inti bunga gelap yang membengkokkan cahaya di sekitarnya.",
-      "use": "Material inti crafting void dan potion.",
+      "description": "Inti bunga gelap yang membengkokkan cahaya di sekitarnya. Mengandung energi Mythic yang stabil untuk menempa relik.",
+      "use": "Material utama gear Mythic void; ditempa bersama Obsidian Echo.",
       "stack": 99,
-      "source": "Panen Void Blossom"
+      "source": "Panen Void Blossom",
+      "element": "void"
     },
     {
       "id": "hollow_ore",
@@ -1019,7 +1033,8 @@
       "maxHPBonus": 70,
       "stack": 1,
       "source": "Forge",
-      "visual": "Energi ungu gelap, portal dan distorsi semu."
+      "visual": "Kristal void mengambang, rune gravitasi dan portal ungu.",
+      "element": "void"
     },
     {
       "id": "hollow_tonic",
@@ -1052,7 +1067,7 @@
         "damageMultiplier": 1.75,
         "status": "Rift"
       },
-      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu.; rune gravitasi dan orbit fragmen."
     },
     {
       "id": "hollow_staff",
@@ -1074,7 +1089,7 @@
         "damageMultiplier": 1.75,
         "status": "Rift"
       },
-      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu.; rune gravitasi dan orbit fragmen."
     },
     {
       "id": "hollow_bow",
@@ -1096,7 +1111,7 @@
         "damageMultiplier": 1.75,
         "status": "Rift"
       },
-      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu.; rune gravitasi dan orbit fragmen."
     },
     {
       "id": "hollow_greatsword",
@@ -1118,7 +1133,7 @@
         "damageMultiplier": 1.75,
         "status": "Rift"
       },
-      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu.; rune gravitasi dan orbit fragmen."
     },
     {
       "id": "hollow_daggers",
@@ -1140,7 +1155,7 @@
         "damageMultiplier": 1.75,
         "status": "Rift"
       },
-      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu.; rune gravitasi dan orbit fragmen."
     },
     {
       "id": "hollow_grimoire",
@@ -1162,27 +1177,29 @@
         "damageMultiplier": 1.75,
         "status": "Rift"
       },
-      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu."
+      "vfx": "Aura khas, cast rune dan impact burst. Energi ungu gelap, portal dan distorsi semu.; rune gravitasi dan orbit fragmen."
     },
     {
       "id": "astral_seed",
       "name": "Celestial Lotus Seed",
       "category": "seed",
-      "rarity": "Divine",
-      "description": "Benih Celestial Lotus yang membawa afinitas divine.",
-      "use": "Tanam pada plot yang telah terbuka.",
+      "rarity": "Mythic",
+      "description": "Benih Mythic Celestial Lotus, flora kuno yang menyimpan kekuatan divine.",
+      "use": "Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic.",
       "stack": 99,
-      "source": "Forage benih pertama di pintu masuk Astral Dominion; musuh biasa; panen"
+      "source": "Seed Fusion Legendary di Hollow Wilds; panen",
+      "element": "divine"
     },
     {
       "id": "astral_crop",
       "name": "Inti Celestial",
       "category": "material",
-      "rarity": "Divine",
-      "description": "Inti lotus emas yang menyimpan cahaya bintang.",
-      "use": "Material inti crafting divine dan potion.",
+      "rarity": "Mythic",
+      "description": "Inti lotus emas yang menyimpan cahaya bintang. Mengandung energi Mythic yang stabil untuk menempa relik.",
+      "use": "Material utama gear Mythic divine; ditempa bersama Obsidian Echo.",
       "stack": 99,
-      "source": "Panen Celestial Lotus"
+      "source": "Panen Celestial Lotus",
+      "element": "divine"
     },
     {
       "id": "astral_ore",
@@ -1216,14 +1233,15 @@
       "maxHPBonus": 95,
       "stack": 1,
       "source": "Forge",
-      "visual": "Rune emas, bintang dan cahaya lembut."
+      "visual": "Rune emas, bintang dan cahaya lembut.",
+      "element": "divine"
     },
     {
       "id": "astral_tonic",
       "name": "Astral Tonic",
       "category": "consumable",
       "rarity": "Divine",
-      "description": "Ramuan dari Celestial Lotus dengan energi divine.",
+      "description": "Ramuan dari Genesis Heart dengan energi divine.",
       "use": "Pulihkan 120 HP; cooldown potion bersama 12 detik.",
       "stack": 20,
       "heal": 120,
@@ -1234,7 +1252,7 @@
       "name": "Dawn of Stars",
       "category": "weapon",
       "rarity": "Divine",
-      "description": "Senjata Sword yang ditempa dari Inti Celestial dan Starsteel. Tebasan jarak dekat seimbang.",
+      "description": "Senjata Sword yang ditempa dari Genesis Aether dan Starsteel. Tebasan jarak dekat seimbang.",
       "use": "Eksplorasi, combat dan skill Crescent Slash divine.",
       "stack": 1,
       "source": "Forge",
@@ -1256,7 +1274,7 @@
       "name": "Astral Scepter",
       "category": "weapon",
       "rarity": "Divine",
-      "description": "Senjata Staff yang ditempa dari Inti Celestial dan Starsteel. Serangan sihir jarak jauh.",
+      "description": "Senjata Staff yang ditempa dari Genesis Aether dan Starsteel. Serangan sihir jarak jauh.",
       "use": "Eksplorasi, combat dan skill Arcane Burst divine.",
       "stack": 1,
       "source": "Forge",
@@ -1278,7 +1296,7 @@
       "name": "Sunwoven Bow",
       "category": "weapon",
       "rarity": "Divine",
-      "description": "Senjata Bow yang ditempa dari Inti Celestial dan Starsteel. Serangan jarak jauh presisi.",
+      "description": "Senjata Bow yang ditempa dari Genesis Aether dan Starsteel. Serangan jarak jauh presisi.",
       "use": "Eksplorasi, combat dan skill Piercing Shot divine.",
       "stack": 1,
       "source": "Forge",
@@ -1300,7 +1318,7 @@
       "name": "Celestial Judgement",
       "category": "weapon",
       "rarity": "Divine",
-      "description": "Senjata Greatsword yang ditempa dari Inti Celestial dan Starsteel. Serangan berat dengan stagger.",
+      "description": "Senjata Greatsword yang ditempa dari Genesis Aether dan Starsteel. Serangan berat dengan stagger.",
       "use": "Eksplorasi, combat dan skill Earthbreaker divine.",
       "stack": 1,
       "source": "Forge",
@@ -1322,7 +1340,7 @@
       "name": "Starfall Twins",
       "category": "weapon",
       "rarity": "Divine",
-      "description": "Senjata Twin Daggers yang ditempa dari Inti Celestial dan Starsteel. Serangan cepat dan mobilitas.",
+      "description": "Senjata Twin Daggers yang ditempa dari Genesis Aether dan Starsteel. Serangan cepat dan mobilitas.",
       "use": "Eksplorasi, combat dan skill Phantom Rush divine.",
       "stack": 1,
       "source": "Forge",
@@ -1344,7 +1362,7 @@
       "name": "Atlas of Light",
       "category": "weapon",
       "rarity": "Divine",
-      "description": "Senjata Grimoire yang ditempa dari Inti Celestial dan Starsteel. Sihir area dan serangan taktis.",
+      "description": "Senjata Grimoire yang ditempa dari Genesis Aether dan Starsteel. Sihir area dan serangan taktis.",
       "use": "Eksplorasi, combat dan skill Sigil Field divine.",
       "stack": 1,
       "source": "Forge",
@@ -1360,6 +1378,472 @@
         "status": "Radiance"
       },
       "vfx": "Aura khas, cast rune dan impact burst. Rune emas, bintang dan cahaya lembut."
+    },
+    {
+      "id": "mossbud_seed",
+      "name": "Mossbud Seed",
+      "category": "seed",
+      "rarity": "Uncommon",
+      "element": "nature",
+      "description": "Benih Mossbud yang membawa afinitas nature.",
+      "use": "Tanam pada plot Uncommon untuk memperoleh material nature.",
+      "source": "Starter cache / forage Verdant; panen",
+      "stack": 99
+    },
+    {
+      "id": "mossbud_crop",
+      "name": "Moss Fiber",
+      "category": "material",
+      "rarity": "Uncommon",
+      "element": "nature",
+      "description": "Serat lumut lentur berwarna hijau.",
+      "use": "Material crafting equipment Uncommon berelemen nature.",
+      "source": "Panen Mossbud",
+      "stack": 99
+    },
+    {
+      "id": "thornbean_seed",
+      "name": "Thornbean Seed",
+      "category": "seed",
+      "rarity": "Uncommon",
+      "element": "nature",
+      "description": "Benih Thornbean yang membawa afinitas nature.",
+      "use": "Tanam pada plot Uncommon untuk memperoleh material nature.",
+      "source": "Starter cache / forage Verdant; panen",
+      "stack": 99
+    },
+    {
+      "id": "thornbean_crop",
+      "name": "Briar Thorn",
+      "category": "material",
+      "rarity": "Uncommon",
+      "element": "nature",
+      "description": "Duri padat dengan ujung hijau gelap.",
+      "use": "Material crafting equipment Uncommon berelemen nature.",
+      "source": "Panen Thornbean",
+      "stack": 99
+    },
+    {
+      "id": "ironfern_seed",
+      "name": "Ironfern Seed",
+      "category": "seed",
+      "rarity": "Uncommon",
+      "element": "nature",
+      "description": "Benih Ironfern yang membawa afinitas nature.",
+      "use": "Tanam pada plot Uncommon untuk memperoleh material nature.",
+      "source": "Starter cache / forage Verdant; panen",
+      "stack": 99
+    },
+    {
+      "id": "ironfern_crop",
+      "name": "Ironfern Bark",
+      "category": "material",
+      "rarity": "Uncommon",
+      "element": "nature",
+      "description": "Kulit pakis keras seperti kayu besi.",
+      "use": "Material crafting equipment Uncommon berelemen nature.",
+      "source": "Panen Ironfern",
+      "stack": 99
+    },
+    {
+      "id": "cinderbud_seed",
+      "name": "Cinderbud Seed",
+      "category": "seed",
+      "rarity": "Rare",
+      "element": "fire",
+      "description": "Benih Cinderbud yang membawa afinitas fire.",
+      "use": "Tanam pada plot Rare untuk memperoleh material fire.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "cinderbud_crop",
+      "name": "Cinder Pollen",
+      "category": "material",
+      "rarity": "Rare",
+      "element": "fire",
+      "description": "Serbuk bara yang hangat dan stabil.",
+      "use": "Material crafting equipment Rare berelemen fire.",
+      "source": "Panen Cinderbud",
+      "stack": 99
+    },
+    {
+      "id": "ashpepper_seed",
+      "name": "Ashpepper Seed",
+      "category": "seed",
+      "rarity": "Rare",
+      "element": "fire",
+      "description": "Benih Ashpepper yang membawa afinitas fire.",
+      "use": "Tanam pada plot Rare untuk memperoleh material fire.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "ashpepper_crop",
+      "name": "Ember Husk",
+      "category": "material",
+      "rarity": "Rare",
+      "element": "fire",
+      "description": "Kulit buah merah tahan panas.",
+      "use": "Material crafting equipment Rare berelemen fire.",
+      "source": "Panen Ashpepper",
+      "stack": 99
+    },
+    {
+      "id": "coalvine_seed",
+      "name": "Coalvine Seed",
+      "category": "seed",
+      "rarity": "Rare",
+      "element": "fire",
+      "description": "Benih Coalvine yang membawa afinitas fire.",
+      "use": "Tanam pada plot Rare untuk memperoleh material fire.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "coalvine_crop",
+      "name": "Charcoal Tendril",
+      "category": "material",
+      "rarity": "Rare",
+      "element": "fire",
+      "description": "Sulur karbon keras yang menyimpan panas.",
+      "use": "Material crafting equipment Rare berelemen fire.",
+      "source": "Panen Coalvine",
+      "stack": 99
+    },
+    {
+      "id": "rimebud_seed",
+      "name": "Rimebud Seed",
+      "category": "seed",
+      "rarity": "Epic",
+      "element": "ice",
+      "description": "Benih Rimebud yang membawa afinitas ice.",
+      "use": "Tanam pada plot Epic untuk memperoleh material ice.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "rimebud_crop",
+      "name": "Rime Crystal",
+      "category": "material",
+      "rarity": "Epic",
+      "element": "ice",
+      "description": "Kristal es jernih yang tidak mudah mencair.",
+      "use": "Material crafting equipment Epic berelemen ice.",
+      "source": "Panen Rimebud",
+      "stack": 99
+    },
+    {
+      "id": "snowbell_seed",
+      "name": "Snowbell Seed",
+      "category": "seed",
+      "rarity": "Epic",
+      "element": "ice",
+      "description": "Benih Snowbell yang membawa afinitas ice.",
+      "use": "Tanam pada plot Epic untuk memperoleh material ice.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "snowbell_crop",
+      "name": "Snowglass Petal",
+      "category": "material",
+      "rarity": "Epic",
+      "element": "ice",
+      "description": "Kelopak transparan seperti kaca es.",
+      "use": "Material crafting equipment Epic berelemen ice.",
+      "source": "Panen Snowbell",
+      "stack": 99
+    },
+    {
+      "id": "icethorn_seed",
+      "name": "Icethorn Seed",
+      "category": "seed",
+      "rarity": "Epic",
+      "element": "ice",
+      "description": "Benih Icethorn yang membawa afinitas ice.",
+      "use": "Tanam pada plot Epic untuk memperoleh material ice.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "icethorn_crop",
+      "name": "Glacial Spine",
+      "category": "material",
+      "rarity": "Epic",
+      "element": "ice",
+      "description": "Duri es keras untuk pelat dan bilah.",
+      "use": "Material crafting equipment Epic berelemen ice.",
+      "source": "Panen Icethorn",
+      "stack": 99
+    },
+    {
+      "id": "voltbud_seed",
+      "name": "Voltbud Seed",
+      "category": "seed",
+      "rarity": "Legendary",
+      "element": "lightning",
+      "description": "Benih Voltbud yang membawa afinitas lightning.",
+      "use": "Tanam pada plot Legendary untuk memperoleh material lightning.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "voltbud_crop",
+      "name": "Volt Core",
+      "category": "material",
+      "rarity": "Legendary",
+      "element": "lightning",
+      "description": "Inti kuning yang menyimpan muatan listrik.",
+      "use": "Material crafting equipment Legendary berelemen lightning.",
+      "source": "Panen Voltbud",
+      "stack": 99
+    },
+    {
+      "id": "thunderreed_seed",
+      "name": "Thunderreed Seed",
+      "category": "seed",
+      "rarity": "Legendary",
+      "element": "lightning",
+      "description": "Benih Thunderreed yang membawa afinitas lightning.",
+      "use": "Tanam pada plot Legendary untuk memperoleh material lightning.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "thunderreed_crop",
+      "name": "Thunder Filament",
+      "category": "material",
+      "rarity": "Legendary",
+      "element": "lightning",
+      "description": "Serat penghantar petir berwarna biru.",
+      "use": "Material crafting equipment Legendary berelemen lightning.",
+      "source": "Panen Thunderreed",
+      "stack": 99
+    },
+    {
+      "id": "skycoil_seed",
+      "name": "Skycoil Seed",
+      "category": "seed",
+      "rarity": "Legendary",
+      "element": "lightning",
+      "description": "Benih Skycoil yang membawa afinitas lightning.",
+      "use": "Tanam pada plot Legendary untuk memperoleh material lightning.",
+      "source": "Seed Fusion tier sebelumnya; forage awal untuk benih utama dan loot setempat tertentu; panen",
+      "stack": 99
+    },
+    {
+      "id": "skycoil_crop",
+      "name": "Skycoil Shard",
+      "category": "material",
+      "rarity": "Legendary",
+      "element": "lightning",
+      "description": "Kristal spiral yang menstabilkan energi badai.",
+      "use": "Material crafting equipment Legendary berelemen lightning.",
+      "source": "Panen Skycoil",
+      "stack": 99
+    },
+    {
+      "id": "verdant_mythic_sword",
+      "name": "Lunar Thornblade",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Pedang relik Mythic dari Daun Moonleaf dan Obsidian Echo. Sulur perak dan bulan sabit zamrud, denyut cahaya hijau.",
+      "use": "Combat; skill Lunar Thornblade — Awakening dengan efek Rooted.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "nature",
+      "damage": 43,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Lunar Thornblade — Awakening",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Akar memperlambat musuh 25% selama 2 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Rooted"
+      },
+      "vfx": "Sulur perak dan bulan sabit zamrud, denyut cahaya hijau."
+    },
+    {
+      "id": "verdant_mythic_armor",
+      "name": "Moonleaf Aegis",
+      "category": "armor",
+      "rarity": "Mythic",
+      "description": "Armor relik Mythic dari Daun Moonleaf dan Obsidian Echo.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 21,
+      "maxHPBonus": 70,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Sulur perak dan bulan sabit zamrud, denyut cahaya hijau.",
+      "element": "nature"
+    },
+    {
+      "id": "ashen_mythic_sword",
+      "name": "Inferno Sovereign",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Pedang relik Mythic dari Kelopak Ember dan Obsidian Echo. Bilah obsidian berurat magma, sayap bara saat cast.",
+      "use": "Combat; skill Inferno Sovereign — Awakening dengan efek Burn.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "fire",
+      "damage": 43,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Inferno Sovereign — Awakening",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Membakar target sebesar 10% damage dasar per detik selama 3 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Burn"
+      },
+      "vfx": "Bilah obsidian berurat magma, sayap bara saat cast."
+    },
+    {
+      "id": "ashen_mythic_armor",
+      "name": "Phoenix Mantle",
+      "category": "armor",
+      "rarity": "Mythic",
+      "description": "Armor relik Mythic dari Kelopak Ember dan Obsidian Echo.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 21,
+      "maxHPBonus": 70,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Bilah obsidian berurat magma, sayap bara saat cast.",
+      "element": "fire"
+    },
+    {
+      "id": "frostveil_mythic_sword",
+      "name": "Absolute Zero",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Pedang relik Mythic dari Kristal Frost dan Obsidian Echo. Bilah kristal es berlapis, rune biru dan pecahan salju saat impact.",
+      "use": "Combat; skill Absolute Zero — Awakening dengan efek Chill.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "ice",
+      "damage": 43,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Absolute Zero — Awakening",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Memperlambat target 35% selama 3 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Chill"
+      },
+      "vfx": "Bilah kristal es berlapis, rune biru dan pecahan salju saat impact."
+    },
+    {
+      "id": "frostveil_mythic_armor",
+      "name": "Glacial Crownplate",
+      "category": "armor",
+      "rarity": "Mythic",
+      "description": "Armor relik Mythic dari Kristal Frost dan Obsidian Echo.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 21,
+      "maxHPBonus": 70,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Bilah kristal es berlapis, rune biru dan pecahan salju saat impact.",
+      "element": "ice"
+    },
+    {
+      "id": "stormreach_mythic_sword",
+      "name": "Heavenrend",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Pedang relik Mythic dari Esensi Storm dan Obsidian Echo. Bilah konduktor biru-emas dengan petir bercabang.",
+      "use": "Combat; skill Heavenrend — Awakening dengan efek Shock.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "lightning",
+      "damage": 43,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Heavenrend — Awakening",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Memantulkan 35% damage ke satu musuh tambahan dalam radius 10 stud.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Shock"
+      },
+      "vfx": "Bilah konduktor biru-emas dengan petir bercabang."
+    },
+    {
+      "id": "stormreach_mythic_armor",
+      "name": "Maelstrom Regalia",
+      "category": "armor",
+      "rarity": "Mythic",
+      "description": "Armor relik Mythic dari Esensi Storm dan Obsidian Echo.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 21,
+      "maxHPBonus": 70,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Bilah konduktor biru-emas dengan petir bercabang.",
+      "element": "lightning"
+    },
+    {
+      "id": "astral_mythic_sword",
+      "name": "Starlit Oath",
+      "category": "weapon",
+      "rarity": "Mythic",
+      "description": "Pedang relik Mythic dari Inti Celestial dan Obsidian Echo. Bilah cahaya bintang putih-ungu, konstelasi dan lingkaran orbit.",
+      "use": "Combat; skill Starlit Oath — Awakening dengan efek Radiance.",
+      "stack": 1,
+      "source": "Forge",
+      "weaponType": "sword",
+      "element": "divine",
+      "damage": 43,
+      "attackIntervalSec": 0.8,
+      "skill": {
+        "name": "Starlit Oath — Awakening",
+        "description": "Tebasan energi berbentuk sabit yang melukai musuh di depan. Memulihkan diri sebesar 5% HP maksimum, cooldown internal 12 detik.",
+        "cooldownSec": 6,
+        "damageMultiplier": 1.75,
+        "status": "Radiance"
+      },
+      "vfx": "Bilah cahaya bintang putih-ungu, konstelasi dan lingkaran orbit."
+    },
+    {
+      "id": "astral_mythic_armor",
+      "name": "Celestial Vestment",
+      "category": "armor",
+      "rarity": "Mythic",
+      "description": "Armor relik Mythic dari Inti Celestial dan Obsidian Echo.",
+      "use": "Menambah pertahanan dan HP maksimum.",
+      "defense": 21,
+      "maxHPBonus": 70,
+      "stack": 1,
+      "source": "Forge",
+      "visual": "Bilah cahaya bintang putih-ungu, konstelasi dan lingkaran orbit.",
+      "element": "divine"
+    },
+    {
+      "id": "genesis_seed",
+      "name": "Genesis Heart Seed",
+      "category": "seed",
+      "rarity": "Divine",
+      "element": "divine",
+      "description": "Benih primordial yang menyimpan cahaya penciptaan. Tidak dapat dikombinasikan.",
+      "use": "Tanam pada plot Divine untuk memperoleh material divine.",
+      "source": "Hadiah satu kali dari ritual Shrine of Genesis di Astral Dominion, sebelum boss akhir; panen mengembalikan benih.",
+      "stack": 1
+    },
+    {
+      "id": "genesis_crop",
+      "name": "Genesis Aether",
+      "category": "material",
+      "rarity": "Divine",
+      "element": "divine",
+      "description": "Inti energi penciptaan berbentuk kristal putih-emas dengan denyut cahaya lembut.",
+      "use": "Material crafting equipment Divine berelemen divine.",
+      "source": "Panen Genesis Heart",
+      "stack": 99
     }
   ],
   "recipes": [
@@ -1485,7 +1969,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "mossbud_crop",
           "qty": 2
         },
         {
@@ -1504,8 +1988,16 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
-          "qty": 6
+          "item": "mossbud_crop",
+          "qty": 2
+        },
+        {
+          "item": "thornbean_crop",
+          "qty": 2
+        },
+        {
+          "item": "ironfern_crop",
+          "qty": 2
         },
         {
           "item": "verdant_ore",
@@ -1523,7 +2015,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "mossbud_crop",
           "qty": 2
         },
         {
@@ -1542,7 +2034,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "mossbud_crop",
           "qty": 4
         },
         {
@@ -1561,7 +2053,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "mossbud_crop",
           "qty": 4
         },
         {
@@ -1580,7 +2072,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "thornbean_crop",
           "qty": 4
         },
         {
@@ -1599,7 +2091,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "ironfern_crop",
           "qty": 4
         },
         {
@@ -1618,7 +2110,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "thornbean_crop",
           "qty": 4
         },
         {
@@ -1637,7 +2129,7 @@
       },
       "materials": [
         {
-          "item": "verdant_crop",
+          "item": "ironfern_crop",
           "qty": 4
         },
         {
@@ -1656,8 +2148,16 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
-          "qty": 6
+          "item": "cinderbud_crop",
+          "qty": 2
+        },
+        {
+          "item": "ashpepper_crop",
+          "qty": 2
+        },
+        {
+          "item": "coalvine_crop",
+          "qty": 2
         },
         {
           "item": "ashen_ore",
@@ -1675,7 +2175,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "cinderbud_crop",
           "qty": 2
         },
         {
@@ -1694,7 +2194,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "cinderbud_crop",
           "qty": 4
         },
         {
@@ -1713,7 +2213,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "cinderbud_crop",
           "qty": 4
         },
         {
@@ -1732,7 +2232,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "ashpepper_crop",
           "qty": 4
         },
         {
@@ -1751,7 +2251,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "coalvine_crop",
           "qty": 4
         },
         {
@@ -1770,7 +2270,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "ashpepper_crop",
           "qty": 4
         },
         {
@@ -1789,7 +2289,7 @@
       },
       "materials": [
         {
-          "item": "ashen_crop",
+          "item": "coalvine_crop",
           "qty": 4
         },
         {
@@ -1808,8 +2308,16 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
-          "qty": 6
+          "item": "rimebud_crop",
+          "qty": 2
+        },
+        {
+          "item": "snowbell_crop",
+          "qty": 2
+        },
+        {
+          "item": "icethorn_crop",
+          "qty": 2
         },
         {
           "item": "frostveil_ore",
@@ -1827,7 +2335,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "rimebud_crop",
           "qty": 2
         },
         {
@@ -1846,7 +2354,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "rimebud_crop",
           "qty": 4
         },
         {
@@ -1865,7 +2373,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "rimebud_crop",
           "qty": 4
         },
         {
@@ -1884,7 +2392,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "snowbell_crop",
           "qty": 4
         },
         {
@@ -1903,7 +2411,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "icethorn_crop",
           "qty": 4
         },
         {
@@ -1922,7 +2430,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "snowbell_crop",
           "qty": 4
         },
         {
@@ -1941,7 +2449,7 @@
       },
       "materials": [
         {
-          "item": "frostveil_crop",
+          "item": "icethorn_crop",
           "qty": 4
         },
         {
@@ -1960,8 +2468,16 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
-          "qty": 6
+          "item": "voltbud_crop",
+          "qty": 2
+        },
+        {
+          "item": "thunderreed_crop",
+          "qty": 2
+        },
+        {
+          "item": "skycoil_crop",
+          "qty": 2
         },
         {
           "item": "stormreach_ore",
@@ -1979,7 +2495,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "voltbud_crop",
           "qty": 2
         },
         {
@@ -1998,7 +2514,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "voltbud_crop",
           "qty": 4
         },
         {
@@ -2017,7 +2533,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "voltbud_crop",
           "qty": 4
         },
         {
@@ -2036,7 +2552,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "thunderreed_crop",
           "qty": 4
         },
         {
@@ -2055,7 +2571,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "skycoil_crop",
           "qty": 4
         },
         {
@@ -2074,7 +2590,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "thunderreed_crop",
           "qty": 4
         },
         {
@@ -2093,7 +2609,7 @@
       },
       "materials": [
         {
-          "item": "stormreach_crop",
+          "item": "skycoil_crop",
           "qty": 4
         },
         {
@@ -2264,7 +2780,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 6
         },
         {
@@ -2283,7 +2799,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 2
         },
         {
@@ -2302,7 +2818,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 4
         },
         {
@@ -2321,7 +2837,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 4
         },
         {
@@ -2340,7 +2856,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 4
         },
         {
@@ -2359,7 +2875,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 4
         },
         {
@@ -2378,7 +2894,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 4
         },
         {
@@ -2397,7 +2913,7 @@
       },
       "materials": [
         {
-          "item": "astral_crop",
+          "item": "genesis_crop",
           "qty": 4
         },
         {
@@ -2407,6 +2923,196 @@
       ],
       "station": "forge",
       "unlock": "harvest_astral"
+    },
+    {
+      "id": "craft_verdant_mythic_sword",
+      "output": {
+        "item": "verdant_mythic_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant_seed"
+    },
+    {
+      "id": "craft_verdant_mythic_armor",
+      "output": {
+        "item": "verdant_mythic_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "verdant_crop",
+          "qty": 6
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_verdant_seed"
+    },
+    {
+      "id": "craft_ashen_mythic_sword",
+      "output": {
+        "item": "ashen_mythic_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen_seed"
+    },
+    {
+      "id": "craft_ashen_mythic_armor",
+      "output": {
+        "item": "ashen_mythic_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "ashen_crop",
+          "qty": 6
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_ashen_seed"
+    },
+    {
+      "id": "craft_frostveil_mythic_sword",
+      "output": {
+        "item": "frostveil_mythic_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil_seed"
+    },
+    {
+      "id": "craft_frostveil_mythic_armor",
+      "output": {
+        "item": "frostveil_mythic_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "frostveil_crop",
+          "qty": 6
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_frostveil_seed"
+    },
+    {
+      "id": "craft_stormreach_mythic_sword",
+      "output": {
+        "item": "stormreach_mythic_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach_seed"
+    },
+    {
+      "id": "craft_stormreach_mythic_armor",
+      "output": {
+        "item": "stormreach_mythic_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "stormreach_crop",
+          "qty": 6
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_stormreach_seed"
+    },
+    {
+      "id": "craft_astral_mythic_sword",
+      "output": {
+        "item": "astral_mythic_sword",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 4
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 3
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral_seed"
+    },
+    {
+      "id": "craft_astral_mythic_armor",
+      "output": {
+        "item": "astral_mythic_armor",
+        "qty": 1
+      },
+      "materials": [
+        {
+          "item": "astral_crop",
+          "qty": 6
+        },
+        {
+          "item": "hollow_ore",
+          "qty": 4
+        }
+      ],
+      "station": "forge",
+      "unlock": "harvest_astral_seed"
     }
   ],
   "biomes": [
@@ -2418,19 +3124,23 @@
       "visual": "Rumput hijau, hutan hangat, sungai dan reruntuhan tertutup lumut.",
       "unlock": "start",
       "plant": {
-        "name": "Moonleaf",
-        "seed": "verdant_seed",
-        "output": "verdant_crop",
+        "name": "Mossbud",
+        "seed": "mossbud_seed",
+        "output": "mossbud_crop",
+        "element": "nature",
+        "rarity": "Uncommon",
+        "biome": "verdant",
         "growthSeconds": 45,
         "harvestQty": 2,
-        "guaranteedSeedReturn": 1,
-        "bonusSeedChance": 0.25,
+        "guaranteedSeedReturn": 2,
+        "bonusSeedChance": 0,
         "growthStages": [
           "seedling",
           "growing",
           "mature"
         ],
-        "unlockPlot": "visit_verdant"
+        "unlockPlot": "visit_verdant",
+        "visual": "Kuncup lumut kecil dengan dua daun, tanpa aura."
       },
       "gatherNode": {
         "item": "verdant_ore",
@@ -2451,7 +3161,29 @@
         },
         "exit": "sanctuary"
       },
-      "nextBiome": "ashen"
+      "nextBiome": "ashen",
+      "seedCache": [
+        {
+          "item": "mossbud_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        },
+        {
+          "item": "thornbean_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        },
+        {
+          "item": "ironfern_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        }
+      ],
+      "plants": [
+        "mossbud_seed",
+        "thornbean_seed",
+        "ironfern_seed"
+      ]
     },
     {
       "id": "ashen",
@@ -2461,19 +3193,23 @@
       "visual": "Tanah hitam, lava, batu merah dan hujan abu.",
       "unlock": "verdant_seal",
       "plant": {
-        "name": "Ember Bloom",
-        "seed": "ashen_seed",
-        "output": "ashen_crop",
+        "name": "Cinderbud",
+        "seed": "cinderbud_seed",
+        "output": "cinderbud_crop",
+        "element": "fire",
+        "rarity": "Rare",
+        "biome": "ashen",
         "growthSeconds": 70,
         "harvestQty": 3,
-        "guaranteedSeedReturn": 1,
-        "bonusSeedChance": 0.25,
+        "guaranteedSeedReturn": 2,
+        "bonusSeedChance": 0,
         "growthStages": [
           "seedling",
           "growing",
           "mature"
         ],
-        "unlockPlot": "visit_ashen"
+        "unlockPlot": "visit_ashen",
+        "visual": "Kuncup jingga dengan satu titik bara."
       },
       "gatherNode": {
         "item": "ashen_ore",
@@ -2494,7 +3230,19 @@
         },
         "exit": "sanctuary"
       },
-      "nextBiome": "frostveil"
+      "nextBiome": "frostveil",
+      "seedCache": [
+        {
+          "item": "cinderbud_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        }
+      ],
+      "plants": [
+        "cinderbud_seed",
+        "ashpepper_seed",
+        "coalvine_seed"
+      ]
     },
     {
       "id": "frostveil",
@@ -2504,19 +3252,23 @@
       "visual": "Salju, danau beku, gua kristal dan angin putih.",
       "unlock": "ashen_seal",
       "plant": {
-        "name": "Frost Lily",
-        "seed": "frostveil_seed",
-        "output": "frostveil_crop",
+        "name": "Rimebud",
+        "seed": "rimebud_seed",
+        "output": "rimebud_crop",
+        "element": "ice",
+        "rarity": "Epic",
+        "biome": "frostveil",
         "growthSeconds": 100,
         "harvestQty": 3,
-        "guaranteedSeedReturn": 1,
-        "bonusSeedChance": 0.25,
+        "guaranteedSeedReturn": 2,
+        "bonusSeedChance": 0,
         "growthStages": [
           "seedling",
           "growing",
           "mature"
         ],
-        "unlockPlot": "visit_frostveil"
+        "unlockPlot": "visit_frostveil",
+        "visual": "Kuncup kristal biru dengan serpihan salju halus."
       },
       "gatherNode": {
         "item": "frostveil_ore",
@@ -2537,7 +3289,19 @@
         },
         "exit": "sanctuary"
       },
-      "nextBiome": "stormreach"
+      "nextBiome": "stormreach",
+      "seedCache": [
+        {
+          "item": "rimebud_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        }
+      ],
+      "plants": [
+        "rimebud_seed",
+        "snowbell_seed",
+        "icethorn_seed"
+      ]
     },
     {
       "id": "stormreach",
@@ -2547,19 +3311,23 @@
       "visual": "Pulau terapung, jembatan batu, awan dan kilatan petir.",
       "unlock": "frostveil_seal",
       "plant": {
-        "name": "Storm Orchid",
-        "seed": "stormreach_seed",
-        "output": "stormreach_crop",
+        "name": "Voltbud",
+        "seed": "voltbud_seed",
+        "output": "voltbud_crop",
+        "element": "lightning",
+        "rarity": "Legendary",
+        "biome": "stormreach",
         "growthSeconds": 130,
         "harvestQty": 4,
-        "guaranteedSeedReturn": 1,
-        "bonusSeedChance": 0.25,
+        "guaranteedSeedReturn": 2,
+        "bonusSeedChance": 0,
         "growthStages": [
           "seedling",
           "growing",
           "mature"
         ],
-        "unlockPlot": "visit_stormreach"
+        "unlockPlot": "visit_stormreach",
+        "visual": "Bunga kecil bercahaya dengan busur listrik pendek."
       },
       "gatherNode": {
         "item": "stormreach_ore",
@@ -2580,7 +3348,19 @@
         },
         "exit": "sanctuary"
       },
-      "nextBiome": "hollow"
+      "nextBiome": "hollow",
+      "seedCache": [
+        {
+          "item": "voltbud_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        }
+      ],
+      "plants": [
+        "voltbud_seed",
+        "thunderreed_seed",
+        "skycoil_seed"
+      ]
     },
     {
       "id": "hollow",
@@ -2593,16 +3373,20 @@
         "name": "Void Blossom",
         "seed": "hollow_seed",
         "output": "hollow_crop",
-        "growthSeconds": 165,
+        "element": "void",
+        "rarity": "Mythic",
+        "biome": "hollow",
+        "growthSeconds": 180,
         "harvestQty": 4,
         "guaranteedSeedReturn": 1,
-        "bonusSeedChance": 0.25,
+        "bonusSeedChance": 0,
         "growthStages": [
           "seedling",
           "growing",
           "mature"
         ],
-        "unlockPlot": "visit_hollow"
+        "unlockPlot": "visit_hollow",
+        "visual": "Bunga gelap dengan orbit fragmen dan distorsi lembut."
       },
       "gatherNode": {
         "item": "hollow_ore",
@@ -2623,7 +3407,22 @@
         },
         "exit": "sanctuary"
       },
-      "nextBiome": "astral"
+      "nextBiome": "astral",
+      "plants": [
+        "verdant_seed",
+        "ashen_seed",
+        "frostveil_seed",
+        "stormreach_seed",
+        "hollow_seed",
+        "astral_seed"
+      ],
+      "seedCache": [
+        {
+          "item": "hollow_seed",
+          "qty": 1,
+          "firstVisitOnly": true
+        }
+      ]
     },
     {
       "id": "astral",
@@ -2633,19 +3432,23 @@
       "visual": "Kuil langit, awan emas, bintang dan batu melayang.",
       "unlock": "hollow_seal",
       "plant": {
-        "name": "Celestial Lotus",
-        "seed": "astral_seed",
-        "output": "astral_crop",
-        "growthSeconds": 210,
+        "name": "Genesis Heart",
+        "seed": "genesis_seed",
+        "output": "genesis_crop",
+        "element": "divine",
+        "rarity": "Divine",
+        "biome": "astral",
+        "growthSeconds": 240,
         "harvestQty": 5,
         "guaranteedSeedReturn": 1,
-        "bonusSeedChance": 0.25,
+        "bonusSeedChance": 0,
         "growthStages": [
           "seedling",
           "growing",
           "mature"
         ],
-        "unlockPlot": "visit_astral"
+        "unlockPlot": "visit_astral",
+        "visual": "Pohon kosmik kecil dengan cincin emas dan kelopak bintang, aura unik dan tidak menyilaukan."
       },
       "gatherNode": {
         "item": "astral_ore",
@@ -2666,7 +3469,20 @@
         },
         "exit": "sanctuary"
       },
-      "nextBiome": null
+      "nextBiome": null,
+      "plants": [
+        "genesis_seed"
+      ],
+      "seedCache": [],
+      "specialSeedReward": {
+        "id": "genesis_shrine",
+        "item": "genesis_seed",
+        "qty": 1,
+        "firstClaimOnly": true,
+        "requires": "visit_astral",
+        "objective": "Aktifkan tiga rune pada Shrine of Genesis; tidak perlu mengalahkan Astral Architect.",
+        "recovery": "Jika benih dan tanaman tidak ada, server memulihkan satu seed setelah validasi klaim."
+      }
     }
   ],
   "enemies": [
@@ -2685,7 +3501,7 @@
           "chance": 1
         },
         {
-          "item": "verdant_seed",
+          "item": "mossbud_seed",
           "qty": 1,
           "chance": 0.2
         }
@@ -2706,7 +3522,7 @@
           "chance": 1
         },
         {
-          "item": "verdant_seed",
+          "item": "thornbean_seed",
           "qty": 1,
           "chance": 0.3
         }
@@ -2732,7 +3548,7 @@
           "firstClearOnly": true
         },
         {
-          "item": "verdant_seed",
+          "item": "mossbud_seed",
           "qty": 2,
           "chance": 1
         },
@@ -2758,7 +3574,7 @@
           "chance": 1
         },
         {
-          "item": "ashen_seed",
+          "item": "cinderbud_seed",
           "qty": 1,
           "chance": 0.2
         }
@@ -2779,7 +3595,7 @@
           "chance": 1
         },
         {
-          "item": "ashen_seed",
+          "item": "ashpepper_seed",
           "qty": 1,
           "chance": 0.3
         }
@@ -2805,7 +3621,7 @@
           "firstClearOnly": true
         },
         {
-          "item": "ashen_seed",
+          "item": "cinderbud_seed",
           "qty": 2,
           "chance": 1
         },
@@ -2831,7 +3647,7 @@
           "chance": 1
         },
         {
-          "item": "frostveil_seed",
+          "item": "rimebud_seed",
           "qty": 1,
           "chance": 0.2
         }
@@ -2852,7 +3668,7 @@
           "chance": 1
         },
         {
-          "item": "frostveil_seed",
+          "item": "snowbell_seed",
           "qty": 1,
           "chance": 0.3
         }
@@ -2878,7 +3694,7 @@
           "firstClearOnly": true
         },
         {
-          "item": "frostveil_seed",
+          "item": "rimebud_seed",
           "qty": 2,
           "chance": 1
         },
@@ -2904,7 +3720,7 @@
           "chance": 1
         },
         {
-          "item": "stormreach_seed",
+          "item": "voltbud_seed",
           "qty": 1,
           "chance": 0.2
         }
@@ -2925,7 +3741,7 @@
           "chance": 1
         },
         {
-          "item": "stormreach_seed",
+          "item": "thunderreed_seed",
           "qty": 1,
           "chance": 0.3
         }
@@ -2951,7 +3767,7 @@
           "firstClearOnly": true
         },
         {
-          "item": "stormreach_seed",
+          "item": "voltbud_seed",
           "qty": 2,
           "chance": 1
         },
@@ -3048,11 +3864,6 @@
           "item": "astral_ore",
           "qty": 1,
           "chance": 1
-        },
-        {
-          "item": "astral_seed",
-          "qty": 1,
-          "chance": 0.2
         }
       ]
     },
@@ -3069,11 +3880,6 @@
           "item": "astral_ore",
           "qty": 2,
           "chance": 1
-        },
-        {
-          "item": "astral_seed",
-          "qty": 1,
-          "chance": 0.3
         }
       ]
     },
@@ -3097,16 +3903,658 @@
           "firstClearOnly": true
         },
         {
-          "item": "astral_seed",
-          "qty": 2,
-          "chance": 1
-        },
-        {
           "item": "astral_ore",
           "qty": 5,
           "chance": 1
         }
       ]
+    }
+  ],
+  "plants": [
+    {
+      "name": "Mossbud",
+      "seed": "mossbud_seed",
+      "output": "mossbud_crop",
+      "element": "nature",
+      "rarity": "Uncommon",
+      "biome": "verdant",
+      "growthSeconds": 45,
+      "harvestQty": 2,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_verdant",
+      "visual": "Kuncup lumut kecil dengan dua daun, tanpa aura."
+    },
+    {
+      "name": "Thornbean",
+      "seed": "thornbean_seed",
+      "output": "thornbean_crop",
+      "element": "nature",
+      "rarity": "Uncommon",
+      "biome": "verdant",
+      "growthSeconds": 45,
+      "harvestQty": 2,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_verdant",
+      "visual": "Polong pendek berduri, bentuk sederhana."
+    },
+    {
+      "name": "Ironfern",
+      "seed": "ironfern_seed",
+      "output": "ironfern_crop",
+      "element": "nature",
+      "rarity": "Uncommon",
+      "biome": "verdant",
+      "growthSeconds": 45,
+      "harvestQty": 2,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_verdant",
+      "visual": "Pakis pendek dengan daun tebal."
+    },
+    {
+      "name": "Cinderbud",
+      "seed": "cinderbud_seed",
+      "output": "cinderbud_crop",
+      "element": "fire",
+      "rarity": "Rare",
+      "biome": "ashen",
+      "growthSeconds": 70,
+      "harvestQty": 3,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_ashen",
+      "visual": "Kuncup jingga dengan satu titik bara."
+    },
+    {
+      "name": "Ashpepper",
+      "seed": "ashpepper_seed",
+      "output": "ashpepper_crop",
+      "element": "fire",
+      "rarity": "Rare",
+      "biome": "ashen",
+      "growthSeconds": 70,
+      "harvestQty": 3,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_ashen",
+      "visual": "Polong merah tua di batang abu-abu."
+    },
+    {
+      "name": "Coalvine",
+      "seed": "coalvine_seed",
+      "output": "coalvine_crop",
+      "element": "fire",
+      "rarity": "Rare",
+      "biome": "ashen",
+      "growthSeconds": 70,
+      "harvestQty": 3,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_ashen",
+      "visual": "Sulur gelap dengan ujung oranye."
+    },
+    {
+      "name": "Rimebud",
+      "seed": "rimebud_seed",
+      "output": "rimebud_crop",
+      "element": "ice",
+      "rarity": "Epic",
+      "biome": "frostveil",
+      "growthSeconds": 100,
+      "harvestQty": 3,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_frostveil",
+      "visual": "Kuncup kristal biru dengan serpihan salju halus."
+    },
+    {
+      "name": "Snowbell",
+      "seed": "snowbell_seed",
+      "output": "snowbell_crop",
+      "element": "ice",
+      "rarity": "Epic",
+      "biome": "frostveil",
+      "growthSeconds": 100,
+      "harvestQty": 3,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_frostveil",
+      "visual": "Bunga lonceng putih-biru dengan kabut tipis."
+    },
+    {
+      "name": "Icethorn",
+      "seed": "icethorn_seed",
+      "output": "icethorn_crop",
+      "element": "ice",
+      "rarity": "Epic",
+      "biome": "frostveil",
+      "growthSeconds": 100,
+      "harvestQty": 3,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_frostveil",
+      "visual": "Rumpun duri es dengan kilau kecil."
+    },
+    {
+      "name": "Voltbud",
+      "seed": "voltbud_seed",
+      "output": "voltbud_crop",
+      "element": "lightning",
+      "rarity": "Legendary",
+      "biome": "stormreach",
+      "growthSeconds": 130,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_stormreach",
+      "visual": "Bunga kecil bercahaya dengan busur listrik pendek."
+    },
+    {
+      "name": "Thunderreed",
+      "seed": "thunderreed_seed",
+      "output": "thunderreed_crop",
+      "element": "lightning",
+      "rarity": "Legendary",
+      "biome": "stormreach",
+      "growthSeconds": 130,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_stormreach",
+      "visual": "Buluh tinggi dengan jalur listrik halus."
+    },
+    {
+      "name": "Skycoil",
+      "seed": "skycoil_seed",
+      "output": "skycoil_crop",
+      "element": "lightning",
+      "rarity": "Legendary",
+      "biome": "stormreach",
+      "growthSeconds": 130,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 2,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_stormreach",
+      "visual": "Sulur spiral dengan kristal mengambang kecil."
+    },
+    {
+      "name": "Moonleaf",
+      "seed": "verdant_seed",
+      "output": "verdant_crop",
+      "element": "nature",
+      "rarity": "Mythic",
+      "biome": "hollow",
+      "growthSeconds": 180,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_hollow",
+      "visual": "Daun perak dengan inti bulan, sulur mengambang."
+    },
+    {
+      "name": "Ember Bloom",
+      "seed": "ashen_seed",
+      "output": "ashen_crop",
+      "element": "fire",
+      "rarity": "Mythic",
+      "biome": "hollow",
+      "growthSeconds": 180,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_hollow",
+      "visual": "Mahkota api, kelopak menyala dan bara mengorbit."
+    },
+    {
+      "name": "Frost Lily",
+      "seed": "frostveil_seed",
+      "output": "frostveil_crop",
+      "element": "ice",
+      "rarity": "Mythic",
+      "biome": "hollow",
+      "growthSeconds": 180,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_hollow",
+      "visual": "Kelopak es besar, orbit serpihan kristal dan kabut dingin."
+    },
+    {
+      "name": "Storm Orchid",
+      "seed": "stormreach_seed",
+      "output": "stormreach_crop",
+      "element": "lightning",
+      "rarity": "Mythic",
+      "biome": "hollow",
+      "growthSeconds": 180,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_hollow",
+      "visual": "Anggrek raksasa dengan inti badai berputar."
+    },
+    {
+      "name": "Void Blossom",
+      "seed": "hollow_seed",
+      "output": "hollow_crop",
+      "element": "void",
+      "rarity": "Mythic",
+      "biome": "hollow",
+      "growthSeconds": 180,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_hollow",
+      "visual": "Bunga gelap dengan orbit fragmen dan distorsi lembut."
+    },
+    {
+      "name": "Celestial Lotus",
+      "seed": "astral_seed",
+      "output": "astral_crop",
+      "element": "divine",
+      "rarity": "Mythic",
+      "biome": "hollow",
+      "growthSeconds": 180,
+      "harvestQty": 4,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_hollow",
+      "visual": "Lotus kristal dengan kelopak melayang dan cahaya bintang."
+    },
+    {
+      "name": "Genesis Heart",
+      "seed": "genesis_seed",
+      "output": "genesis_crop",
+      "element": "divine",
+      "rarity": "Divine",
+      "biome": "astral",
+      "growthSeconds": 240,
+      "harvestQty": 5,
+      "guaranteedSeedReturn": 1,
+      "bonusSeedChance": 0,
+      "growthStages": [
+        "seedling",
+        "growing",
+        "mature"
+      ],
+      "unlockPlot": "visit_astral",
+      "visual": "Pohon kosmik kecil dengan cincin emas dan kelopak bintang, aura unik dan tidak menyilaukan."
+    }
+  ],
+  "seedFusion": {
+    "station": "seed_forge",
+    "deterministic": true,
+    "orderIndependent": true,
+    "recipes": [
+      {
+        "id": "fusion_cinderbud",
+        "inputs": [
+          {
+            "item": "mossbud_seed",
+            "qty": 1
+          },
+          {
+            "item": "thornbean_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "cinderbud_seed",
+          "qty": 1
+        },
+        "unlock": "visit_ashen"
+      },
+      {
+        "id": "fusion_ashpepper",
+        "inputs": [
+          {
+            "item": "mossbud_seed",
+            "qty": 1
+          },
+          {
+            "item": "ironfern_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "ashpepper_seed",
+          "qty": 1
+        },
+        "unlock": "visit_ashen"
+      },
+      {
+        "id": "fusion_coalvine",
+        "inputs": [
+          {
+            "item": "thornbean_seed",
+            "qty": 1
+          },
+          {
+            "item": "ironfern_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "coalvine_seed",
+          "qty": 1
+        },
+        "unlock": "visit_ashen"
+      },
+      {
+        "id": "fusion_rimebud",
+        "inputs": [
+          {
+            "item": "cinderbud_seed",
+            "qty": 1
+          },
+          {
+            "item": "ashpepper_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "rimebud_seed",
+          "qty": 1
+        },
+        "unlock": "visit_frostveil"
+      },
+      {
+        "id": "fusion_snowbell",
+        "inputs": [
+          {
+            "item": "cinderbud_seed",
+            "qty": 1
+          },
+          {
+            "item": "coalvine_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "snowbell_seed",
+          "qty": 1
+        },
+        "unlock": "visit_frostveil"
+      },
+      {
+        "id": "fusion_icethorn",
+        "inputs": [
+          {
+            "item": "ashpepper_seed",
+            "qty": 1
+          },
+          {
+            "item": "coalvine_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "icethorn_seed",
+          "qty": 1
+        },
+        "unlock": "visit_frostveil"
+      },
+      {
+        "id": "fusion_voltbud",
+        "inputs": [
+          {
+            "item": "rimebud_seed",
+            "qty": 1
+          },
+          {
+            "item": "snowbell_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "voltbud_seed",
+          "qty": 1
+        },
+        "unlock": "visit_stormreach"
+      },
+      {
+        "id": "fusion_thunderreed",
+        "inputs": [
+          {
+            "item": "rimebud_seed",
+            "qty": 1
+          },
+          {
+            "item": "icethorn_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "thunderreed_seed",
+          "qty": 1
+        },
+        "unlock": "visit_stormreach"
+      },
+      {
+        "id": "fusion_skycoil",
+        "inputs": [
+          {
+            "item": "snowbell_seed",
+            "qty": 1
+          },
+          {
+            "item": "icethorn_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "skycoil_seed",
+          "qty": 1
+        },
+        "unlock": "visit_stormreach"
+      },
+      {
+        "id": "fusion_verdant_mythic",
+        "inputs": [
+          {
+            "item": "voltbud_seed",
+            "qty": 1
+          },
+          {
+            "item": "thunderreed_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "verdant_seed",
+          "qty": 1
+        },
+        "unlock": "visit_hollow"
+      },
+      {
+        "id": "fusion_ashen_mythic",
+        "inputs": [
+          {
+            "item": "voltbud_seed",
+            "qty": 1
+          },
+          {
+            "item": "skycoil_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "ashen_seed",
+          "qty": 1
+        },
+        "unlock": "visit_hollow"
+      },
+      {
+        "id": "fusion_frostveil_mythic",
+        "inputs": [
+          {
+            "item": "thunderreed_seed",
+            "qty": 1
+          },
+          {
+            "item": "skycoil_seed",
+            "qty": 1
+          }
+        ],
+        "output": {
+          "item": "frostveil_seed",
+          "qty": 1
+        },
+        "unlock": "visit_hollow"
+      },
+      {
+        "id": "fusion_stormreach_mythic",
+        "inputs": [
+          {
+            "item": "voltbud_seed",
+            "qty": 2
+          }
+        ],
+        "output": {
+          "item": "stormreach_seed",
+          "qty": 1
+        },
+        "unlock": "visit_hollow"
+      },
+      {
+        "id": "fusion_hollow_mythic",
+        "inputs": [
+          {
+            "item": "thunderreed_seed",
+            "qty": 2
+          }
+        ],
+        "output": {
+          "item": "hollow_seed",
+          "qty": 1
+        },
+        "unlock": "visit_hollow"
+      },
+      {
+        "id": "fusion_astral_mythic",
+        "inputs": [
+          {
+            "item": "skycoil_seed",
+            "qty": 2
+          }
+        ],
+        "output": {
+          "item": "astral_seed",
+          "qty": 1
+        },
+        "unlock": "visit_hollow"
+      }
+    ],
+    "forbiddenRarities": [
+      "Divine",
+      "Mythic"
+    ],
+    "notes": "Distinct pairs Uncommon–Epic, Legendary additionally supports identical pairs. Consume only on success. Output unlock requires entering destination biome."
+  },
+  "starterSeeds": [
+    {
+      "item": "mossbud_seed",
+      "qty": 1
+    },
+    {
+      "item": "thornbean_seed",
+      "qty": 1
+    },
+    {
+      "item": "ironfern_seed",
+      "qty": 1
     }
   ]
 }

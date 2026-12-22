@@ -5,7 +5,7 @@
 Proyek game hobi baru untuk Roblox Studio, dibuat bersama Codex. Judul sementara; belum ada build playable dalam repo ini. Target: membudidayakan tanaman magis untuk membuat gear, menjelajahi biome baru, dan melawan boss. Avatar R15 customizable; stylized 3D; single-player focus.
 
 ## Gameplay loop
-Menanam → panen → craft senjata/armor → eksplorasi → dungeon dan boss → benih & segel → biome baru.
+Menanam → panen / fusion benih → craft senjata/armor → eksplorasi → dungeon dan boss → benih & segel → biome baru.
 
 ## Dokumen
 - [Game Design & alur pemain](docs/01_GAME_DESIGN.md)
@@ -14,7 +14,8 @@ Menanam → panen → craft senjata/armor → eksplorasi → dungeon dan boss �
 - [UI dan konten yang tampil](docs/04_UI_AND_CONTENT.md)
 - [Workflow dan prompt awal Codex](docs/05_CODEX_WORKFLOW.md)
 - [Katalog item (mudah dibaca)](docs/06_ITEM_CATALOG.md)
-- [Katalog terstruktur JSON](data/catalog.json) — 83 item, 42 senjata, 55 resep, 6 biome, 18 musuh termasuk 6 boss.
+- [Katalog terstruktur JSON](data/catalog.json) — 119 item, 47 senjata, 65 resep crafting, 15 kombinasi benih, 6 biome, 18 musuh termasuk 6 boss.
+- [Seed Fusion, benih & gear elemen v0.2](docs/07_SEED_FUSION.md) — 19 benih, termasuk 6 Mythic lama dan 1 Divine eksklusif.
 - [AGENTS.md](AGENTS.md) — aturan untuk coding agent.
 
 ## Mulai development

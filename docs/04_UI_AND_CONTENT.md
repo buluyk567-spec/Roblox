@@ -9,7 +9,7 @@ UI harus usable, bukan sekadar mockup. Fantasy UI: latar gelap semi transparan, 
 | Item detail | Icon, name, rarity, item type, description, use, source, stats, skill dan cooldown; perbandingan equipped gear |
 | Forge | Filter weapon/armor, rarity dan affinity; daftar recipe, item preview, owned vs required, Craft, status unlock, compare |
 | Garden | Plot list, seed selector dengan filter rarity dan affinity, growth stage, countdown, harvest action, yield |
-| Seed Forge | Dua slot benih, preview hasil, syarat biome, Recipe Journal, Combine, alasan gagal; Divine/Mythic tidak dapat dipilih |
+| Seed Forge | Dua slot benih, preview hasil, syarat biome, Recipe Journal, Gabungkan atau Naik Rarity, alasan gagal. Blokir Fusion dan Divine. Mythic hanya untuk Gabungkan |
 | Alchemy | Recipe potion, heal amount, ingredients, craft |
 | Wardrobe | Avatar preview, kosmetik yang dimiliki, equip, reset avatar default |
 | Portal | Biome cards, unlocked/locked, syarat segel, enter, return |
@@ -38,7 +38,7 @@ Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, origi
 
 Seed Forge: tampilkan "Kombinasi berhasil", "Jelajahi biome tujuan terlebih dahulu", "Kombinasi tidak tersedia", "Benih Divine tidak dapat dikombinasikan". Visual hierarchy serta panen mengikuti [07_SEED_FUSION.md](07_SEED_FUSION.md).
 
-## Afinitas v0.4
+## Afinitas v0.5
 Tampilkan label rarity dan ikon/label afinitas secara terpisah pada Garden, Inventory, Seed Forge dan Forge. Celestial adalah nama elemen ID divine, tidak selalu rarity Divine. Recipe list memakai recipe ID dan dapat menampilkan beberapa recipe per output. Shrine menampilkan 8 hadiah Divine dan status masing-masing. Tidak ada label bahwa Fire/Water/Nature dll eksklusif pada tier tertentu.
 
-Fusion memakai ikon tiga garis. Bedakan nama afinitas dari tombol Gabungkan Benih. Lihat [indikator Overload](08_FUSION.md).
+Tampilkan nama reaksi di samping ikon Fusion, resep induk, material dan skill di preview. Contoh Flarebud + Dewdrop → Mistbud • Steam • Ledakan Uap. Jelaskan bila input Fusion atau rarity berbeda. Lihat [tabel](08_FUSION.md).

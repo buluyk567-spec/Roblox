@@ -10,7 +10,7 @@ R15 default movement/respawn, avatar bebas; pilihan rambut, pakaian, armor dan k
 - Weapon & armor equipped berdasarkan ID/instance; simpan upgrade per instance. Keys tidak dikonsumsi. Tidak ada perdagangan antarpemain untuk scope pribadi.
 
 ## Farming
-Plot bisa Empty / Growing / Mature. Interact untuk pilih benih yang tersedia; server consume 1 seed, catat plantedAt (timestamp), plant ID, plot ID; progress dihitung dari timestamp server, bukan jumlah frame. Visual seedling 0–33%, growing 34–99%, mature 100%. Panen sekali saja: output sesuai plants[]: Uncommon–Legendary 2 seed terjamin, Mythic/Divine 1; tanpa bonus seed acak pada v0.4. Tidak ada crop mati karena offline. Progress tumbuh ketika bepergian atau keluar, berlaku untuk save valid. Tidak perlu menyiram berulang di MVP; air sebagai bahan alchemy. Lahan tier (semua afinitas) dibuka setelah kunjungan biome, bukan RNG. Mutasi optional: 5% panen memberi +1 material (bukan material wajib atau gate); dapat dikembangkan menjadi variasi kosmetik nanti. Buat plot dan crop sebagai template reusable.
+Plot bisa Empty / Growing / Mature. Interact untuk pilih benih yang tersedia; server consume 1 seed, catat plantedAt (timestamp), plant ID, plot ID; progress dihitung dari timestamp server, bukan jumlah frame. Visual seedling 0–33%, growing 34–99%, mature 100%. Panen sekali saja: output sesuai plants[]: Uncommon–Legendary 2 seed terjamin, Mythic/Divine 1; tanpa bonus seed acak pada v0.5. Tidak ada crop mati karena offline. Progress tumbuh ketika bepergian atau keluar, berlaku untuk save valid. Tidak perlu menyiram berulang di MVP; air sebagai bahan alchemy. Lahan tier (semua afinitas) dibuka setelah kunjungan biome, bukan RNG. Mutasi optional: 5% panen memberi +1 material (bukan material wajib atau gate); dapat dikembangkan menjadi variasi kosmetik nanti. Buat plot dan crop sebagai template reusable.
 Saat portal kembali, reconstruct visual dari state save; Farm UI menunjukkan waktu tersisa, hasil, tombol panen. Sediakan resource recovery gratis bila inventory awal bermasalah; cache sesuai katalog tersedia sekali per unlock, plus loot biasa; Divine hanya dari 8 shrine eksklusif di Astral, bukan loot.
 
 ## Combat
@@ -34,9 +34,9 @@ Profil server: schemaVersion, inventory (stack dan equipment instance), equipped
 - Rejoin (jika DataStore aktif) memulihkan state; cek tidak ada error dan target performa dengan arena sungguhan.
 
 ## Seed Fusion
-Implement Seed Forge sesuai [07_SEED_FUSION.md](07_SEED_FUSION.md), memakai daftar recipe terstruktur. Input konsumsi atomic, urutan bebas, gate kunjungan biome tujuan, output pasti, larangan Mythic/Divine sebagai input, Divine tidak menjadi output. Uji 50 kombinasi dan transaksi invalid; profile menyimpan discovery, klaim shrine dan migrasi benih lama. Lookup plant melalui ID seed, bukan asumsi satu crop per biome. Upgrade memakai material inti yang cocok dengan resep gear (armor multi-material gunakan material pertama pada recipe), mineral tier yang sama; jangan memakai crop Mythic sebagai bahan gear rendah.
+Seed Forge memisahkan Gabungkan (208 pasangan dari Uncommon sampai Mythic) dan Naik Rarity (28 resep). Kedua aksi menolak Fusion, Divine dan input beda rarity. Lihat [aturan](08_FUSION.md#aturan).
 
-## Afinitas lintas rarity v0.4
+## Afinitas lintas rarity v0.5
 Nature, Fire, Water, Ice, Lightning, Void, Celestial dan Fusion tersedia di semua tier Uncommon–Divine. Gear satu rarity dan archetype mempunyai baseline stats sama; crop menentukan elemen, ore tier universal. Status Water Soaked mengurangi damage serangan target 15% selama 3 detik tanpa stacking; efek lain mengikuti affinities katalog. Tidak ada hard elemental gate. Divine tetap tidak dapat difusion. Gunakan [07_SEED_FUSION.md](07_SEED_FUSION.md) untuk seluruh aturan baru.
 
-Fusion memakai Overload sesuai [aturan Fusion](08_FUSION.md) dan `fusionCombat`. Uji hit berulang serta pembersihan tanda.
+Fusion memakai reactionId dari inti. Untuk harvest_selected_crop, validasi panen spesifik, tier dan pilihan tunggal dari item atau alternatives. Simpan reactionId dan ID crop pada instance. Lihat [aturan](08_FUSION.md#arsenal).

@@ -1,4 +1,4 @@
-# Edenforge — Game Design v0.4 (draft)
+# Edenforge — Game Design v0.5 (draft)
 Judul sementara. Proyek Roblox baru, bukan GEMM. Game hobi untuk dinikmati sendiri; tidak membutuhkan monetisasi, publikasi publik, atau proses produksi seketat studio profesional.
 
 ## Identitas
@@ -14,7 +14,7 @@ Explore → forage seed & ore → pulang → tanam → panen → craft equipment
 Farming benar-benar menghasilkan bahan gear, bukan cuma minigame penghasil uang. Eksplorasi memberikan bahan baru yang tidak dapat dihasilkan seluruhnya di kebun. Semua biome tetap relevan sebagai sumber mineral tier dan lingkungan berbeda; setiap tier menyediakan delapan afinitas. Tidak ada kewajiban menunggu tanaman berjam-jam.
 
 ## Alur 10 menit pertama (target, bukan janji)
-1. Spawn di Sanctuary sebagai avatar sendiri; Training Sword, Field Kit, 1 benih primary dari masing-masing 8 afinitas Uncommon (lihat starterSeeds), 3 Timber, 2 Rough Stone, 2 Spring Water.
+1. Spawn di Sanctuary sebagai avatar sendiri; Training Sword, Field Kit, 1 benih primary dari masing-masing 7 afinitas dasar Uncommon (lihat starterSeeds), 3 Timber, 2 Rough Stone, 2 Spring Water.
 2. Pesan tutorial: "Tanam Mossbud di petak kebun untuk mulai menempa kekuatanmu."
 3. Interaksi plot kosong → pilih benih → tanam → lihat 3 tahap visual dan countdown. Tumbuh dalam 45 detik; tidak perlu click berulang.
 4. Sambil menunggu, eksplorasi Verdant Meadows lewat portal. Ambil Grove Resin dari node atau lawan Slime Lumut. Ambil Timber, Rough Stone, dan seed dari titik forage.
@@ -38,5 +38,5 @@ Detail aturan di 02_SYSTEMS.md. Katalog otoritatif untuk ID, tooltip, stat awal,
 ## Konten awal vs ekspansi
 Mulai dari satu loop yang benar-benar playable: Sanctuary + Verdant, tiga plot, Mossbud/Thornbean/Ironfern, dua mob, satu dungeon/boss, minimal Training Sword dan Briarblade (staff juga menjadi pilihan awal). Setelah loop bekerja, ekspansi bebas ke seluruh enam biome, katalog senjata modular, armor, potion, dan dekorasi. Tidak harus menyelesaikan semuanya sebelum mulai bermain.
 
-## Seed Fusion v0.4
-Afinitas independen dari rarity. Delapan primary seed di setiap tier; varian lama tetap tersedia. Fusion dua primary identik meningkatkan rarity tanpa mengganti elemen, resep hibrida lama tetap berlaku. Divine eksklusif delapan shrine di Astral, tidak bisa dikombinasikan. Lihat [07_SEED_FUSION.md](07_SEED_FUSION.md).
+## Seed Fusion v0.5
+Gabungkan dua benih biasa satu rarity untuk menghasilkan benih Fusion di rarity yang sama. Mulai dengan Flarebud + Dewdrop → Mistbud. Gunakan aksi Naik Rarity terpisah untuk progression elemen dasar. Semua Divine eksklusif shrine. Lihat [resep](08_FUSION.md).

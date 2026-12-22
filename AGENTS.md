@@ -10,6 +10,4 @@ Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_EN
 - Do not generate all content at once; user wants to play and iterate, not studio-grade bureaucracy.
 
 - Seed revision v0.2: preserve existing six seed visual models and IDs; classify Mythic. Use plants[] and seedFusion recipes, never infer one plant per biome. Genesis Heart is Divine and cannot be fused. Validate mechanics before polishing and expanding.
-- v0.4 overrides v0.2 tier-element coupling: 8 equal affinities at each tier; keep all prior IDs/models/recipes, primary same-affinity fusion, 8 non-fusible Divine shrine rewards; use reusable gear template, never generate the entire catalog in one step.
-
-Read docs/08_FUSION.md for Fusion affinity. Resolve Overload per owner and target with server timing. Keep existing two-slot Seed Forge and Divine restrictions.
+- v0.5 supersedes previous fusion recipes. Read docs/08_FUSION.md. Separate Combine from Tier Upgrade. Reject Fusion and Divine rarity inputs in both. Mythic pairs are allowed only in Combine. Validate selection, bind harvest reaction to equipment instance, and preserve legacy saves.

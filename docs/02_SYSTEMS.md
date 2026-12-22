@@ -1,0 +1,34 @@
+# Mekanik dan aturan runtime (draft)
+## Avatar & equipment
+R15 default movement/respawn, avatar bebas; pilihan rambut, pakaian, armor dan kosmetik dapat disimpan. Weapon equip mengganti model di tangan dan moveset. Armor satu slot set di versi awal agar sederhana; tidak mengubah wajah pemain. Preview sebelum equip. Tidak ada pembelian avatar marketplace; gunakan penampilan pengguna atau customization yang tersedia gratis. Gear tidak hilang ketika mati. Nama item Inggris; deskripsi UI Indonesia.
+
+## Inventory & crafting
+- Inventory memiliki tab All, Seeds, Materials, Weapons, Armor, Consumables, Keys; material stack max 99, potion 20, equipment satu unit. Storage overflow aman; tidak menghapus loot saat penuh. Tidak perlu limit berat pada awal.
+- Craft di Forge atau Alchemy; server memastikan recipe unlock, jarak station, kuantitas integer, bahan cukup, kapasitas inventory, lalu transaksi atomic (kurangi input + tambah output satu kali). Tombol craft disable jika syarat tidak terpenuhi; hilangkan duplikasi karena spam.
+- Recipe Uncommon+ terbuka ketika panen pertama di biome itu. Resource pertama tersedia melalui forage gratis; tidak perlu boss untuk memperoleh bahan tier yang diperlukan melawan boss. Setiap recipe mengacu ke ID katalog.
+- Craft tidak memerlukan gold. Upgrade +1 hingga +5 opsional setelah loop awal stabil: +8% base damage per level, biaya 2 crop + 1 ore tier yang sama dikali level tujuan; tidak ada chance gagal. Jangan aktifkan upgrade sebelum save dan transaksi aman.
+- Weapon & armor equipped berdasarkan ID/instance; simpan upgrade per instance. Keys tidak dikonsumsi. Tidak ada perdagangan antarpemain untuk scope pribadi.
+
+## Farming
+Plot bisa Empty / Growing / Mature. Interact untuk pilih benih yang tersedia; server consume 1 seed, catat plantedAt (timestamp), plant ID, plot ID; progress dihitung dari timestamp server, bukan jumlah frame. Visual seedling 0–33%, growing 34–99%, mature 100%. Panen sekali saja: output sesuai katalog plus satu seed terjamin; 25% bonus seed tambahan, sehingga tidak pernah kehabisan benih jika sukses panen. Tidak ada crop mati karena offline. Progress tumbuh ketika bepergian atau keluar, berlaku untuk save valid. Tidak perlu menyiram berulang di MVP; air sebagai bahan alchemy. Lahan elemen dibuka setelah kunjungan biome, bukan RNG. Mutasi optional: 5% panen memberi +1 material (bukan material wajib atau gate); dapat dikembangkan menjadi variasi kosmetik nanti. Buat plot dan crop sebagai template reusable.
+Saat portal kembali, reconstruct visual dari state save; Farm UI menunjukkan waktu tersisa, hasil, tombol panen. Sediakan resource recovery gratis bila inventory awal bermasalah; setiap biome punya titik benih awal yang dapat diambil sekali per unlock, plus loot biasa.
+
+## Combat
+Real-time action; WASD, Space jump default, klik kiri serangan dasar, Q skill aktif, Shift sprint opsional, E interact, I inventory. Input bisa diubah nanti, dukung tombol touch setelah PC MVP. Senjata melee memakai hit volume/raycast tervalidasi, ranged projectile punya lifetime dan jarak maksimum; jangan mengandalkan client untuk damage, cooldown, hit validation, atau loot. Damage awal = max(1, round(weapon.damage × skillMultiplier - defense target)); serangan biasa multiplier 1, skill mengikuti katalog. Untuk status DoT, damage tambahan berbasis base damage; jangan rekursif chain/DoT. Boss kebal hard CC; penanda serangan jelas dan dodge melalui gerakan. Radius/jangkauan awal: melee 6 stud, greatsword 8, dagger 5; ranged 60, skills radius 8–12 sesuai arketipe. Dagger dash tidak memberi invulnerability otomatis.
+Start HP 100; armor bonus maxHP + defense dari katalog. Heal potion capped max HP; cooldown bersama 12 detik. Enemy mob memiliki chase radius 45 stud dan reset jika keluar wilayah. Boss 3 fase sesuai threshold, dengan telegraph 0.8–1.4 detik. Difficulty angka awal untuk tuning agar solo tidak frustrasi. Tidak ada stamina, mana, atau skill tree wajib di MVP; skill dibatasi cooldown dulu. Saat mati: respawn sanctuary atau entrance checkpoint, HP kembali penuh, tidak kehilangan inventory; reset encounter jika gagal.
+Rarity effect: Common tanpa aura; Uncommon/Rare ringan; Epic tambah impact; Legendary skill mencolok; Mythic dan Divine rune/impact khas. Efek sangat visual tetapi tidak menutupi telegraph. Opsi Reduce VFX / camera shake; batasi partikel, cleanup efek dan hindari permanent lights per item di inventory. VFX client-side untuk visual, server authoritative untuk gameplay. Prioritaskan 30 FPS pada GTX 1650 target, diukur melalui playtest.
+
+## Dunia dan dungeon
+Satu Experience, Sanctuary + biome terpisah memakai Multi-Place jika siap. Untuk prototipe lokal tanpa konfigurasi Place, boleh dua map model yang dimuat/unload secara dinamis dari ServerStorage (solo). Jangan sekadar memindahkan koordinat jauh lalu meninggalkan semua map aktif. Aktifkan instance streaming untuk area luas; streaming terutama membatasi client content, bukan otomatis mematikan simulasi server.
+Portal memiliki ID, destination, entry spawn, lock reason. Simpan dahulu, pindah atau load map, restore data, tampilkan loading/error + tombol retry. Pada multi-place gunakan TeleportAsync dengan PlaceId nyata dari Studio; jangan menebak ID. Pakai module/shared data yang konsisten di tiap Place. Dungeon per biome: 2 ruang combat + 1 boss arena; gate dibuka ketika mob selesai; loot diberikan satu kali oleh server; exit kembali sanctuary. Bisa gunakan place dungeon terpisah atau dynamic room loading. Dungeon instance privat per pemain opsional, tidak perlu multiplayer/co-op dulu.
+World unlock disimpan melalui key boss. Setiap portal tampilkan requirement dan tujuan. Jika teleport gagal, pemain tetap di sumber dengan data utuh.
+
+## Save
+Profil server: schemaVersion, inventory (stack dan equipment instance), equipped, avatar cosmetics, plots, unlockedBiomes, visitedBiomes, firstClearFlags, recipeUnlocks, tutorialStep, checkpoint. Gunakan DataStoreService jika experience tersimpan dan API akses test terkonfigurasi; implement retry, UpdateAsync, autosave berkala dan sebelum teleport, perlindungan session/duplikasi; jika save gagal jangan hapus state atau berpindah. Saat local test tanpa API, fallback session saja dengan pesan "Progress sesi ini tidak disimpan." Tidak klaim persistent sebelum diuji. Jangan menaruh data pribadi, token, atau credentials ke repo.
+
+## Acceptance test sederhana
+- Spawn → tanam → tunggu → panen; seed kembali, material bertambah tepat sekali.
+- Gather → craft → equip; recipe kurang material ditolak, UI dan stats berubah.
+- Serang musuh; damage, cooldown, drop, death/respawn berfungsi.
+- Dungeon clear → key pertama → portal terbuka; teleport/load/return tidak menghilangkan inventory, plot timer terus jalan.
+- Rejoin (jika DataStore aktif) memulihkan state; cek tidak ada error dan target performa dengan arena sungguhan.

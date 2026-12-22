@@ -3,7 +3,7 @@ Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_EN
 - This is a hobby game; owner controls creative choices. Keep it simple and playable. Draft specs are hypotheses, not immutable rules; flag changes that impact progression.
 - Prefer Roblox Studio MCP tools when connected; inspect real project first; never invent asset/Place IDs or claim tests not run.
 - Build incremental gameplay slices, starting farming → crafting → equip → combat; no need for custom character rig at the start.
-- Default R15 customizable avatar, stylized fantasy, free assets/built-in systems; absolutely no additional paid assets, plugins, Robux, paid API or subscriptions without explicit approval.
+- Default R15 customizable avatar, stylized fantasy; choose suitable assets and built-in systems.
 - Check third-party scripts, provenance and permissions. No secrets or unlicensed asset files in public repo.
 - Data-driven catalog uses stable IDs; validate references and server-authoritative inventory, damage, crafting, loot and save. UI must reflect actual gameplay.
 - Don't publish publicly, don't delete working game or overwrite unrelated files; save/test before reporting. Prefer reusable VFX and modular maps, target low-spec 30 FPS; report actual measurements or lack thereof.

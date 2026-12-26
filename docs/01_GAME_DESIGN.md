@@ -42,3 +42,6 @@ Mulai dari satu loop yang benar-benar playable: Sanctuary + Verdant, tiga plot, 
 
 ## Seed Fusion v0.5
 Gabungkan dua benih biasa satu rarity untuk menghasilkan benih Fusion di rarity yang sama. Mulai dengan Flarebud + Dewdrop → Mistbud. Gunakan aksi Naik Rarity terpisah untuk progression elemen dasar. Semua Divine eksklusif shrine. Lihat [resep](08_FUSION.md).
+
+## Nilai koleksi dan companion
+Setiap barang langka perlu ciri visual yang mudah dikenali dan manfaat yang mengubah pilihan pemain. Hubungkan hasil kebun, memancing, eksplorasi, dungeon dan dekorasi rumah. Companion bisa menemani petualangan atau membantu pekerjaan pilihan pemain di rumah. Lihat [panduan dan kartu desain](12_RARITY_ACTIVITIES_COMPANIONS.md) untuk contoh dan batasannya.

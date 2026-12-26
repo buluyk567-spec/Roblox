@@ -17,6 +17,8 @@ Menanam → panen / fusion benih → craft senjata/armor → eksplorasi → dung
 - [Katalog terstruktur JSON](data/catalog.json) — 747 item, 294 senjata, 48 armor, 369 resep crafting, 208 kombinasi benih dan 28 resep naik rarity, 6 biome, 18 musuh termasuk 6 boss.
 - [Seed Fusion, benih & gear elemen v0.5](docs/07_SEED_FUSION.md) — 191 benih, delapan afinitas di setiap tier, termasuk 8 Divine eksklusif dari shrine.
 - [Resep Fusion dan skill](docs/08_FUSION.md) — 140 tanaman hasil kombinasi, 28 reaksi dan satu Divine dari shrine.
+- [Katalog NPC](docs/09_NPC_CATALOG.md) — 16 rancangan NPC ramah (10 Sanctuary, 6 biome); [data NPC](data/npcs.json).
+- [Katalog monster & boss](docs/10_MONSTER_CATALOG.md) — 12 monster biasa dan 6 boss, dikelompokkan per biome dengan stat dan loot.
 - [AGENTS.md](AGENTS.md) — aturan untuk coding agent.
 
 ## Mulai development

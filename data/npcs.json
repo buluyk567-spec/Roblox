@@ -1,0 +1,365 @@
+{
+  "version": "0.1-draft",
+  "language": "id",
+  "notes": "Registry NPC ramah; seluruh entri merupakan desain, bukan bukti implementasi. Aksi hanya tersedia jika sistem terkait aktif. Monster tetap di data/catalog.json.",
+  "npcs": [
+    {
+      "id": "sanctuary_guide",
+      "name": "Mira",
+      "role": "Pemandu Sanctuary",
+      "biome": "sanctuary",
+      "location": "Dekat spawn",
+      "disposition": "friendly",
+      "origin": "existing_role",
+      "stage": "slice",
+      "appearance": "Ramah, penasaran; jubah krem-hijau, buku peta.",
+      "function": "Memandu tutorial tanam, panen, craft, equip, eksplorasi dan clear dungeon pertama. Menjelaskan langkah berikut sesuai tutorialStep.",
+      "actions": [
+        "Panduan awal",
+        "Apa langkah selanjutnya?"
+      ],
+      "dialogue": "Tanah ini menyimpan sihir. Tanamlah Mossbud, lalu bawa seratnya ke forge.",
+      "availability": "Sejak spawn",
+      "sources": [
+        "docs/01_GAME_DESIGN.md",
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "forge_keeper",
+      "name": "Orin",
+      "role": "Pandai Besi",
+      "biome": "sanctuary",
+      "location": "Forge",
+      "disposition": "friendly",
+      "origin": "existing_role",
+      "stage": "slice",
+      "appearance": "Tenang dan praktis; apron kulit, sarung tangan logam.",
+      "function": "Membuka Forge untuk crafting weapon dan armor semua afinitas; preview resep, statistik dan equip. Menjelaskan enhancement +1 sampai +5 hanya setelah fitur tersebut stabil dan diaktifkan.",
+      "actions": [
+        "Buka Forge",
+        "Cara crafting",
+        "Enhancement (jika aktif)"
+      ],
+      "dialogue": "Bawa hasil panen dan mineral. Senjata yang kamu tempa menentukan caramu bertarung.",
+      "availability": "Sejak spawn; resep mengikuti unlock yang berlaku",
+      "sources": [
+        "docs/02_SYSTEMS.md",
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "garden_keeper",
+      "name": "Liora",
+      "role": "Penjaga Kebun",
+      "biome": "sanctuary",
+      "location": "Petak kebun",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "slice",
+      "appearance": "Sabar; topi kebun, keranjang dan aksesori daun.",
+      "function": "Menjelaskan pertumbuhan, panen, jumlah seed kembali, plot tier dan pemulihan resource awal sesuai aturan; membuka Garden. Tidak mengambil alih petak atau memanen otomatis.",
+      "actions": [
+        "Buka Kebun",
+        "Cara menanam",
+        "Bantuan benih awal (jika eligible)"
+      ],
+      "dialogue": "Benih yang dirawat akan membalasmu dengan bahan untuk menempa kekuatan.",
+      "availability": "Sejak spawn; plot tier mengikuti kunjungan biome",
+      "sources": [
+        "docs/01_GAME_DESIGN.md",
+        "docs/02_SYSTEMS.md"
+      ]
+    },
+    {
+      "id": "seed_sage",
+      "name": "Sylven",
+      "role": "Ahli Seed Forge",
+      "biome": "sanctuary",
+      "location": "Seed Forge",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Eksentrik; mantel biru tua, vial benih bercahaya.",
+      "function": "Membuka Gabungkan, Naik Rarity dan Recipe Journal; menjelaskan pasangan se-rarity, reaksi Fusion, larangan input Fusion dan Divine serta syarat biome. Tidak menjual atau memberi Divine.",
+      "actions": [
+        "Buka Seed Forge",
+        "Resep Fusion",
+        "Naik Rarity"
+      ],
+      "dialogue": "Api bertemu air, lahirlah uap. Tapi tak semua benih boleh dipadukan.",
+      "availability": "Ketika Seed Forge tersedia; syarat resep tetap berlaku",
+      "sources": [
+        "docs/02_SYSTEMS.md",
+        "docs/07_SEED_FUSION.md",
+        "docs/08_FUSION.md"
+      ]
+    },
+    {
+      "id": "alchemist",
+      "name": "Neris",
+      "role": "Alkemis",
+      "biome": "sanctuary",
+      "location": "Alchemy",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Analitis; jubah aqua, ikat pinggang botol ramuan.",
+      "function": "Membuka crafting potion, preview heal dan kebutuhan bahan; menjelaskan cooldown konsumsi.",
+      "actions": [
+        "Buka Alchemy",
+        "Pelajari potion"
+      ],
+      "dialogue": "Air dan hasil panen dapat menyelamatkanmu ketika pedang tidak cukup.",
+      "availability": "Ketika Alchemy tersedia",
+      "sources": [
+        "docs/02_SYSTEMS.md",
+        "docs/04_UI_AND_CONTENT.md"
+      ]
+    },
+    {
+      "id": "quartermaster",
+      "name": "Bram",
+      "role": "Pengelola Storage",
+      "biome": "sanctuary",
+      "location": "Gudang",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "slice",
+      "appearance": "Rapi; rompi cokelat, buku inventaris.",
+      "function": "Menjelaskan storage overflow dan membuka penyimpanan; barang penuh tidak hilang. Tidak membuka perdagangan atau menduplikasi item.",
+      "actions": [
+        "Buka Storage",
+        "Cek barang titipan"
+      ],
+      "dialogue": "Kalau tasmu penuh, barangmu tetap aman di sini.",
+      "availability": "Ketika Storage tersedia",
+      "sources": [
+        "docs/02_SYSTEMS.md"
+      ]
+    },
+    {
+      "id": "wardrobe_keeper",
+      "name": "Elara",
+      "role": "Penata Busana",
+      "biome": "sanctuary",
+      "location": "Wardrobe",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Kreatif; pakaian ungu lembut dengan pita dan alat jahit.",
+      "function": "Membuka preview avatar, kosmetik yang dimiliki, equip dan reset default; tidak mengubah power gear atau menjual kosmetik premium.",
+      "actions": [
+        "Buka Wardrobe",
+        "Preview",
+        "Kembalikan default"
+      ],
+      "dialogue": "Buat penampilanmu mencerminkan perjalananmu sendiri.",
+      "availability": "Ketika Wardrobe tersedia",
+      "sources": [
+        "docs/02_SYSTEMS.md",
+        "docs/04_UI_AND_CONTENT.md"
+      ]
+    },
+    {
+      "id": "portal_keeper",
+      "name": "Cael",
+      "role": "Penjaga Portal",
+      "biome": "sanctuary",
+      "location": "Area portal",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "slice",
+      "appearance": "Waspada; mantel nila, lentera rune.",
+      "function": "Membuka pemilihan biome, menjelaskan segel yang dibutuhkan dan rute pulang; portal mengecek unlock dan save yang valid, bukan NPC memberi akses gratis ke area terkunci.",
+      "actions": [
+        "Buka Portal",
+        "Cara membuka wilayah"
+      ],
+      "dialogue": "Setiap segel memulihkan satu jalur. Ke mana kau ingin pergi?",
+      "availability": "Sejak spawn; tujuan mengikuti unlock",
+      "sources": [
+        "docs/02_SYSTEMS.md",
+        "docs/04_UI_AND_CONTENT.md"
+      ]
+    },
+    {
+      "id": "combat_trainer",
+      "name": "Garran",
+      "role": "Instruktur Tempur",
+      "biome": "sanctuary",
+      "location": "Training ground",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "slice",
+      "appearance": "Tegas tapi suportif; armor ringan dan pedang latihan.",
+      "function": "Menjelaskan basic attack, Q skill, cooldown dan dodge; mengarahkan ke dummy untuk mencoba gear dan efek. Dummy tetap objek latihan, bukan NPC monster.",
+      "actions": [
+        "Panduan combat",
+        "Uji senjata"
+      ],
+      "dialogue": "Lihat gerakan lawan sebelum menyerang. Kekuatan saja tidak cukup.",
+      "availability": "Ketika dummy/combat tersedia",
+      "sources": [
+        "docs/01_GAME_DESIGN.md",
+        "docs/02_SYSTEMS.md"
+      ]
+    },
+    {
+      "id": "healer",
+      "name": "Ilyra",
+      "role": "Penjaga Healing Fountain",
+      "biome": "sanctuary",
+      "location": "Healing fountain",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Hangat; jubah putih dan aksen hijau muda.",
+      "function": "Menunjukkan fountain gratis yang memulihkan HP dan menjelaskan respawn tanpa kehilangan inventory. Fountain tetap bisa dipakai langsung.",
+      "actions": [
+        "Pulihkan HP",
+        "Info respawn"
+      ],
+      "dialogue": "Beristirahatlah. Kebun ini adalah tempatmu pulang.",
+      "availability": "Ketika fountain tersedia",
+      "sources": [
+        "docs/01_GAME_DESIGN.md",
+        "docs/02_SYSTEMS.md"
+      ]
+    },
+    {
+      "id": "verdant_naturalist",
+      "name": "Tarin",
+      "role": "Peneliti Alam",
+      "biome": "verdant",
+      "location": "Spawn aman dekat jalur sungai",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Antusias; syal hijau dan kantong sampel.",
+      "function": "Menunjukkan Grove Resin, cache benih awal, Slime Lumut dan Serigala Briar, entrance Reruntuhan Akar. Memberi tips telegraph akar Grove Warden.",
+      "actions": [
+        "Info wilayah",
+        "Material",
+        "Tips dungeon"
+      ],
+      "dialogue": "Ikuti aliran sungai, tetapi perhatikan akar yang mulai bergerak.",
+      "availability": "Verdant tersedia",
+      "sources": [
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "ashen_surveyor",
+      "name": "Veyra",
+      "role": "Penjelajah Vulkanik",
+      "biome": "ashen",
+      "location": "Spawn aman dekat reruntuhan",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Berani; mantel abu dan aksen tembaga.",
+      "function": "Memberi arah Cinder Ore, cache Rare dan Katedral Magma; menjelaskan gelombang api, marker meteor dan celah aman.",
+      "actions": [
+        "Info wilayah",
+        "Material",
+        "Tips dungeon"
+      ],
+      "dialogue": "Abu menutupi jejak, tapi cahaya magma masih menunjukkan jalan.",
+      "availability": "Ashen sudah terbuka",
+      "sources": [
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "frostveil_explorer",
+      "name": "Eirik",
+      "role": "Penjelajah Kristal",
+      "biome": "frostveil",
+      "location": "Spawn aman dekat gua",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Pendiam; mantel biru pucat dan kristal kecil.",
+      "function": "Menunjukkan Glacier Shard, cache Epic dan Makam Kristal; menjelaskan celah dinding es dan proyektil Glacier Sentinel.",
+      "actions": [
+        "Info wilayah",
+        "Material",
+        "Tips dungeon"
+      ],
+      "dialogue": "Di balik dinding es selalu ada celah. Jangan terburu-buru.",
+      "availability": "Frostveil sudah terbuka",
+      "sources": [
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "stormreach_wayfinder",
+      "name": "Sera",
+      "role": "Navigator Pulau Langit",
+      "biome": "stormreach",
+      "location": "Spawn aman di pulau utama",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Gesit; syal emas dan kompas angin.",
+      "function": "Menunjukkan Thunder Alloy, cache Legendary dan Menara Guntur; menjelaskan jalur aman dan pilar konduktor Tempest Sovereign.",
+      "actions": [
+        "Info wilayah",
+        "Material",
+        "Tips dungeon"
+      ],
+      "dialogue": "Badai punya ritmenya; tunggu celah sebelum melintas.",
+      "availability": "Stormreach sudah terbuka",
+      "sources": [
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "hollow_researcher",
+      "name": "Nyx",
+      "role": "Peneliti Kutukan",
+      "biome": "hollow",
+      "location": "Spawn aman di tepi kabut",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Misterius; mantel ungu gelap dan lampu rune.",
+      "function": "Menunjukkan Obsidian Echo, cache Mythic dan Kuil Hampa; menjelaskan portal bayangan, gravitasi dan clone Hollow Monarch.",
+      "actions": [
+        "Info wilayah",
+        "Material",
+        "Tips dungeon"
+      ],
+      "dialogue": "Jangan percaya pada setiap bayangan yang meniru gerakan sang raja.",
+      "availability": "Hollow sudah terbuka",
+      "sources": [
+        "docs/03_WORLD_AND_ENCOUNTERS.md"
+      ]
+    },
+    {
+      "id": "astral_shrine_keeper",
+      "name": "Aster",
+      "role": "Penjaga Shrine Astral",
+      "biome": "astral",
+      "location": "Spawn aman dekat jalur delapan shrine",
+      "disposition": "friendly",
+      "origin": "proposed_existing_feature",
+      "stage": "expansion",
+      "appearance": "Bijaksana; jubah gading, bordir bintang.",
+      "function": "Menjelaskan delapan shrine Divine, status klaim dan ritual tiga rune; mengarahkan ke Starsteel dan Observatorium Abadi. Contoh Confluence: Fire → Water → Lightning. Ritual tetap diselesaikan pemain sebelum boss jika mau; NPC tidak memberi Divine secara langsung.",
+      "actions": [
+        "Lihat Shrine",
+        "Info ritual",
+        "Tips dungeon"
+      ],
+      "dialogue": "Delapan cahaya menunggu untuk dibangunkan. Setiap benih memiliki ritualnya sendiri.",
+      "availability": "Astral sudah terbuka; shrine tidak perlu final boss clear",
+      "sources": [
+        "docs/03_WORLD_AND_ENCOUNTERS.md",
+        "docs/07_SEED_FUSION.md",
+        "docs/08_FUSION.md"
+      ]
+    }
+  ]
+}

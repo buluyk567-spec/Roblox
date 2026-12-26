@@ -33,3 +33,7 @@ Stylized fantasy konsisten, readable silhouette, skala karakter R15. Tiap biome 
 Seed Forge berada di Sanctuary. Hollow membuka plot seluruh afinitas Mythic; Astral memiliki 8 shrine satu per afinitas (termasuk Shrine of Genesis) dengan ritual tiga rune sebelum boss. Biome tidak membatasi afinitas crop atau gear. Rincian [07_SEED_FUSION.md](07_SEED_FUSION.md).
 
 Shrine of Confluence di Astral memberi Confluence Tree Seed melalui urutan Fire → Water → Lightning. [Detail ritual](08_FUSION.md).
+
+## Katalog karakter dan encounter
+- [NPC ramah per lokasi](09_NPC_CATALOG.md) — peran, fungsi, dialog, visual dan prioritas pembangunan; Guide sanctuary = Mira, Forge keeper = Orin.
+- [Monster & boss per biome](10_MONSTER_CATALOG.md) — ID, stats, loot dan pola visual. Angka tetap bersumber dari `data/catalog.json`.

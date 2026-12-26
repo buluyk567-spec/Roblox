@@ -11,3 +11,5 @@ Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_EN
 
 - Seed revision v0.2: preserve existing six seed visual models and IDs; classify Mythic. Use plants[] and seedFusion recipes, never infer one plant per biome. Genesis Heart is Divine and cannot be fused. Validate mechanics before polishing and expanding.
 - v0.5 supersedes previous fusion recipes. Read docs/08_FUSION.md. Separate Combine from Tier Upgrade. Reject Fusion and Divine rarity inputs in both. Mythic pairs are allowed only in Combine. Validate selection, bind harvest reaction to equipment instance, and preserve legacy saves.
+
+- NPC and encounter catalogs: read docs/09_NPC_CATALOG.md, data/npcs.json and docs/10_MONSTER_CATALOG.md when building characters. NPC entries are draft designs; only expose actions for implemented systems, keep direct station interactions. Use data/catalog.json enemies[] as authoritative stats/loot/IDs; monster doc visual suggestions do not change balance. Build NPCs alongside the corresponding playable features, not all at once.

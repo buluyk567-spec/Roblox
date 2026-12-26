@@ -1,0 +1,14 @@
+---
+name: edenforge-setup
+description: Check or set up the Edenforge Windows workstation, Codex project skills, Roblox Studio MCP, Keywright and optional Blender integration. Use for installation, connection or readiness checks.
+---
+
+# Setup Edenforge di Windows
+
+1. Pastikan sesi lokal Windows dan root Git Edenforge yang benar. Baca docs/13_CODEX_SKILLS.md. Jangan mencetak token, isi kredensial atau seluruh config. Jalankan pemeriksaan lokal `powershell.exe -NoProfile -File tools/check-edenforge.ps1` dari root. Bila kebijakan lokal memblokir script, periksa file dan jalankan pemeriksaan read-only setara tanpa menonaktifkan kebijakan.
+2. Bedakan tersedia di PATH, terinstal di luar PATH, terdaftar sebagai MCP, tersambung, dan lulus uji. Periksa instalasi Windows dan tool yang benar-benar terlihat di sesi. Gunakan codex mcp list jika CLI tersedia. Codex desktop tetap dapat dipakai tanpa memaksakan instalasi CLI kedua. Periksa nama skill yang terdeteksi dan duplikat global. Jangan menimpa skill pribadi.
+3. Gunakan koneksi Studio yang sudah ada. Panggil list_roblox_studios dan identifikasi place uji dari nama/path. Baca Workspace tanpa mengubahnya. Jika tidak terhubung, arahkan ke Assistant > Manage MCP Servers > Enable Studio as MCP server > Quick Connect, lalu mulai sesi baru. Hindari mendaftarkan server kedua.
+4. Jika diminta memasang yang kurang, periksa sumber resmi, versi dan izin. Tampilkan perubahan yang memerlukan persetujuan sistem. Jaga konfigurasi lama dan buat cadangan sebelum mengubahnya. Gunakan Node LTS yang didukung, minimal 22 untuk Keywright, Git dan npm/npx. Periksa paket keywright dan cocokkan dengan Barenton/keywright. Jalankan setup versi spesifik yang diperiksa, hanya untuk Codex. Minta pengguna mengaktifkan akses pada Place uji dan melakukan pairing di laptop. Jangan catat kode pairing. Verifikasi daftar rig dan akses baca.
+5. Untuk Blender cek versi yang kompatibel dengan skill, Python, uv/uvx dan panduan add-on. Gunakan MCP yang sudah kompatibel. Jika diperlukan, cek README ahujasid/mcp-for-blender untuk instalasi server dan add-on, lalu verifikasi scene kosong secara read-only. Cek kompatibilitas nama tool dengan skill animate-roblox-characters. Jangan download rig R6 untuk pekerjaan R15 tanpa kebutuhan. Tunda PhotoCraft, ffmpeg, Lune, Rojo, Wally dan layanan cloud sampai diperlukan.
+6. Jika pengguna meminta uji tulis, hanya di salinan Weapon Lab yang teridentifikasi. Buat satu dummy R15 atau gunakan rig uji, preview satu tebasan, cek Output dan screenshot, lalu bersihkan objek sementara. Jika tidak ada Lab, tetap lakukan pengecekan lain dan jelaskan apa yang perlu dibuka. Tidak ada publish, upload, atau perubahan ke dunia utama.
+7. Laporkan ringkas per komponen dalam bahasa Indonesia: versi, bukti uji, kendala dan aksi manual. Bedakan belum diuji dan gagal. Jika butuh restart, berikan prompt singkat untuk melanjutkan tanpa mengulang instalasi.

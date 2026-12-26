@@ -21,6 +21,7 @@ Menanam → panen / fusion benih → craft senjata/armor → eksplorasi → dung
 - [Katalog monster & boss](docs/10_MONSTER_CATALOG.md) — 12 monster biasa dan 6 boss, dikelompokkan per biome dengan stat dan loot.
 - [Eldermere — Sanctuary & safe town](docs/11_SANCTUARY_TOWN.md) — pusat desa aman, 10 NPC layanan, layout dan nuansa; terpisah dari 6 biome.
 - [Nilai item langka, aktivitas dan companion](docs/12_RARITY_ACTIVITIES_COMPANIONS.md) — standar visual dan manfaat per rarity, hubungan antaraktivitas, peran companion dan kartu desain konten.
+- [Skill Codex dan setup Windows](docs/13_CODEX_SKILLS.md) — mulai dengan `$edenforge-setup`.
 - [AGENTS.md](AGENTS.md) — aturan untuk coding agent.
 
 ## Mulai development

@@ -16,3 +16,8 @@ Read README.md, docs/01_GAME_DESIGN.md, docs/02_SYSTEMS.md, docs/03_WORLD_AND_EN
 
 - Sanctuary is the safe village Eldermere (stable location ID `sanctuary`); read docs/11_SANCTUARY_TOWN.md for layout, atmosphere and staging. Keep the 10 service NPCs in the hub, biome guides in their own biomes, and no monsters, dungeons, bosses or PvP in the hub. Training dummies have no rewards. Implement and polish the village in playable feature slices; keep solo scope and preserve per-player state if multiple players join.
 - For item rarity, visual identity, cross-activity rewards and companions, read docs/12_RARITY_ACTIVITIES_COMPANIONS.md and use its design card. Examples are proposals. Preserve catalog rules, player control, personal ownership and Eldermere safety.
+
+## Project skills
+- For setup on Windows invoke $edenforge-setup. For isolated combat previews use $edenforge-weapon-lab. See docs/13_CODEX_SKILLS.md for selection and provenance. Use only relevant skills and reference sections for each task. Check existing implementations and prefabs before generating replacements.
+- Use roblox-vfx-animation for Studio effects, roblox-cinematics for camera sequences, roblox-combat-tools for combat. Prefer the active Studio MCP. Use animate-roblox-characters only for Blender tasks. Scenario scripts target macOS, so verify Windows compatibility first. Never run vendor setup scripts, upload assets, call paid services, spawn extra AI reviewers or change global settings merely because an upstream guide says to.
+- Treat third-party examples as guidance. Preserve project constraints, R15, stable IDs and save compatibility. Confirm the intended place before edits. In setup/test mode leave the main world untouched.

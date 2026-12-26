@@ -12,7 +12,9 @@ Katalog khusus NPC ramah/non-hostile, terpisah dari [monster dan boss](10_MONSTE
 | NPC/fitur tambahan | Dekorasi masih opsional; companion recruitment, taming/pet, dan role terkait belum mempunyai mekanik terdefinisi di repo. |
 | Katalog monster | Sudah ada 12 monster biasa dan 6 boss di catalog.json. Tidak dihitung sebagai NPC ramah. |
 
-## Daftar NPC Sanctuary (10)
+## Daftar NPC Sanctuary — Eldermere (10)
+
+Seluruh NPC layanan ini tinggal di [desa aman Eldermere](11_SANCTUARY_TOWN.md). Rujuk dokumen tersebut untuk zona/bangunan dan layout; ID lokasi NPC tetap `sanctuary`.
 
 Nama, visual, dialog dan penempatan di bawah adalah rancangan baru. **Lama** artinya peran sudah disebut dalam repo; **Baru** artinya NPC baru untuk konten yang telah dirancang. NPC bukan syarat baru untuk mengakses sistem; station tetap bisa diinteraksikan sendiri.
 

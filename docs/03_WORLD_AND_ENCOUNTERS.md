@@ -1,5 +1,5 @@
 # World & encounter guide
-Enam biome utama, tiap area memiliki garden resource, dua musuh biasa, satu dungeon dan boss. Sanctuary terpisah sebagai hub. Semua nama, monster dan lore adalah rancangan baru yang boleh direvisi.
+Enam biome utama, tiap area memiliki garden resource, dua musuh biasa, satu dungeon dan boss. Sanctuary (Eldermere) terpisah sebagai safe town tanpa monster, dungeon, boss atau PvP. Semua nama, monster dan lore adalah rancangan baru yang boleh direvisi.
 
 | Biome | Nuansa | Material | Dungeon | Boss | Unlock |
 |---|---|---|---|---|---|
@@ -9,6 +9,14 @@ Enam biome utama, tiap area memiliki garden resource, dua musuh biasa, satu dung
 | Stormreach Isles | Pulau melayang, angin, badai | Semua afinitas Legendary, Thunder Alloy | Menara Guntur | Tempest Sovereign | Segel Embun Beku |
 | Hollow Wilds | Kabut ungu dan pohon terkutuk | Semua afinitas Mythic, Obsidian Echo | Kuil Hampa | Hollow Monarch | Segel Badai |
 | Astral Dominion | Kuil langit emas dan cahaya bintang | 8 benih Divine (shrine), Starsteel | Observatorium Abadi | Astral Architect | Segel Hampa |
+
+## Safe town — Eldermere
+
+| Lokasi | Akses | Nuansa | Fungsi |
+|---|---|---|---|
+| Eldermere (Sanctuary) | Awal, tanpa segel | Desa medieval fantasy yang hangat, Heartwood, aliran sungai, rumah kayu dan batu, lentera | Spawn, perkumpulan pemain, farming, crafting, fusion, alchemy, storage, wardrobe, heal, dummy latihan dan portal |
+
+Eldermere bukan biome combat dan tidak menambah tier. Semua 10 NPC layanan tinggal di desa; enam pemandu wilayah tetap di biome masing-masing. Lihat [desain safe town](11_SANCTUARY_TOWN.md).
 
 ## Desain eksplorasi
 Setiap biome memiliki spawn aman, cache benih pertama sesuai katalog (Astral: shrine), 3-5 node material, 2 jenis musuh, landmark, portal pulang serta entrance dungeon. Arahkan dari landmark, bukan map kosong besar. Gunakan jalur loop dengan beberapa cabang pendek dan satu treasure cache opsional. Respawn node sekitar 25 detik; mob dapat respawn untuk kebutuhan bahan, tetapi tidak memaksa grind. Katalog memiliki seed growth, yield, loot dan stat. Dungeon fokus pada encounter pendek dan dapat diulang; boss drop segel satu kali terjamin, bahan dapat diperoleh lagi. Tidak ada gate berbayar.

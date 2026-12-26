@@ -6,7 +6,7 @@ Fantasy action RPG + magical farming + crafting + dungeon exploration; stylized 
 Fantasy yang cozy di sanctuary tetapi makin misterius dan berbahaya saat eksplorasi. Gear menjadi sumber kekuatan utama; tidak ada level grind wajib. Tidak ada pay-to-win, Robux, gacha berbayar, atau real-money item.
 
 ## Premis ringan (opsional)
-Sanctuary adalah kebun yang tersisa setelah jalur energi alam terputus. Pemain adalah penjelajah bebas yang membudidayakan tanaman magis, menempa equipment, dan menghidupkan portal menuju enam wilayah. Setiap penjaga dungeon melindungi segel yang memulihkan salah satu jalur. Dialog pendek dan cerita dapat dikembangkan belakangan.
+Sanctuary (Eldermere) adalah desa aman yang tumbuh mengelilingi Heartwood dan kebun yang tersisa setelah jalur energi alam terputus. Pemain adalah penjelajah bebas yang membudidayakan tanaman magis, menempa equipment, dan menghidupkan portal menuju enam wilayah. Setiap penjaga dungeon melindungi segel yang memulihkan salah satu jalur. Dialog pendek dan cerita dapat dikembangkan belakangan.
 Tagline: Grow your power. Forge your destiny. Explore the unknown.
 
 ## Core loop
@@ -25,7 +25,9 @@ Farming benar-benar menghasilkan bahan gear, bukan cuma minigame penghasil uang.
 9. Ambil Segel Tunas (key permanen) dan portal Ashen Highlands terbuka.
 10. Pilih lanjut eksplorasi atau kembali berkebun; tidak ada tutorial yang memaksa menceritakan seluruh sistem sejak awal.
 
-## Sanctuary
+## Sanctuary — Eldermere
+Satu desa cozy medieval fantasy sebagai pusat pemain dan 10 NPC layanan, terpisah dari enam biome eksplorasi. Tidak ada monster, dungeon, boss atau PvP; hanya dummy latihan yang bisa dipukul tanpa loot. Detail [desain kota dan tata ruang](11_SANCTUARY_TOWN.md).
+
 Safe hub: kebun (3 plot awal), forge, Seed Forge, alchemy, storage, wardrobe, portal, dummy. Tidak ada musuh; HP dapat dipulihkan di healing fountain. Area dekorasi bisa ditambahkan bebas. Plot untuk biome baru terbuka ketika wilayah dikunjungi; sediakan 1 plot keluarga tanaman baru gratis tiap unlock. Tambahan plot opsional melalui progression, bukan uang nyata.
 
 ## Progression

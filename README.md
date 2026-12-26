@@ -19,6 +19,7 @@ Menanam → panen / fusion benih → craft senjata/armor → eksplorasi → dung
 - [Resep Fusion dan skill](docs/08_FUSION.md) — 140 tanaman hasil kombinasi, 28 reaksi dan satu Divine dari shrine.
 - [Katalog NPC](docs/09_NPC_CATALOG.md) — 16 rancangan NPC ramah (10 Sanctuary, 6 biome); [data NPC](data/npcs.json).
 - [Katalog monster & boss](docs/10_MONSTER_CATALOG.md) — 12 monster biasa dan 6 boss, dikelompokkan per biome dengan stat dan loot.
+- [Eldermere — Sanctuary & safe town](docs/11_SANCTUARY_TOWN.md) — pusat desa aman, 10 NPC layanan, layout dan nuansa; terpisah dari 6 biome.
 - [AGENTS.md](AGENTS.md) — aturan untuk coding agent.
 
 ## Mulai development

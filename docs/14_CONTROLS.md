@@ -73,7 +73,7 @@ Server menghitung selisih waktu kontak dan awal ketukan F yang valid dalam satu 
 
 Tutup jendela segera setelah berhasil. Cooldown F **1 detik** sejak ketukan diterima, apa pun hasilnya. Gunakan batas waktu dalam milidetik agar 100 dan 220 ms konsisten. Kirim hasil sekali per ID serangan dan indeks hit. Ikon dan bunyi panduan tidak menjamin keberhasilan.
 
-**Pengecualian.** Boss yang serangannya bisa ditangkis tetap menjalankan pola berikutnya. Proyektil pecah tanpa memantul. Keduanya bisa memberi umpan balik Perfect Parry, tanpa stun atau kesempatan balasan khusus. Hit susulan yang sudah dilepas tetap berbahaya. Efek tangkisan tidak memicu status elemen, heal, reaksi Fusion atau konsumsi Overload.
+**Pengecualian.** Boss yang serangannya bisa ditangkis tetap menjalankan pola berikutnya. Proyektil pecah tanpa memantul. Keduanya bisa memberi umpan balik Perfect Parry, tanpa stun atau kesempatan balasan khusus. Hit susulan yang sudah dilepas tetap berbahaya. Efek tangkisan tidak memicu status elemen atau heal.
 
 ### Gerak penyerang yang terkena stun
 

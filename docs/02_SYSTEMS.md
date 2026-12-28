@@ -10,8 +10,8 @@ R15 default movement/respawn, avatar bebas; pilihan rambut, pakaian, armor dan k
 - Weapon & armor equipped berdasarkan ID/instance; simpan upgrade per instance. Keys tidak dikonsumsi. Tidak ada perdagangan antarpemain untuk scope pribadi.
 
 ## Farming
-Plot bisa Empty / Growing / Mature. Interact untuk pilih benih yang tersedia; server consume 1 seed, catat plantedAt (timestamp), plant ID, plot ID; progress dihitung dari timestamp server, bukan jumlah frame. Visual seedling 0–33%, growing 34–99%, mature 100%. Panen sekali saja: output sesuai plants[]: Uncommon–Legendary 2 seed terjamin, Mythic/Divine 1; tanpa bonus seed acak pada v0.5. Tidak ada crop mati karena offline. Progress tumbuh ketika bepergian atau keluar, berlaku untuk save valid. Tidak perlu menyiram berulang di MVP; air sebagai bahan alchemy. Lahan tier (semua afinitas) dibuka setelah kunjungan biome, bukan RNG. Mutasi optional: 5% panen memberi +1 material (bukan material wajib atau gate); dapat dikembangkan menjadi variasi kosmetik nanti. Buat plot dan crop sebagai template reusable.
-Saat portal kembali, reconstruct visual dari state save; Farm UI menunjukkan waktu tersisa, hasil, tombol panen. Sediakan resource recovery gratis bila inventory awal bermasalah; cache sesuai katalog tersedia sekali per unlock, plus loot biasa; Divine hanya dari 8 shrine eksklusif di Astral, bukan loot.
+Plot bisa Empty / Growing / Mature. Interact untuk pilih benih yang tersedia; server consume 1 seed, catat plantedAt (timestamp), plant ID, plot ID; progress dihitung dari timestamp server, bukan jumlah frame. Visual seedling 0–33%, growing 34–99%, mature 100%. Panen sekali saja: output sesuai plants[]: Uncommon–Legendary 2 seed terjamin, Mythic/Divine 1; tanpa bonus seed acak pada v0.6. Tidak ada crop mati karena offline. Progress tumbuh ketika bepergian atau keluar, berlaku untuk save valid. Tidak perlu menyiram berulang di MVP; air sebagai bahan alchemy. Lahan tier (semua afinitas) dibuka setelah kunjungan biome, bukan RNG. Mutasi optional: 5% panen memberi +1 material (bukan material wajib atau gate); dapat dikembangkan menjadi variasi kosmetik nanti. Buat plot dan crop sebagai template reusable.
+Saat portal kembali, reconstruct visual dari state save; Farm UI menunjukkan waktu tersisa, hasil, tombol panen. Sediakan resource recovery gratis bila inventory awal bermasalah; cache sesuai katalog tersedia sekali per unlock, plus loot biasa; Divine hanya dari 6 shrine eksklusif di Astral, bukan loot.
 
 ## Combat
 Ikuti [panduan hotbar dan kontrol](14_CONTROLS.md) serta [konfigurasi awal](../data/controls.json). Tombol 1–3 memilih senjata, 4–5 memakai ramuan. Equip senjata otomatis mengaktifkan shift lock. Klik kiri untuk Light Attack, Z/X/C/V untuk Skill 1, Skill 2, Ultimate dan Divine Skill sesuai slot yang tersedia. Shift untuk [dash](14_CONTROLS.md#dash), F untuk [parry](14_CONTROLS.md#parry), E untuk interaksi dan I untuk inventory. Dash dan parry adalah aksi umum di luar slot skill rarity.
@@ -26,18 +26,18 @@ Buka [katalog senjata](06_ITEM_CATALOG.md#senjata) dan pilih nama item untuk mel
 
 | Rarity | Aksi yang tersedia | Perubahan |
 | --- | --- | --- |
-| Uncommon | Light Attack | Kombo dasar dengan jejak elemen. Tidak memicu status atau Fusion. |
+| Uncommon | Light Attack | Kombo dasar dengan jejak elemen. Tidak memicu status. |
 | Rare | Light Attack + Skill 1 | Aksi aktif khas kelas dan pemicu afinitas pertama. |
 | Epic | Light Attack + Skill 1–2 | Skill 2 menawarkan cara lain mengatur jarak atau area. |
 | Legendary | Light Attack + Skill 1–3 | Skill 3 adalah Ultimate. |
 | Mythic | Light Attack + Skill 1–3 | Ultimate menambah fase, siluet besar dan penutup khas afinitas. |
 | Divine | Light Attack + Skill 1–3 + Divine Skill | Pertahankan koreografi Mythic. Divine Skill adalah aksi terpisah yang eksklusif untuk rarity ini. |
 
-Common tetap memakai kit latihan lama, termasuk Skill 1 untuk mencoba kelas. Saat berpindah ke Uncommon, lepas tombol latihan. Jangan bawa skill senjata sebelumnya. Celestial (ID elemen `divine`) terpisah dari rarity Divine. Contohnya Glowseed Sword hanya punya Light Attack dan Worldheart Sword punya Divine Skill Nature.
+Common tetap memakai kit latihan lama, termasuk Skill 1 untuk mencoba kelas. Saat berpindah ke Uncommon, lepas tombol latihan. Jangan bawa skill senjata sebelumnya. Celestial (ID elemen `divine`) terpisah dari rarity Divine. Contohnya Briarblade hanya punya Light Attack dan Worldheart Sword punya Divine Skill Nature.
 
 - Baca `items[].actions` pada senjata, berdasarkan `slot` (light, skill1, skill2, ultimate, divineSkill). Setiap entri memuat nama, gerakan dan visual. Field `skill` menyimpan parameter Skill 1 saja dan absen di Uncommon. Validasi slot dari senjata terpasang di server. Jangan mengisi slot kosong lewat fallback.
 - Light Attack mengikuti damage dan interval senjata per input. Bagi damage satu aksi di antara kontak, termasuk panah ganda, gelombang balik dan ledakan. Jangan mengalikan damage dengan jumlah partikel. Multiplier dan cooldown untuk Skill 2 ke atas belum ditetapkan. Uji sebelum mengaktifkan slot baru di game.
-- Untuk skill aktif, terapkan efek afinitas pada kontak valid pertama per target per penggunaan. Patuhi batas tiap efek, termasuk Radiance sekali untuk pemilik dengan jeda internal 12 detik dan Shock tanpa pantulan berantai. Boss kebal kontrol keras. Fusion mengikuti [aturan inti](08_FUSION.md#arsenal), maksimal satu reaksi per penggunaan. Light Attack Fusion hanya bisa mengonsumsi tanda Overload yang sudah ada sesuai aturan.
+- Untuk skill aktif, terapkan efek afinitas pada kontak valid pertama per target per penggunaan. Patuhi batas tiap efek, termasuk Radiance sekali untuk pemilik dengan jeda internal 12 detik dan Shock tanpa pantulan berantai. Boss kebal kontrol keras.
 - Gerak maju dan mundur berhenti di penghalang. Sisakan batas area dan arah serangan pada Reduce VFX. Kurangi bayangan, partikel dan lapisan langit terlebih dahulu. Siluet makhluk serta properti panggung hanya visual.
 - Uji pergantian Divine → Uncommon saat Ultimate masih terlihat, coba aktivasi slot yang sudah hilang dan pastikan server menolaknya. Bandingkan satu kelas pada Legendary, Mythic dan Divine, lalu cek dua kelas berbeda dengan elemen sama.
 
@@ -49,7 +49,7 @@ Portal memiliki ID, destination, entry spawn, lock reason. Simpan dahulu, pindah
 World unlock disimpan melalui key boss. Setiap portal tampilkan requirement dan tujuan. Jika teleport gagal, pemain tetap di sumber dengan data utuh.
 
 ## Save
-Profil server: schemaVersion, inventory (stack dan equipment instance), equipped, hotbar (referensi slot, lihat [aturan pemuatan](14_CONTROLS.md#hotbar-dan-hud)), avatar cosmetics, plots, unlockedBiomes, visitedBiomes, firstClearFlags, recipeUnlocks, discoveredFusions, shrineClaimFlags, seedMigrationVersion, tutorialStep, checkpoint. Gunakan DataStoreService jika experience tersimpan dan API akses test terkonfigurasi; implement retry, UpdateAsync, autosave berkala dan sebelum teleport, perlindungan session/duplikasi; jika save gagal jangan hapus state atau berpindah. Saat local test tanpa API, fallback session saja dengan pesan "Progress sesi ini tidak disimpan." Tidak klaim persistent sebelum diuji. Jangan menaruh data pribadi, token, atau credentials ke repo.
+Profil server: schemaVersion, inventory (stack dan equipment instance), equipped, hotbar (referensi slot, lihat [aturan pemuatan](14_CONTROLS.md#hotbar-dan-hud)), avatar cosmetics, plots, unlockedBiomes, visitedBiomes, firstClearFlags, recipeUnlocks, shrineClaimFlags, seedMigrationVersion, tutorialStep, checkpoint. Gunakan DataStoreService jika experience tersimpan dan API akses test terkonfigurasi; implement retry, UpdateAsync, autosave berkala dan sebelum teleport, perlindungan session/duplikasi; jika save gagal jangan hapus state atau berpindah. Saat local test tanpa API, fallback session saja dengan pesan "Progress sesi ini tidak disimpan." Tidak klaim persistent sebelum diuji. Jangan menaruh data pribadi, token, atau credentials ke repo.
 
 ## Acceptance test sederhana
 - Spawn → tanam → tunggu → panen; seed kembali sesuai tier, material bertambah tepat sekali.
@@ -58,10 +58,8 @@ Profil server: schemaVersion, inventory (stack dan equipment instance), equipped
 - Dungeon clear → key pertama → portal terbuka; teleport/load/return tidak menghilangkan inventory, plot timer terus jalan.
 - Rejoin (jika DataStore aktif) memulihkan state; cek tidak ada error dan target performa dengan arena sungguhan.
 
-## Seed Fusion
-Seed Forge memisahkan Gabungkan (208 pasangan dari Uncommon sampai Mythic) dan Naik Rarity (28 resep). Kedua aksi menolak Fusion, Divine dan input beda rarity. Lihat [aturan](08_FUSION.md#aturan).
+## Seed Forge dan afinitas
 
-## Afinitas lintas rarity v0.5
-Nature, Fire, Water, Ice, Lightning, Void, Celestial dan Fusion tersedia di semua tier Uncommon–Divine. Gear satu rarity dan archetype mempunyai baseline stats sama; crop menentukan elemen, ore tier universal. Status Water Soaked mengurangi damage serangan target 15% selama 3 detik tanpa stacking; efek lain mengikuti affinities katalog. Tidak ada hard elemental gate. Divine tetap tidak dapat difusion. Gunakan [07_SEED_FUSION.md](07_SEED_FUSION.md) untuk seluruh aturan baru.
+Ikuti [benih dan gear](07_SEEDS.md). Seed Forge menawarkan 16 resep Naik Rarity. Hanya Nature, Fire, Ice dan Lightning tersedia di Uncommon sampai Legendary. Cache Hollow menyediakan dua afinitas tambahan di Mythic. Astral membuka enam benih Divine. Gunakan Spring Water sebagai bahan netral Alchemy.
 
-Fusion memakai reactionId dari inti. Untuk harvest_selected_crop, validasi panen spesifik, tier dan pilihan tunggal dari item atau alternatives. Simpan reactionId dan ID crop pada instance. Lihat [aturan](08_FUSION.md#arsenal).
+Saat membaca profil lama, pertahankan data ID yang tidak dikenal secara terpisah dan keluarkan dari slot aktif tanpa menghapus inventaris asli. Cadangkan profil sebelum migrasi. Untuk riwayat Naik Rarity, cocokkan berdasarkan benih hasil dan simpan dengan ID resep aktif. Jangan memberikan hadiah ganda saat memuat ulang.

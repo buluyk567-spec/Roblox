@@ -14,7 +14,7 @@ Enam biome utama, tiap area memiliki garden resource, dua musuh biasa, satu dung
 
 | Lokasi | Akses | Nuansa | Fungsi |
 |---|---|---|---|
-| Eldermere (Sanctuary) | Awal, tanpa segel | Desa medieval fantasy yang hangat, Heartwood, aliran sungai, rumah kayu dan batu, lentera | Spawn, perkumpulan pemain, farming, crafting, fusion, alchemy, storage, wardrobe, heal, dummy latihan dan portal |
+| Eldermere (Sanctuary) | Awal, tanpa segel | Desa medieval fantasy yang hangat, Heartwood, aliran sungai, rumah kayu dan batu, lentera | Spawn, perkumpulan pemain, farming, crafting, peningkatan benih, alchemy, storage, wardrobe, heal, dummy latihan dan portal |
 
 Eldermere bukan biome combat dan tidak menambah tier. Semua 10 NPC layanan tinggal di desa; enam pemandu wilayah tetap di biome masing-masing. Lihat [desain safe town](11_SANCTUARY_TOWN.md).
 
@@ -38,9 +38,8 @@ Stylized fantasy konsisten, readable silhouette, skala karakter R15. Tiap biome 
 - Portal locked: "Segel Tunas diperlukan untuk membuka jalur ke Ashen Highlands."
 - First boss clear: "Segel telah ditemukan. Jalur baru terbuka di Sanctuary."
 
-Seed Forge berada di Sanctuary. Hollow membuka plot seluruh afinitas Mythic; Astral memiliki 8 shrine satu per afinitas (termasuk Shrine of Genesis) dengan ritual tiga rune sebelum boss. Biome tidak membatasi afinitas crop atau gear. Rincian [07_SEED_FUSION.md](07_SEED_FUSION.md).
+Seed Forge berada di Sanctuary. Hollow membuka plot seluruh afinitas Mythic; Astral memiliki 6 shrine satu per afinitas (termasuk Shrine of Genesis) dengan ritual tiga rune sebelum boss. Biome tidak membatasi afinitas crop atau gear. Rincian [07_SEEDS.md](07_SEEDS.md).
 
-Shrine of Confluence di Astral memberi Confluence Tree Seed melalui urutan Fire → Water → Lightning. [Detail ritual](08_FUSION.md).
 
 ## Katalog karakter dan encounter
 - [NPC ramah per lokasi](09_NPC_CATALOG.md) — peran, fungsi, dialog, visual dan prioritas pembangunan; Guide sanctuary = Mira, Forge keeper = Orin.

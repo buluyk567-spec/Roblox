@@ -4,7 +4,7 @@
 
 Pemain yang pulang ke Eldermere bisa memilih merawat kebun, memancing, memamerkan koleksi, atau menyiapkan ekspedisi. Setiap kegiatan punya hasil yang memuaskan saat itu juga dan membuka alasan untuk mencoba kegiatan lain.
 
-Gunakan panduan ini saat merancang konten. Nama, kemampuan, dan jalur hadiah contoh di bawah masih usulan. [Katalog](../data/catalog.json), [aturan sistem](02_SYSTEMS.md), [Fusion](08_FUSION.md), dan [aturan Eldermere](11_SANCTUARY_TOWN.md) tetap berlaku. Dokumen ini tidak menambah drop, resep, atau fitur aktif.
+Gunakan panduan ini saat merancang konten. Nama, kemampuan, dan jalur hadiah contoh di bawah masih usulan. [Katalog](../data/catalog.json), [aturan sistem](02_SYSTEMS.md), [benih](07_SEEDS.md), dan [aturan Eldermere](11_SANCTUARY_TOWN.md) tetap berlaku. Dokumen ini tidak menambah drop, resep, atau fitur aktif.
 
 ## Apa yang membuat barang terasa langka?
 
@@ -70,7 +70,7 @@ Setiap companion punya kebiasaan, animasi kerja, keahlian dan batas. Pemain memi
 | Usulan | Peran dan perilaku | Kendali pemain |
 |---|---|---|
 | **Emberpaw**, rubah bara | Di dungeon, telinganya tegak saat bahaya datang. Ia memberi peringatan dan bisa mengalihkan satu musuh biasa sebentar. | Pemain menentukan kapan memberi perintah. Tidak menarik boss, menyelesaikan ruangan atau mengambil loot. |
-| **Spriglet**, tunas berkaki akar | Membawa benih ke petak, menanam sesuai antrean, lalu memetik tanaman matang dengan sulurnya. | Pilih petak dan benih, lalu aktifkan tanam atau panen secara terpisah. Tidak menggabungkan, memanen tanaman yang ditandai untuk Splash, atau menanam ulang tanpa izin. |
+| **Spriglet**, tunas berkaki akar | Membawa benih ke petak, menanam sesuai antrean, lalu memetik tanaman matang dengan sulurnya. | Pilih petak dan benih, lalu aktifkan tanam atau panen secara terpisah. Tidak menaikkan rarity, memanen tanaman yang ditandai untuk Splash, atau menanam ulang tanpa izin. |
 | **Oakbell**, burung hantu kayu | Berpatroli di pagar, membunyikan lonceng saat tamu datang dan menunjukkan bedeng siap panen ketika pemilik pulang. | Pemilik memilih pemberitahuan. Eldermere tetap aman, tanpa raid, pencurian atau serangan terhadap tamu. |
 | **Ripplefin**, berang-berang bersirip | Menunjuk riak ikan dan memberi isyarat saat umpan disambar. | Pemain melempar kail dan menarik ikan sendiri. Tidak menjamin tangkapan langka. |
 | **Glimmerwing**, ngengat lentera | Menyorot jejak bahan yang pernah ditemukan dan menerangi jalan pulang di gua. | Pemain memilih bahan di jurnal. Hanya bekerja di area yang sudah terbuka. |

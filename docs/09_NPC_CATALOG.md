@@ -23,7 +23,7 @@ Nama, visual, dialog dan penempatan di bawah adalah rancangan baru. **Lama** art
 | Mira | Pemandu Sanctuary | Dekat spawn | Lama, diberi nama | Memandu tutorial tanam, panen, craft, equip, eksplorasi dan clear dungeon pertama. Menjelaskan langkah berikut sesuai tutorialStep. |
 | Orin | Pandai Besi | Forge | Lama, diberi nama | Membuka Forge untuk crafting weapon dan armor semua afinitas; preview resep, statistik dan equip. Menjelaskan enhancement +1 sampai +5 hanya setelah fitur tersebut stabil dan diaktifkan. |
 | Liora | Penjaga Kebun | Petak kebun | Baru | Menjelaskan pertumbuhan, panen, jumlah seed kembali, plot tier dan pemulihan resource awal sesuai aturan; membuka Garden. Tidak mengambil alih petak atau memanen otomatis. |
-| Sylven | Ahli Seed Forge | Seed Forge | Baru | Membuka Gabungkan, Naik Rarity dan Recipe Journal; menjelaskan pasangan se-rarity, reaksi Fusion, larangan input Fusion dan Divine serta syarat biome. Tidak menjual atau memberi Divine. |
+| Sylven | Ahli Seed Forge | Seed Forge | Baru | Membuka Naik Rarity dan Recipe Journal. Menjelaskan kebutuhan dua benih utama identik dan syarat biome. Tidak menjual atau memberi Divine. |
 | Neris | Alkemis | Alchemy | Baru | Membuka crafting potion, preview heal dan kebutuhan bahan; menjelaskan cooldown konsumsi. |
 | Bram | Pengelola Storage | Gudang | Baru | Menjelaskan storage overflow dan membuka penyimpanan; barang penuh tidak hilang. Tidak membuka perdagangan atau menduplikasi item. |
 | Elara | Penata Busana | Wardrobe | Baru | Membuka preview avatar, kosmetik yang dimiliki, equip dan reset default; tidak mengubah power gear atau menjual kosmetik premium. |
@@ -42,7 +42,7 @@ Rancangan NPC tambahan agar tiap biome memiliki identitas dan petunjuk eksploras
 | Frostveil Peaks | Eirik | Penjelajah Kristal | Spawn aman dekat gua | Menunjukkan Glacier Shard, cache Epic dan Makam Kristal; menjelaskan celah dinding es dan proyektil Glacier Sentinel. |
 | Stormreach Isles | Sera | Navigator Pulau Langit | Spawn aman di pulau utama | Menunjukkan Thunder Alloy, cache Legendary dan Menara Guntur; menjelaskan jalur aman dan pilar konduktor Tempest Sovereign. |
 | Hollow Wilds | Nyx | Peneliti Kutukan | Spawn aman di tepi kabut | Menunjukkan Obsidian Echo, cache Mythic dan Kuil Hampa; menjelaskan portal bayangan, gravitasi dan clone Hollow Monarch. |
-| Astral Dominion | Aster | Penjaga Shrine Astral | Spawn aman dekat jalur delapan shrine | Menjelaskan delapan shrine Divine, status klaim dan ritual tiga rune; mengarahkan ke Starsteel dan Observatorium Abadi. Contoh Confluence: Fire → Water → Lightning. Ritual tetap diselesaikan pemain sebelum boss jika mau; NPC tidak memberi Divine secara langsung. |
+| Astral Dominion | Aster | Penjaga Shrine Astral | Spawn aman dekat jalur enam shrine | Menjelaskan enam shrine Divine, status klaim dan ritual tiga rune; mengarahkan ke Starsteel dan Observatorium Abadi. Ritual tetap diselesaikan pemain sebelum boss jika mau; NPC tidak memberi Divine secara langsung. |
 
 ## Ensiklopedia karakter & interaksi
 
@@ -77,9 +77,9 @@ Rancangan NPC tambahan agar tiap biome memiliki identitas dan petunjuk eksploras
 
 - ID: `seed_sage`
 - Visual & sifat: Eksentrik; mantel biru tua, vial benih bercahaya.
-- Interaksi: Buka Seed Forge · Resep Fusion · Naik Rarity
+- Interaksi: Buka Seed Forge · Jurnal Resep · Naik Rarity
 - Ketersediaan: Ketika Seed Forge tersedia; syarat resep tetap berlaku.
-- Dialog contoh: “Api bertemu air, lahirlah uap. Tapi tak semua benih boleh dipadukan.”
+- Dialog contoh: “Bawa dua Mossbud setelah mengunjungi Ashen. Kita bisa menumbuhkan Briarflame.”
 - Prioritas: setelah sistem terkait atau biome siap.
 
 ### Neris — Alkemis
@@ -187,7 +187,7 @@ Rancangan NPC tambahan agar tiap biome memiliki identitas dan petunjuk eksploras
 - Visual & sifat: Bijaksana; jubah gading, bordir bintang.
 - Interaksi: Lihat Shrine · Info ritual · Tips dungeon
 - Ketersediaan: Astral sudah terbuka; shrine tidak perlu final boss clear.
-- Dialog contoh: “Delapan cahaya menunggu untuk dibangunkan. Setiap benih memiliki ritualnya sendiri.”
+- Dialog contoh: “Enam cahaya menunggu untuk dibangunkan. Setiap benih memiliki ritualnya sendiri.”
 - Prioritas: setelah sistem terkait atau biome siap.
 
 ## Ide NPC untuk konten berikutnya (belum masuk registry aktif)
@@ -205,6 +205,6 @@ Tidak otomatis menambahkan mata uang, shop/trade, quest wajib, companion, pet, a
 - Gunakan satu template NPC ramah (R15 atau rig yang cocok), idle dan dialog/interaksi E; variasi model/warna/aksesori berdasarkan katalog. Tidak perlu menyiapkan 16 rig berbeda sebelum gameplay awal playable.
 - Interaksi dan dialog membuka sistem yang benar-benar telah tersedia; sembunyikan aksi yang belum diimplementasikan. UI dan dialog Indonesia, nama karakter tidak berubah ketika lokalisasi.
 - Hub aman dan NPC ramah tidak dapat diserang. Pemandu biome tinggal di spawn aman, tidak ikut combat.
-- Hubungkan action ke handler yang sudah ada dengan validasi server, jangan duplikasi aturan inventaris, crafting, fusion, shrine, portal atau heal. Tidak ada hadiah baru dari dialog selain mekanik resmi yang dirujuk.
+- Hubungkan action ke handler yang sudah ada dengan validasi server, jangan duplikasi aturan inventaris, crafting, peningkatan benih, shrine, portal atau heal. Tidak ada hadiah baru dari dialog selain mekanik resmi yang dirujuk.
 - Pertama bangun Mira, Orin dan NPC lain jika dibutuhkan pada slice; perbaiki visual sambil uji fitur. Buat NPC lainnya saat fitur atau biome terkait siap.
 - ID tetap; `origin` menjelaskan asal peran, bukan status implementasi. `stage` adalah prioritas, bukan ketentuan wajib. Rancangan tampilan dan dialog boleh disempurnakan bersama pemilik.

@@ -1,14 +1,12 @@
-# Katalog Item Edenforge v0.5
+# Katalog Item Edenforge v0.6
 
-Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtest; lihat [Seed Fusion & Elemental Gear](07_SEED_FUSION.md). Afinitas terpisah dari rarity; semua model baru masih rencana.
+Data otoritatif: [catalog.json](../data/catalog.json). Semua angka untuk playtest; lihat [Benih dan gear](07_SEEDS.md). Afinitas terpisah dari rarity; semua model baru masih rencana.
 
 [Senjata](#senjata) · [Armor](#armor) · [Benih](#benih) · [Material](#material) · [Ramuan](#ramuan) · [Key Item](#key-item) · [Tool](#tool)
 
-[Resep lengkap per pasangan](08_FUSION.md#resep) · [Efek setiap reaksi](08_FUSION.md#reaksi)
-
 ## Senjata
 
-Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan skill](02_SYSTEMS.md#skill-senjata) · [Reaksi Fusion](08_FUSION.md#reaksi)
+Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan skill](02_SYSTEMS.md#skill-senjata)
 
 [Sword](skills/sword.md) · [Staff](skills/staff.md) · [Bow](skills/bow.md) · [Greatsword](skills/greatsword.md) · [Twin Daggers](skills/daggers.md) · [Grimoire](skills/grimoire.md)
 
@@ -39,12 +37,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Flarebud Greatsword](skills/greatsword.md#flarebud-greatsword) | Uncommon | Fire | **Light Attack** · Ember Iron Pendulum<br>13 DMG · 1.65 dtk | forge: 4 Flare Pollen + 3 Grove Resin |
 | [Flarebud Twin Daggers](skills/daggers.md#flarebud-twin-daggers) | Uncommon | Fire | **Light Attack** · Ember Twin Flick<br>5 DMG · 0.46 dtk | forge: 4 Flare Pollen + 3 Grove Resin |
 | [Flarebud Grimoire](skills/grimoire.md#flarebud-grimoire) | Uncommon | Fire | **Light Attack** · Ember Ink Lance<br>6 DMG · 1.1 dtk | forge: 4 Flare Pollen + 3 Grove Resin |
-| [Dewdrop Sword](skills/sword.md#dewdrop-sword) | Uncommon | Water | **Light Attack** · Tidal Edge Dance<br>8 DMG · 0.8 dtk | forge: 4 Dew Pearl + 3 Grove Resin |
-| [Dewdrop Staff](skills/staff.md#dewdrop-staff) | Uncommon | Water | **Light Attack** · Tidal Pulse Bolt<br>7 DMG · 0.95 dtk | forge: 4 Dew Pearl + 3 Grove Resin |
-| [Dewdrop Bow](skills/bow.md#dewdrop-bow) | Uncommon | Water | **Light Attack** · Tidal Quick Fletch<br>8 DMG · 1 dtk | forge: 4 Dew Pearl + 3 Grove Resin |
-| [Dewdrop Greatsword](skills/greatsword.md#dewdrop-greatsword) | Uncommon | Water | **Light Attack** · Tidal Iron Pendulum<br>13 DMG · 1.65 dtk | forge: 4 Dew Pearl + 3 Grove Resin |
-| [Dewdrop Twin Daggers](skills/daggers.md#dewdrop-twin-daggers) | Uncommon | Water | **Light Attack** · Tidal Twin Flick<br>5 DMG · 0.46 dtk | forge: 4 Dew Pearl + 3 Grove Resin |
-| [Dewdrop Grimoire](skills/grimoire.md#dewdrop-grimoire) | Uncommon | Water | **Light Attack** · Tidal Ink Lance<br>6 DMG · 1.1 dtk | forge: 4 Dew Pearl + 3 Grove Resin |
 | [Snowbud Sword](skills/sword.md#snowbud-sword) | Uncommon | Ice | **Light Attack** · Frost Edge Dance<br>8 DMG · 0.8 dtk | forge: 4 Snow Fiber + 3 Grove Resin |
 | [Snowbud Staff](skills/staff.md#snowbud-staff) | Uncommon | Ice | **Light Attack** · Frost Pulse Bolt<br>7 DMG · 0.95 dtk | forge: 4 Snow Fiber + 3 Grove Resin |
 | [Snowbud Bow](skills/bow.md#snowbud-bow) | Uncommon | Ice | **Light Attack** · Frost Quick Fletch<br>8 DMG · 1 dtk | forge: 4 Snow Fiber + 3 Grove Resin |
@@ -57,24 +49,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Sparkgrass Greatsword](skills/greatsword.md#sparkgrass-greatsword) | Uncommon | Lightning | **Light Attack** · Volt Iron Pendulum<br>13 DMG · 1.65 dtk | forge: 4 Spark Filament + 3 Grove Resin |
 | [Sparkgrass Twin Daggers](skills/daggers.md#sparkgrass-twin-daggers) | Uncommon | Lightning | **Light Attack** · Volt Twin Flick<br>5 DMG · 0.46 dtk | forge: 4 Spark Filament + 3 Grove Resin |
 | [Sparkgrass Grimoire](skills/grimoire.md#sparkgrass-grimoire) | Uncommon | Lightning | **Light Attack** · Volt Ink Lance<br>6 DMG · 1.1 dtk | forge: 4 Spark Filament + 3 Grove Resin |
-| [Shadebud Sword](skills/sword.md#shadebud-sword) | Uncommon | Void | **Light Attack** · Umbral Edge Dance<br>8 DMG · 0.8 dtk | forge: 4 Shade Fiber + 3 Grove Resin |
-| [Shadebud Staff](skills/staff.md#shadebud-staff) | Uncommon | Void | **Light Attack** · Umbral Pulse Bolt<br>7 DMG · 0.95 dtk | forge: 4 Shade Fiber + 3 Grove Resin |
-| [Shadebud Bow](skills/bow.md#shadebud-bow) | Uncommon | Void | **Light Attack** · Umbral Quick Fletch<br>8 DMG · 1 dtk | forge: 4 Shade Fiber + 3 Grove Resin |
-| [Shadebud Greatsword](skills/greatsword.md#shadebud-greatsword) | Uncommon | Void | **Light Attack** · Umbral Iron Pendulum<br>13 DMG · 1.65 dtk | forge: 4 Shade Fiber + 3 Grove Resin |
-| [Shadebud Twin Daggers](skills/daggers.md#shadebud-twin-daggers) | Uncommon | Void | **Light Attack** · Umbral Twin Flick<br>5 DMG · 0.46 dtk | forge: 4 Shade Fiber + 3 Grove Resin |
-| [Shadebud Grimoire](skills/grimoire.md#shadebud-grimoire) | Uncommon | Void | **Light Attack** · Umbral Ink Lance<br>6 DMG · 1.1 dtk | forge: 4 Shade Fiber + 3 Grove Resin |
-| [Glowseed Sword](skills/sword.md#glowseed-sword) | Uncommon | Celestial | **Light Attack** · Astral Edge Dance<br>8 DMG · 0.8 dtk | forge: 4 Glow Pollen + 3 Grove Resin |
-| [Glowseed Staff](skills/staff.md#glowseed-staff) | Uncommon | Celestial | **Light Attack** · Astral Pulse Bolt<br>7 DMG · 0.95 dtk | forge: 4 Glow Pollen + 3 Grove Resin |
-| [Glowseed Bow](skills/bow.md#glowseed-bow) | Uncommon | Celestial | **Light Attack** · Astral Quick Fletch<br>8 DMG · 1 dtk | forge: 4 Glow Pollen + 3 Grove Resin |
-| [Glowseed Greatsword](skills/greatsword.md#glowseed-greatsword) | Uncommon | Celestial | **Light Attack** · Astral Iron Pendulum<br>13 DMG · 1.65 dtk | forge: 4 Glow Pollen + 3 Grove Resin |
-| [Glowseed Twin Daggers](skills/daggers.md#glowseed-twin-daggers) | Uncommon | Celestial | **Light Attack** · Astral Twin Flick<br>5 DMG · 0.46 dtk | forge: 4 Glow Pollen + 3 Grove Resin |
-| [Glowseed Grimoire](skills/grimoire.md#glowseed-grimoire) | Uncommon | Celestial | **Light Attack** · Astral Ink Lance<br>6 DMG · 1.1 dtk | forge: 4 Glow Pollen + 3 Grove Resin |
-| [Steamcut](skills/sword.md#steamcut) | Uncommon | Fusion | **Light Attack** · Prism Edge Dance<br>8 DMG · 0.8 dtk | 4 × satu jenis inti Fusion Uncommon + 3 × Grove Resin |
-| [Wisp Rod](skills/staff.md#wisp-rod) | Uncommon | Fusion | **Light Attack** · Prism Pulse Bolt<br>7 DMG · 0.95 dtk | 4 × satu jenis inti Fusion Uncommon + 3 × Grove Resin |
-| [Vaporstring](skills/bow.md#vaporstring) | Uncommon | Fusion | **Light Attack** · Prism Quick Fletch<br>8 DMG · 1 dtk | 4 × satu jenis inti Fusion Uncommon + 3 × Grove Resin |
-| [Boiler Blade](skills/greatsword.md#boiler-blade) | Uncommon | Fusion | **Light Attack** · Prism Iron Pendulum<br>13 DMG · 1.65 dtk | 4 × satu jenis inti Fusion Uncommon + 3 × Grove Resin |
-| [Hiss Twins](skills/daggers.md#hiss-twins) | Uncommon | Fusion | **Light Attack** · Prism Twin Flick<br>5 DMG · 0.46 dtk | 4 × satu jenis inti Fusion Uncommon + 3 × Grove Resin |
-| [Mist Primer](skills/grimoire.md#mist-primer) | Uncommon | Fusion | **Light Attack** · Prism Ink Lance<br>6 DMG · 1.1 dtk | 4 × satu jenis inti Fusion Uncommon + 3 × Grove Resin |
 
 ### Senjata Rare
 
@@ -92,12 +66,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Briarflame Greatsword](skills/greatsword.md#briarflame-greatsword) | Rare | Nature | **Light Attack** · Verdant Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>21 DMG · 1.65 dtk · Rooted | forge: 4 Briar Essence + 3 Cinder Ore |
 | [Briarflame Twin Daggers](skills/daggers.md#briarflame-twin-daggers) | Rare | Nature | **Light Attack** · Verdant Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>8 DMG · 0.46 dtk · Rooted | forge: 4 Briar Essence + 3 Cinder Ore |
 | [Briarflame Grimoire](skills/grimoire.md#briarflame-grimoire) | Rare | Nature | **Light Attack** · Verdant Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>10 DMG · 1.1 dtk · Rooted | forge: 4 Briar Essence + 3 Cinder Ore |
-| [Ripplebell Sword](skills/sword.md#ripplebell-sword) | Rare | Water | **Light Attack** · Tidal Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>13 DMG · 0.8 dtk · Soaked | forge: 4 Ripple Essence + 3 Cinder Ore |
-| [Ripplebell Staff](skills/staff.md#ripplebell-staff) | Rare | Water | **Light Attack** · Tidal Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>11 DMG · 0.95 dtk · Soaked | forge: 4 Ripple Essence + 3 Cinder Ore |
-| [Ripplebell Bow](skills/bow.md#ripplebell-bow) | Rare | Water | **Light Attack** · Tidal Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>12 DMG · 1 dtk · Soaked | forge: 4 Ripple Essence + 3 Cinder Ore |
-| [Ripplebell Greatsword](skills/greatsword.md#ripplebell-greatsword) | Rare | Water | **Light Attack** · Tidal Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>21 DMG · 1.65 dtk · Soaked | forge: 4 Ripple Essence + 3 Cinder Ore |
-| [Ripplebell Twin Daggers](skills/daggers.md#ripplebell-twin-daggers) | Rare | Water | **Light Attack** · Tidal Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>8 DMG · 0.46 dtk · Soaked | forge: 4 Ripple Essence + 3 Cinder Ore |
-| [Ripplebell Grimoire](skills/grimoire.md#ripplebell-grimoire) | Rare | Water | **Light Attack** · Tidal Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>10 DMG · 1.1 dtk · Soaked | forge: 4 Ripple Essence + 3 Cinder Ore |
 | [Frostmint Sword](skills/sword.md#frostmint-sword) | Rare | Ice | **Light Attack** · Frost Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>13 DMG · 0.8 dtk · Chill | forge: 4 Frostmint Shard + 3 Cinder Ore |
 | [Frostmint Staff](skills/staff.md#frostmint-staff) | Rare | Ice | **Light Attack** · Frost Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>11 DMG · 0.95 dtk · Chill | forge: 4 Frostmint Shard + 3 Cinder Ore |
 | [Frostmint Bow](skills/bow.md#frostmint-bow) | Rare | Ice | **Light Attack** · Frost Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>12 DMG · 1 dtk · Chill | forge: 4 Frostmint Shard + 3 Cinder Ore |
@@ -110,24 +78,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Static Bloom Greatsword](skills/greatsword.md#static-bloom-greatsword) | Rare | Lightning | **Light Attack** · Volt Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>21 DMG · 1.65 dtk · Shock | forge: 4 Static Pollen + 3 Cinder Ore |
 | [Static Bloom Twin Daggers](skills/daggers.md#static-bloom-twin-daggers) | Rare | Lightning | **Light Attack** · Volt Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>8 DMG · 0.46 dtk · Shock | forge: 4 Static Pollen + 3 Cinder Ore |
 | [Static Bloom Grimoire](skills/grimoire.md#static-bloom-grimoire) | Rare | Lightning | **Light Attack** · Volt Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>10 DMG · 1.1 dtk · Shock | forge: 4 Static Pollen + 3 Cinder Ore |
-| [Duskbell Sword](skills/sword.md#duskbell-sword) | Rare | Void | **Light Attack** · Umbral Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>13 DMG · 0.8 dtk · Rift | forge: 4 Dusk Resin + 3 Cinder Ore |
-| [Duskbell Staff](skills/staff.md#duskbell-staff) | Rare | Void | **Light Attack** · Umbral Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>11 DMG · 0.95 dtk · Rift | forge: 4 Dusk Resin + 3 Cinder Ore |
-| [Duskbell Bow](skills/bow.md#duskbell-bow) | Rare | Void | **Light Attack** · Umbral Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>12 DMG · 1 dtk · Rift | forge: 4 Dusk Resin + 3 Cinder Ore |
-| [Duskbell Greatsword](skills/greatsword.md#duskbell-greatsword) | Rare | Void | **Light Attack** · Umbral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>21 DMG · 1.65 dtk · Rift | forge: 4 Dusk Resin + 3 Cinder Ore |
-| [Duskbell Twin Daggers](skills/daggers.md#duskbell-twin-daggers) | Rare | Void | **Light Attack** · Umbral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>8 DMG · 0.46 dtk · Rift | forge: 4 Dusk Resin + 3 Cinder Ore |
-| [Duskbell Grimoire](skills/grimoire.md#duskbell-grimoire) | Rare | Void | **Light Attack** · Umbral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>10 DMG · 1.1 dtk · Rift | forge: 4 Dusk Resin + 3 Cinder Ore |
-| [Dawnpetal Sword](skills/sword.md#dawnpetal-sword) | Rare | Celestial | **Light Attack** · Astral Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>13 DMG · 0.8 dtk · Radiance | forge: 4 Dawn Crystal + 3 Cinder Ore |
-| [Dawnpetal Staff](skills/staff.md#dawnpetal-staff) | Rare | Celestial | **Light Attack** · Astral Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>11 DMG · 0.95 dtk · Radiance | forge: 4 Dawn Crystal + 3 Cinder Ore |
-| [Dawnpetal Bow](skills/bow.md#dawnpetal-bow) | Rare | Celestial | **Light Attack** · Astral Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>12 DMG · 1 dtk · Radiance | forge: 4 Dawn Crystal + 3 Cinder Ore |
-| [Dawnpetal Greatsword](skills/greatsword.md#dawnpetal-greatsword) | Rare | Celestial | **Light Attack** · Astral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>21 DMG · 1.65 dtk · Radiance | forge: 4 Dawn Crystal + 3 Cinder Ore |
-| [Dawnpetal Twin Daggers](skills/daggers.md#dawnpetal-twin-daggers) | Rare | Celestial | **Light Attack** · Astral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>8 DMG · 0.46 dtk · Radiance | forge: 4 Dawn Crystal + 3 Cinder Ore |
-| [Dawnpetal Grimoire](skills/grimoire.md#dawnpetal-grimoire) | Rare | Celestial | **Light Attack** · Astral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>10 DMG · 1.1 dtk · Radiance | forge: 4 Dawn Crystal + 3 Cinder Ore |
-| [Coil Saber](skills/sword.md#coil-saber) | Rare | Fusion | **Light Attack** · Prism Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>13 DMG · 0.8 dtk · FusionReaction | 4 × satu jenis inti Fusion Rare + 3 × Cinder Ore |
-| [Kettleheart](skills/staff.md#kettleheart) | Rare | Fusion | **Light Attack** · Prism Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>11 DMG · 0.95 dtk · FusionReaction | 4 × satu jenis inti Fusion Rare + 3 × Cinder Ore |
-| [Arcstring](skills/bow.md#arcstring) | Rare | Fusion | **Light Attack** · Prism Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>12 DMG · 1 dtk · FusionReaction | 4 × satu jenis inti Fusion Rare + 3 × Cinder Ore |
-| [Piston Edge](skills/greatsword.md#piston-edge) | Rare | Fusion | **Light Attack** · Prism Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>21 DMG · 1.65 dtk · FusionReaction | 4 × satu jenis inti Fusion Rare + 3 × Cinder Ore |
-| [Spark Fangs](skills/daggers.md#spark-fangs) | Rare | Fusion | **Light Attack** · Prism Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>8 DMG · 0.46 dtk · FusionReaction | 4 × satu jenis inti Fusion Rare + 3 × Cinder Ore |
-| [Coil Codex](skills/grimoire.md#coil-codex) | Rare | Fusion | **Light Attack** · Prism Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>10 DMG · 1.1 dtk · FusionReaction | 4 × satu jenis inti Fusion Rare + 3 × Cinder Ore |
 
 ### Senjata Epic
 
@@ -151,36 +101,12 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Pyrelily Greatsword](skills/greatsword.md#pyrelily-greatsword) | Epic | Fire | **Light Attack** · Ember Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Ember Wheel Break<br>33 DMG · 1.65 dtk · Burn | forge: 4 Pyre Crystal + 3 Glacier Shard |
 | [Pyrelily Twin Daggers](skills/daggers.md#pyrelily-twin-daggers) | Epic | Fire | **Light Attack** · Ember Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Ember Aftercut<br>12 DMG · 0.46 dtk · Burn | forge: 4 Pyre Crystal + 3 Glacier Shard |
 | [Pyrelily Grimoire](skills/grimoire.md#pyrelily-grimoire) | Epic | Fire | **Light Attack** · Ember Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Ember Margin Trap<br>16 DMG · 1.1 dtk · Burn | forge: 4 Pyre Crystal + 3 Glacier Shard |
-| [Coral Bloom Sword](skills/sword.md#coral-bloom-sword) | Epic | Water | **Light Attack** · Tidal Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Tidal Return Arc<br>20 DMG · 0.8 dtk · Soaked | forge: 4 Coral Glass + 3 Glacier Shard |
-| [Coral Bloom Staff](skills/staff.md#coral-bloom-staff) | Epic | Water | **Light Attack** · Tidal Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Tidal Orbit Relay<br>17 DMG · 0.95 dtk · Soaked | forge: 4 Coral Glass + 3 Glacier Shard |
-| [Coral Bloom Bow](skills/bow.md#coral-bloom-bow) | Epic | Water | **Light Attack** · Tidal Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Tidal Split Quarry<br>19 DMG · 1 dtk · Soaked | forge: 4 Coral Glass + 3 Glacier Shard |
-| [Coral Bloom Greatsword](skills/greatsword.md#coral-bloom-greatsword) | Epic | Water | **Light Attack** · Tidal Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Tidal Wheel Break<br>33 DMG · 1.65 dtk · Soaked | forge: 4 Coral Glass + 3 Glacier Shard |
-| [Coral Bloom Twin Daggers](skills/daggers.md#coral-bloom-twin-daggers) | Epic | Water | **Light Attack** · Tidal Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Tidal Aftercut<br>12 DMG · 0.46 dtk · Soaked | forge: 4 Coral Glass + 3 Glacier Shard |
-| [Coral Bloom Grimoire](skills/grimoire.md#coral-bloom-grimoire) | Epic | Water | **Light Attack** · Tidal Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Tidal Margin Trap<br>16 DMG · 1.1 dtk · Soaked | forge: 4 Coral Glass + 3 Glacier Shard |
 | [Thunderpetal Sword](skills/sword.md#thunderpetal-sword) | Epic | Lightning | **Light Attack** · Volt Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Volt Return Arc<br>20 DMG · 0.8 dtk · Shock | forge: 4 Thunder Petal + 3 Glacier Shard |
 | [Thunderpetal Staff](skills/staff.md#thunderpetal-staff) | Epic | Lightning | **Light Attack** · Volt Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Volt Orbit Relay<br>17 DMG · 0.95 dtk · Shock | forge: 4 Thunder Petal + 3 Glacier Shard |
 | [Thunderpetal Bow](skills/bow.md#thunderpetal-bow) | Epic | Lightning | **Light Attack** · Volt Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Volt Split Quarry<br>19 DMG · 1 dtk · Shock | forge: 4 Thunder Petal + 3 Glacier Shard |
 | [Thunderpetal Greatsword](skills/greatsword.md#thunderpetal-greatsword) | Epic | Lightning | **Light Attack** · Volt Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Volt Wheel Break<br>33 DMG · 1.65 dtk · Shock | forge: 4 Thunder Petal + 3 Glacier Shard |
 | [Thunderpetal Twin Daggers](skills/daggers.md#thunderpetal-twin-daggers) | Epic | Lightning | **Light Attack** · Volt Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Volt Aftercut<br>12 DMG · 0.46 dtk · Shock | forge: 4 Thunder Petal + 3 Glacier Shard |
 | [Thunderpetal Grimoire](skills/grimoire.md#thunderpetal-grimoire) | Epic | Lightning | **Light Attack** · Volt Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Volt Margin Trap<br>16 DMG · 1.1 dtk · Shock | forge: 4 Thunder Petal + 3 Glacier Shard |
-| [Riftvine Sword](skills/sword.md#riftvine-sword) | Epic | Void | **Light Attack** · Umbral Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Umbral Return Arc<br>20 DMG · 0.8 dtk · Rift | forge: 4 Rift Crystal + 3 Glacier Shard |
-| [Riftvine Staff](skills/staff.md#riftvine-staff) | Epic | Void | **Light Attack** · Umbral Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Umbral Orbit Relay<br>17 DMG · 0.95 dtk · Rift | forge: 4 Rift Crystal + 3 Glacier Shard |
-| [Riftvine Bow](skills/bow.md#riftvine-bow) | Epic | Void | **Light Attack** · Umbral Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Umbral Split Quarry<br>19 DMG · 1 dtk · Rift | forge: 4 Rift Crystal + 3 Glacier Shard |
-| [Riftvine Greatsword](skills/greatsword.md#riftvine-greatsword) | Epic | Void | **Light Attack** · Umbral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Umbral Wheel Break<br>33 DMG · 1.65 dtk · Rift | forge: 4 Rift Crystal + 3 Glacier Shard |
-| [Riftvine Twin Daggers](skills/daggers.md#riftvine-twin-daggers) | Epic | Void | **Light Attack** · Umbral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Umbral Aftercut<br>12 DMG · 0.46 dtk · Rift | forge: 4 Rift Crystal + 3 Glacier Shard |
-| [Riftvine Grimoire](skills/grimoire.md#riftvine-grimoire) | Epic | Void | **Light Attack** · Umbral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Umbral Margin Trap<br>16 DMG · 1.1 dtk · Rift | forge: 4 Rift Crystal + 3 Glacier Shard |
-| [Astral Fern Sword](skills/sword.md#astral-fern-sword) | Epic | Celestial | **Light Attack** · Astral Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Astral Return Arc<br>20 DMG · 0.8 dtk · Radiance | forge: 4 Astral Fiber + 3 Glacier Shard |
-| [Astral Fern Staff](skills/staff.md#astral-fern-staff) | Epic | Celestial | **Light Attack** · Astral Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Astral Orbit Relay<br>17 DMG · 0.95 dtk · Radiance | forge: 4 Astral Fiber + 3 Glacier Shard |
-| [Astral Fern Bow](skills/bow.md#astral-fern-bow) | Epic | Celestial | **Light Attack** · Astral Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Astral Split Quarry<br>19 DMG · 1 dtk · Radiance | forge: 4 Astral Fiber + 3 Glacier Shard |
-| [Astral Fern Greatsword](skills/greatsword.md#astral-fern-greatsword) | Epic | Celestial | **Light Attack** · Astral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Astral Wheel Break<br>33 DMG · 1.65 dtk · Radiance | forge: 4 Astral Fiber + 3 Glacier Shard |
-| [Astral Fern Twin Daggers](skills/daggers.md#astral-fern-twin-daggers) | Epic | Celestial | **Light Attack** · Astral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Astral Aftercut<br>12 DMG · 0.46 dtk · Radiance | forge: 4 Astral Fiber + 3 Glacier Shard |
-| [Astral Fern Grimoire](skills/grimoire.md#astral-fern-grimoire) | Epic | Celestial | **Light Attack** · Astral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Astral Margin Trap<br>16 DMG · 1.1 dtk · Radiance | forge: 4 Astral Fiber + 3 Glacier Shard |
-| [Flashpoint](skills/sword.md#flashpoint) | Epic | Fusion | **Light Attack** · Prism Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Prism Return Arc<br>20 DMG · 0.8 dtk · FusionReaction | 4 × satu jenis inti Fusion Epic + 3 × Glacier Shard |
-| [Geyser Spire](skills/staff.md#geyser-spire) | Epic | Fusion | **Light Attack** · Prism Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Prism Orbit Relay<br>17 DMG · 0.95 dtk · FusionReaction | 4 × satu jenis inti Fusion Epic + 3 × Glacier Shard |
-| [Pressure Bow](skills/bow.md#pressure-bow) | Epic | Fusion | **Light Attack** · Prism Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Prism Split Quarry<br>19 DMG · 1 dtk · FusionReaction | 4 × satu jenis inti Fusion Epic + 3 × Glacier Shard |
-| [Caldera Breaker](skills/greatsword.md#caldera-breaker) | Epic | Fusion | **Light Attack** · Prism Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Prism Wheel Break<br>33 DMG · 1.65 dtk · FusionReaction | 4 × satu jenis inti Fusion Epic + 3 × Glacier Shard |
-| [Pulse Twins](skills/daggers.md#pulse-twins) | Epic | Fusion | **Light Attack** · Prism Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Prism Aftercut<br>12 DMG · 0.46 dtk · FusionReaction | 4 × satu jenis inti Fusion Epic + 3 × Glacier Shard |
-| [Surge Atlas](skills/grimoire.md#surge-atlas) | Epic | Fusion | **Light Attack** · Prism Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Prism Margin Trap<br>16 DMG · 1.1 dtk · FusionReaction | 4 × satu jenis inti Fusion Epic + 3 × Glacier Shard |
 
 ### Senjata Legendary
 
@@ -204,36 +130,12 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Solarbloom Greatsword](skills/greatsword.md#solarbloom-greatsword) | Legendary | Fire | **Light Attack** · Ember Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Ember Wheel Break<br>**Skill 3 · Ultimate** · Ember Fault Cathedral<br>50 DMG · 1.65 dtk · Burn | forge: 4 Solar Ember + 3 Thunder Alloy |
 | [Solarbloom Twin Daggers](skills/daggers.md#solarbloom-twin-daggers) | Legendary | Fire | **Light Attack** · Ember Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Ember Aftercut<br>**Skill 3 · Ultimate** · Ember Spiral Requiem<br>17 DMG · 0.46 dtk · Burn | forge: 4 Solar Ember + 3 Thunder Alloy |
 | [Solarbloom Grimoire](skills/grimoire.md#solarbloom-grimoire) | Legendary | Fire | **Light Attack** · Ember Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Ember Margin Trap<br>**Skill 3 · Ultimate** · Ember Last Chapter<br>24 DMG · 1.1 dtk · Burn | forge: 4 Solar Ember + 3 Thunder Alloy |
-| [Tidecrown Sword](skills/sword.md#tidecrown-sword) | Legendary | Water | **Light Attack** · Tidal Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Tidal Return Arc<br>**Skill 3 · Ultimate** · Tidal Crown Splitter<br>30 DMG · 0.8 dtk · Soaked | forge: 4 Tide Core + 3 Thunder Alloy |
-| [Tidecrown Staff](skills/staff.md#tidecrown-staff) | Legendary | Water | **Light Attack** · Tidal Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Tidal Orbit Relay<br>**Skill 3 · Ultimate** · Tidal Zenith Fall<br>26 DMG · 0.95 dtk · Soaked | forge: 4 Tide Core + 3 Thunder Alloy |
-| [Tidecrown Bow](skills/bow.md#tidecrown-bow) | Legendary | Water | **Light Attack** · Tidal Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Tidal Split Quarry<br>**Skill 3 · Ultimate** · Tidal Rain of Crowns<br>29 DMG · 1 dtk · Soaked | forge: 4 Tide Core + 3 Thunder Alloy |
-| [Tidecrown Greatsword](skills/greatsword.md#tidecrown-greatsword) | Legendary | Water | **Light Attack** · Tidal Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Tidal Wheel Break<br>**Skill 3 · Ultimate** · Tidal Fault Cathedral<br>50 DMG · 1.65 dtk · Soaked | forge: 4 Tide Core + 3 Thunder Alloy |
-| [Tidecrown Twin Daggers](skills/daggers.md#tidecrown-twin-daggers) | Legendary | Water | **Light Attack** · Tidal Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Tidal Aftercut<br>**Skill 3 · Ultimate** · Tidal Spiral Requiem<br>17 DMG · 0.46 dtk · Soaked | forge: 4 Tide Core + 3 Thunder Alloy |
-| [Tidecrown Grimoire](skills/grimoire.md#tidecrown-grimoire) | Legendary | Water | **Light Attack** · Tidal Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Tidal Margin Trap<br>**Skill 3 · Ultimate** · Tidal Last Chapter<br>24 DMG · 1.1 dtk · Soaked | forge: 4 Tide Core + 3 Thunder Alloy |
 | [Crown of Rime Sword](skills/sword.md#crown-of-rime-sword) | Legendary | Ice | **Light Attack** · Frost Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Frost Return Arc<br>**Skill 3 · Ultimate** · Frost Crown Splitter<br>30 DMG · 0.8 dtk · Chill | forge: 4 Rime Crown + 3 Thunder Alloy |
 | [Crown of Rime Staff](skills/staff.md#crown-of-rime-staff) | Legendary | Ice | **Light Attack** · Frost Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Frost Orbit Relay<br>**Skill 3 · Ultimate** · Frost Zenith Fall<br>26 DMG · 0.95 dtk · Chill | forge: 4 Rime Crown + 3 Thunder Alloy |
 | [Crown of Rime Bow](skills/bow.md#crown-of-rime-bow) | Legendary | Ice | **Light Attack** · Frost Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Frost Split Quarry<br>**Skill 3 · Ultimate** · Frost Rain of Crowns<br>29 DMG · 1 dtk · Chill | forge: 4 Rime Crown + 3 Thunder Alloy |
 | [Crown of Rime Greatsword](skills/greatsword.md#crown-of-rime-greatsword) | Legendary | Ice | **Light Attack** · Frost Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Frost Wheel Break<br>**Skill 3 · Ultimate** · Frost Fault Cathedral<br>50 DMG · 1.65 dtk · Chill | forge: 4 Rime Crown + 3 Thunder Alloy |
 | [Crown of Rime Twin Daggers](skills/daggers.md#crown-of-rime-twin-daggers) | Legendary | Ice | **Light Attack** · Frost Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Frost Aftercut<br>**Skill 3 · Ultimate** · Frost Spiral Requiem<br>17 DMG · 0.46 dtk · Chill | forge: 4 Rime Crown + 3 Thunder Alloy |
 | [Crown of Rime Grimoire](skills/grimoire.md#crown-of-rime-grimoire) | Legendary | Ice | **Light Attack** · Frost Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Frost Margin Trap<br>**Skill 3 · Ultimate** · Frost Last Chapter<br>24 DMG · 1.1 dtk · Chill | forge: 4 Rime Crown + 3 Thunder Alloy |
-| [Eclipse Bloom Sword](skills/sword.md#eclipse-bloom-sword) | Legendary | Void | **Light Attack** · Umbral Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Umbral Return Arc<br>**Skill 3 · Ultimate** · Umbral Crown Splitter<br>30 DMG · 0.8 dtk · Rift | forge: 4 Eclipse Core + 3 Thunder Alloy |
-| [Eclipse Bloom Staff](skills/staff.md#eclipse-bloom-staff) | Legendary | Void | **Light Attack** · Umbral Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Umbral Orbit Relay<br>**Skill 3 · Ultimate** · Umbral Zenith Fall<br>26 DMG · 0.95 dtk · Rift | forge: 4 Eclipse Core + 3 Thunder Alloy |
-| [Eclipse Bloom Bow](skills/bow.md#eclipse-bloom-bow) | Legendary | Void | **Light Attack** · Umbral Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Umbral Split Quarry<br>**Skill 3 · Ultimate** · Umbral Rain of Crowns<br>29 DMG · 1 dtk · Rift | forge: 4 Eclipse Core + 3 Thunder Alloy |
-| [Eclipse Bloom Greatsword](skills/greatsword.md#eclipse-bloom-greatsword) | Legendary | Void | **Light Attack** · Umbral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Umbral Wheel Break<br>**Skill 3 · Ultimate** · Umbral Fault Cathedral<br>50 DMG · 1.65 dtk · Rift | forge: 4 Eclipse Core + 3 Thunder Alloy |
-| [Eclipse Bloom Twin Daggers](skills/daggers.md#eclipse-bloom-twin-daggers) | Legendary | Void | **Light Attack** · Umbral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Umbral Aftercut<br>**Skill 3 · Ultimate** · Umbral Spiral Requiem<br>17 DMG · 0.46 dtk · Rift | forge: 4 Eclipse Core + 3 Thunder Alloy |
-| [Eclipse Bloom Grimoire](skills/grimoire.md#eclipse-bloom-grimoire) | Legendary | Void | **Light Attack** · Umbral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Umbral Margin Trap<br>**Skill 3 · Ultimate** · Umbral Last Chapter<br>24 DMG · 1.1 dtk · Rift | forge: 4 Eclipse Core + 3 Thunder Alloy |
-| [Starcrown Sword](skills/sword.md#starcrown-sword) | Legendary | Celestial | **Light Attack** · Astral Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Astral Return Arc<br>**Skill 3 · Ultimate** · Astral Crown Splitter<br>30 DMG · 0.8 dtk · Radiance | forge: 4 Star Core + 3 Thunder Alloy |
-| [Starcrown Staff](skills/staff.md#starcrown-staff) | Legendary | Celestial | **Light Attack** · Astral Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Astral Orbit Relay<br>**Skill 3 · Ultimate** · Astral Zenith Fall<br>26 DMG · 0.95 dtk · Radiance | forge: 4 Star Core + 3 Thunder Alloy |
-| [Starcrown Bow](skills/bow.md#starcrown-bow) | Legendary | Celestial | **Light Attack** · Astral Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Astral Split Quarry<br>**Skill 3 · Ultimate** · Astral Rain of Crowns<br>29 DMG · 1 dtk · Radiance | forge: 4 Star Core + 3 Thunder Alloy |
-| [Starcrown Greatsword](skills/greatsword.md#starcrown-greatsword) | Legendary | Celestial | **Light Attack** · Astral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Astral Wheel Break<br>**Skill 3 · Ultimate** · Astral Fault Cathedral<br>50 DMG · 1.65 dtk · Radiance | forge: 4 Star Core + 3 Thunder Alloy |
-| [Starcrown Twin Daggers](skills/daggers.md#starcrown-twin-daggers) | Legendary | Celestial | **Light Attack** · Astral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Astral Aftercut<br>**Skill 3 · Ultimate** · Astral Spiral Requiem<br>17 DMG · 0.46 dtk · Radiance | forge: 4 Star Core + 3 Thunder Alloy |
-| [Starcrown Grimoire](skills/grimoire.md#starcrown-grimoire) | Legendary | Celestial | **Light Attack** · Astral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Astral Margin Trap<br>**Skill 3 · Ultimate** · Astral Last Chapter<br>24 DMG · 1.1 dtk · Radiance | forge: 4 Star Core + 3 Thunder Alloy |
-| [Storm Crucible](skills/sword.md#storm-crucible) | Legendary | Fusion | **Light Attack** · Prism Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Prism Return Arc<br>**Skill 3 · Ultimate** · Prism Crown Splitter<br>30 DMG · 0.8 dtk · FusionReaction | 4 × satu jenis inti Fusion Legendary + 3 × Thunder Alloy |
-| [Cloudburst](skills/staff.md#cloudburst) | Legendary | Fusion | **Light Attack** · Prism Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Prism Orbit Relay<br>**Skill 3 · Ultimate** · Prism Zenith Fall<br>26 DMG · 0.95 dtk · FusionReaction | 4 × satu jenis inti Fusion Legendary + 3 × Thunder Alloy |
-| [Thunderwake](skills/bow.md#thunderwake) | Legendary | Fusion | **Light Attack** · Prism Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Prism Split Quarry<br>**Skill 3 · Ultimate** · Prism Rain of Crowns<br>29 DMG · 1 dtk · FusionReaction | 4 × satu jenis inti Fusion Legendary + 3 × Thunder Alloy |
-| [Cyclone Anvil](skills/greatsword.md#cyclone-anvil) | Legendary | Fusion | **Light Attack** · Prism Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Prism Wheel Break<br>**Skill 3 · Ultimate** · Prism Fault Cathedral<br>50 DMG · 1.65 dtk · FusionReaction | 4 × satu jenis inti Fusion Legendary + 3 × Thunder Alloy |
-| [Jetstream](skills/daggers.md#jetstream) | Legendary | Fusion | **Light Attack** · Prism Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Prism Aftercut<br>**Skill 3 · Ultimate** · Prism Spiral Requiem<br>17 DMG · 0.46 dtk · FusionReaction | 4 × satu jenis inti Fusion Legendary + 3 × Thunder Alloy |
-| [Eye of the Storm](skills/grimoire.md#eye-of-the-storm) | Legendary | Fusion | **Light Attack** · Prism Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Prism Margin Trap<br>**Skill 3 · Ultimate** · Prism Last Chapter<br>24 DMG · 1.1 dtk · FusionReaction | 4 × satu jenis inti Fusion Legendary + 3 × Thunder Alloy |
 
 ### Senjata Mythic
 
@@ -260,12 +162,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Ember Bloom Greatsword](skills/greatsword.md#ember-bloom-greatsword) | Mythic | Fire | **Light Attack** · Ember Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Ember Wheel Break<br>**Skill 3 · Ultimate** · Ember Fault Cathedral · Ascension<br>71 DMG · 1.65 dtk · Burn | forge: 4 Kelopak Ember + 3 Obsidian Echo |
 | [Ember Bloom Twin Daggers](skills/daggers.md#ember-bloom-twin-daggers) | Mythic | Fire | **Light Attack** · Ember Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Ember Aftercut<br>**Skill 3 · Ultimate** · Ember Spiral Requiem · Ascension<br>25 DMG · 0.46 dtk · Burn | forge: 4 Kelopak Ember + 3 Obsidian Echo |
 | [Ember Bloom Grimoire](skills/grimoire.md#ember-bloom-grimoire) | Mythic | Fire | **Light Attack** · Ember Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Ember Margin Trap<br>**Skill 3 · Ultimate** · Ember Last Chapter · Ascension<br>34 DMG · 1.1 dtk · Burn | forge: 4 Kelopak Ember + 3 Obsidian Echo |
-| [Abyssal Lotus Sword](skills/sword.md#abyssal-lotus-sword) | Mythic | Water | **Light Attack** · Tidal Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Tidal Return Arc<br>**Skill 3 · Ultimate** · Tidal Crown Splitter · Ascension<br>43 DMG · 0.8 dtk · Soaked | forge: 4 Abyssal Pearl + 3 Obsidian Echo |
-| [Abyssal Lotus Staff](skills/staff.md#abyssal-lotus-staff) | Mythic | Water | **Light Attack** · Tidal Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Tidal Orbit Relay<br>**Skill 3 · Ultimate** · Tidal Zenith Fall · Ascension<br>37 DMG · 0.95 dtk · Soaked | forge: 4 Abyssal Pearl + 3 Obsidian Echo |
-| [Abyssal Lotus Bow](skills/bow.md#abyssal-lotus-bow) | Mythic | Water | **Light Attack** · Tidal Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Tidal Split Quarry<br>**Skill 3 · Ultimate** · Tidal Rain of Crowns · Ascension<br>41 DMG · 1 dtk · Soaked | forge: 4 Abyssal Pearl + 3 Obsidian Echo |
-| [Abyssal Lotus Greatsword](skills/greatsword.md#abyssal-lotus-greatsword) | Mythic | Water | **Light Attack** · Tidal Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Tidal Wheel Break<br>**Skill 3 · Ultimate** · Tidal Fault Cathedral · Ascension<br>71 DMG · 1.65 dtk · Soaked | forge: 4 Abyssal Pearl + 3 Obsidian Echo |
-| [Abyssal Lotus Twin Daggers](skills/daggers.md#abyssal-lotus-twin-daggers) | Mythic | Water | **Light Attack** · Tidal Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Tidal Aftercut<br>**Skill 3 · Ultimate** · Tidal Spiral Requiem · Ascension<br>25 DMG · 0.46 dtk · Soaked | forge: 4 Abyssal Pearl + 3 Obsidian Echo |
-| [Abyssal Lotus Grimoire](skills/grimoire.md#abyssal-lotus-grimoire) | Mythic | Water | **Light Attack** · Tidal Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Tidal Margin Trap<br>**Skill 3 · Ultimate** · Tidal Last Chapter · Ascension<br>34 DMG · 1.1 dtk · Soaked | forge: 4 Abyssal Pearl + 3 Obsidian Echo |
 | [Frost Lily Staff](skills/staff.md#frost-lily-staff) | Mythic | Ice | **Light Attack** · Frost Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Frost Orbit Relay<br>**Skill 3 · Ultimate** · Frost Zenith Fall · Ascension<br>37 DMG · 0.95 dtk · Chill | forge: 4 Kristal Frost + 3 Obsidian Echo |
 | [Frost Lily Bow](skills/bow.md#frost-lily-bow) | Mythic | Ice | **Light Attack** · Frost Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Frost Split Quarry<br>**Skill 3 · Ultimate** · Frost Rain of Crowns · Ascension<br>41 DMG · 1 dtk · Chill | forge: 4 Kristal Frost + 3 Obsidian Echo |
 | [Frost Lily Greatsword](skills/greatsword.md#frost-lily-greatsword) | Mythic | Ice | **Light Attack** · Frost Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Frost Wheel Break<br>**Skill 3 · Ultimate** · Frost Fault Cathedral · Ascension<br>71 DMG · 1.65 dtk · Chill | forge: 4 Kristal Frost + 3 Obsidian Echo |
@@ -281,12 +177,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Celestial Lotus Greatsword](skills/greatsword.md#celestial-lotus-greatsword) | Mythic | Celestial | **Light Attack** · Astral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Astral Wheel Break<br>**Skill 3 · Ultimate** · Astral Fault Cathedral · Ascension<br>71 DMG · 1.65 dtk · Radiance | forge: 4 Inti Celestial + 3 Obsidian Echo |
 | [Celestial Lotus Twin Daggers](skills/daggers.md#celestial-lotus-twin-daggers) | Mythic | Celestial | **Light Attack** · Astral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Astral Aftercut<br>**Skill 3 · Ultimate** · Astral Spiral Requiem · Ascension<br>25 DMG · 0.46 dtk · Radiance | forge: 4 Inti Celestial + 3 Obsidian Echo |
 | [Celestial Lotus Grimoire](skills/grimoire.md#celestial-lotus-grimoire) | Mythic | Celestial | **Light Attack** · Astral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Astral Margin Trap<br>**Skill 3 · Ultimate** · Astral Last Chapter · Ascension<br>34 DMG · 1.1 dtk · Radiance | forge: 4 Inti Celestial + 3 Obsidian Echo |
-| [Chimera Fang](skills/sword.md#chimera-fang) | Mythic | Fusion | **Light Attack** · Prism Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Prism Return Arc<br>**Skill 3 · Ultimate** · Prism Crown Splitter · Ascension<br>43 DMG · 0.8 dtk · FusionReaction | 4 × satu jenis inti Fusion Mythic + 3 × Obsidian Echo |
-| [Triune Scepter](skills/staff.md#triune-scepter) | Mythic | Fusion | **Light Attack** · Prism Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Prism Orbit Relay<br>**Skill 3 · Ultimate** · Prism Zenith Fall · Ascension<br>37 DMG · 0.95 dtk · FusionReaction | 4 × satu jenis inti Fusion Mythic + 3 × Obsidian Echo |
-| [Plasma Harp](skills/bow.md#plasma-harp) | Mythic | Fusion | **Light Attack** · Prism Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Prism Split Quarry<br>**Skill 3 · Ultimate** · Prism Rain of Crowns · Ascension<br>41 DMG · 1 dtk · FusionReaction | 4 × satu jenis inti Fusion Mythic + 3 × Obsidian Echo |
-| [Reactor's Wrath](skills/greatsword.md#reactors-wrath) | Mythic | Fusion | **Light Attack** · Prism Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Prism Wheel Break<br>**Skill 3 · Ultimate** · Prism Fault Cathedral · Ascension<br>71 DMG · 1.65 dtk · FusionReaction | 4 × satu jenis inti Fusion Mythic + 3 × Obsidian Echo |
-| [Phase Shifters](skills/daggers.md#phase-shifters) | Mythic | Fusion | **Light Attack** · Prism Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Prism Aftercut<br>**Skill 3 · Ultimate** · Prism Spiral Requiem · Ascension<br>25 DMG · 0.46 dtk · FusionReaction | 4 × satu jenis inti Fusion Mythic + 3 × Obsidian Echo |
-| [Chimera Testament](skills/grimoire.md#chimera-testament) | Mythic | Fusion | **Light Attack** · Prism Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Prism Margin Trap<br>**Skill 3 · Ultimate** · Prism Last Chapter · Ascension<br>34 DMG · 1.1 dtk · FusionReaction | 4 × satu jenis inti Fusion Mythic + 3 × Obsidian Echo |
 
 ### Senjata Divine
 
@@ -310,12 +200,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Eternal Phoenix Greatsword](skills/greatsword.md#eternal-phoenix-greatsword) | Divine | Fire | **Light Attack** · Ember Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Ember Wheel Break<br>**Skill 3 · Ultimate** · Ember Fault Cathedral · Ascension<br>**Divine Skill** · Ember Titan Verdict<br>99 DMG · 1.65 dtk · Burn | forge: 4 Phoenix Aether + 3 Starsteel |
 | [Eternal Phoenix Twin Daggers](skills/daggers.md#eternal-phoenix-twin-daggers) | Divine | Fire | **Light Attack** · Ember Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Ember Aftercut<br>**Skill 3 · Ultimate** · Ember Spiral Requiem · Ascension<br>**Divine Skill** · Ember Final Convergence<br>35 DMG · 0.46 dtk · Burn | forge: 4 Phoenix Aether + 3 Starsteel |
 | [Eternal Phoenix Grimoire](skills/grimoire.md#eternal-phoenix-grimoire) | Divine | Fire | **Light Attack** · Ember Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Ember Margin Trap<br>**Skill 3 · Ultimate** · Ember Last Chapter · Ascension<br>**Divine Skill** · Ember Living Manuscript<br>48 DMG · 1.1 dtk · Burn | forge: 4 Phoenix Aether + 3 Starsteel |
-| [Oceanheart Sword](skills/sword.md#oceanheart-sword) | Divine | Water | **Light Attack** · Tidal Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Tidal Return Arc<br>**Skill 3 · Ultimate** · Tidal Crown Splitter · Ascension<br>**Divine Skill** · Tidal Throne of Blades<br>60 DMG · 0.8 dtk · Soaked | forge: 4 Ocean Aether + 3 Starsteel |
-| [Oceanheart Staff](skills/staff.md#oceanheart-staff) | Divine | Water | **Light Attack** · Tidal Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Tidal Orbit Relay<br>**Skill 3 · Ultimate** · Tidal Zenith Fall · Ascension<br>**Divine Skill** · Tidal Celestial Axis<br>51 DMG · 0.95 dtk · Soaked | forge: 4 Ocean Aether + 3 Starsteel |
-| [Oceanheart Bow](skills/bow.md#oceanheart-bow) | Divine | Water | **Light Attack** · Tidal Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Tidal Split Quarry<br>**Skill 3 · Ultimate** · Tidal Rain of Crowns · Ascension<br>**Divine Skill** · Tidal Horizon Stitch<br>57 DMG · 1 dtk · Soaked | forge: 4 Ocean Aether + 3 Starsteel |
-| [Oceanheart Greatsword](skills/greatsword.md#oceanheart-greatsword) | Divine | Water | **Light Attack** · Tidal Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Tidal Wheel Break<br>**Skill 3 · Ultimate** · Tidal Fault Cathedral · Ascension<br>**Divine Skill** · Tidal Titan Verdict<br>99 DMG · 1.65 dtk · Soaked | forge: 4 Ocean Aether + 3 Starsteel |
-| [Oceanheart Twin Daggers](skills/daggers.md#oceanheart-twin-daggers) | Divine | Water | **Light Attack** · Tidal Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Tidal Aftercut<br>**Skill 3 · Ultimate** · Tidal Spiral Requiem · Ascension<br>**Divine Skill** · Tidal Final Convergence<br>35 DMG · 0.46 dtk · Soaked | forge: 4 Ocean Aether + 3 Starsteel |
-| [Oceanheart Grimoire](skills/grimoire.md#oceanheart-grimoire) | Divine | Water | **Light Attack** · Tidal Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Tidal Margin Trap<br>**Skill 3 · Ultimate** · Tidal Last Chapter · Ascension<br>**Divine Skill** · Tidal Living Manuscript<br>48 DMG · 1.1 dtk · Soaked | forge: 4 Ocean Aether + 3 Starsteel |
 | [Eternal Winter Sword](skills/sword.md#eternal-winter-sword) | Divine | Ice | **Light Attack** · Frost Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Frost Return Arc<br>**Skill 3 · Ultimate** · Frost Crown Splitter · Ascension<br>**Divine Skill** · Frost Throne of Blades<br>60 DMG · 0.8 dtk · Chill | forge: 4 Winter Aether + 3 Starsteel |
 | [Eternal Winter Staff](skills/staff.md#eternal-winter-staff) | Divine | Ice | **Light Attack** · Frost Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Frost Orbit Relay<br>**Skill 3 · Ultimate** · Frost Zenith Fall · Ascension<br>**Divine Skill** · Frost Celestial Axis<br>51 DMG · 0.95 dtk · Chill | forge: 4 Winter Aether + 3 Starsteel |
 | [Eternal Winter Bow](skills/bow.md#eternal-winter-bow) | Divine | Ice | **Light Attack** · Frost Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Frost Split Quarry<br>**Skill 3 · Ultimate** · Frost Rain of Crowns · Ascension<br>**Divine Skill** · Frost Horizon Stitch<br>57 DMG · 1 dtk · Chill | forge: 4 Winter Aether + 3 Starsteel |
@@ -334,12 +218,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | [Primordial Abyss Greatsword](skills/greatsword.md#primordial-abyss-greatsword) | Divine | Void | **Light Attack** · Umbral Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Umbral Wheel Break<br>**Skill 3 · Ultimate** · Umbral Fault Cathedral · Ascension<br>**Divine Skill** · Umbral Titan Verdict<br>99 DMG · 1.65 dtk · Rift | forge: 4 Abyss Aether + 3 Starsteel |
 | [Primordial Abyss Twin Daggers](skills/daggers.md#primordial-abyss-twin-daggers) | Divine | Void | **Light Attack** · Umbral Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Umbral Aftercut<br>**Skill 3 · Ultimate** · Umbral Spiral Requiem · Ascension<br>**Divine Skill** · Umbral Final Convergence<br>35 DMG · 0.46 dtk · Rift | forge: 4 Abyss Aether + 3 Starsteel |
 | [Primordial Abyss Grimoire](skills/grimoire.md#primordial-abyss-grimoire) | Divine | Void | **Light Attack** · Umbral Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Umbral Margin Trap<br>**Skill 3 · Ultimate** · Umbral Last Chapter · Ascension<br>**Divine Skill** · Umbral Living Manuscript<br>48 DMG · 1.1 dtk · Rift | forge: 4 Abyss Aether + 3 Starsteel |
-| [Dawn of Three](skills/sword.md#dawn-of-three) | Divine | Fusion | **Light Attack** · Prism Edge Dance<br>**Skill 1** · Crescent Slash (6 dtk)<br>**Skill 2** · Prism Return Arc<br>**Skill 3 · Ultimate** · Prism Crown Splitter · Ascension<br>**Divine Skill** · Prism Throne of Blades<br>60 DMG · 0.8 dtk · Overload | Forge 4 × Confluence Aether + 3 × Starsteel |
-| [Axis of Creation](skills/staff.md#axis-of-creation) | Divine | Fusion | **Light Attack** · Prism Pulse Bolt<br>**Skill 1** · Arcane Burst (7 dtk)<br>**Skill 2** · Prism Orbit Relay<br>**Skill 3 · Ultimate** · Prism Zenith Fall · Ascension<br>**Divine Skill** · Prism Celestial Axis<br>51 DMG · 0.95 dtk · Overload | Forge 4 × Confluence Aether + 3 × Starsteel |
-| [Horizon Thread](skills/bow.md#horizon-thread) | Divine | Fusion | **Light Attack** · Prism Quick Fletch<br>**Skill 1** · Piercing Shot (8 dtk)<br>**Skill 2** · Prism Split Quarry<br>**Skill 3 · Ultimate** · Prism Rain of Crowns · Ascension<br>**Divine Skill** · Prism Horizon Stitch<br>57 DMG · 1 dtk · Overload | Forge 4 × Confluence Aether + 3 × Starsteel |
-| [World Crucible](skills/greatsword.md#world-crucible) | Divine | Fusion | **Light Attack** · Prism Iron Pendulum<br>**Skill 1** · Earthbreaker (10 dtk)<br>**Skill 2** · Prism Wheel Break<br>**Skill 3 · Ultimate** · Prism Fault Cathedral · Ascension<br>**Divine Skill** · Prism Titan Verdict<br>99 DMG · 1.65 dtk · Overload | Forge 4 × Confluence Aether + 3 × Starsteel |
-| [Binary Suns](skills/daggers.md#binary-suns) | Divine | Fusion | **Light Attack** · Prism Twin Flick<br>**Skill 1** · Phantom Rush (7 dtk)<br>**Skill 2** · Prism Aftercut<br>**Skill 3 · Ultimate** · Prism Spiral Requiem · Ascension<br>**Divine Skill** · Prism Final Convergence<br>35 DMG · 0.46 dtk · Overload | Forge 4 × Confluence Aether + 3 × Starsteel |
-| [Genesis Circuit](skills/grimoire.md#genesis-circuit) | Divine | Fusion | **Light Attack** · Prism Ink Lance<br>**Skill 1** · Sigil Field (9 dtk)<br>**Skill 2** · Prism Margin Trap<br>**Skill 3 · Ultimate** · Prism Last Chapter · Ascension<br>**Divine Skill** · Prism Living Manuscript<br>48 DMG · 1.1 dtk · Overload | Forge 4 × Confluence Aether + 3 × Starsteel |
 
 ## Armor
 
@@ -357,42 +235,22 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Maelstrom Regalia | Mythic | Lightning | Armor relik Mythic dari Esensi Storm dan Obsidian Echo. Menambah pertahanan dan HP maksimum. Defense 21; HP +70. | forge: 6 Esensi Storm + 4 Obsidian Echo |
 | Celestial Vestment | Mythic | Celestial | Armor relik Mythic dari Inti Celestial dan Obsidian Echo. Menambah pertahanan dan HP maksimum. Defense 21; HP +70. | forge: 6 Inti Celestial + 4 Obsidian Echo |
 | Flarebud Regalia | Uncommon | Fire | Set armor Fire dari Flare Pollen dan Grove Resin. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 6 Flare Pollen + 4 Grove Resin |
-| Dewdrop Regalia | Uncommon | Water | Set armor Water dari Dew Pearl dan Grove Resin. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 6 Dew Pearl + 4 Grove Resin |
 | Snowbud Regalia | Uncommon | Ice | Set armor Ice dari Snow Fiber dan Grove Resin. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 6 Snow Fiber + 4 Grove Resin |
 | Sparkgrass Regalia | Uncommon | Lightning | Set armor Lightning dari Spark Filament dan Grove Resin. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 6 Spark Filament + 4 Grove Resin |
-| Shadebud Regalia | Uncommon | Void | Set armor Void dari Shade Fiber dan Grove Resin. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 6 Shade Fiber + 4 Grove Resin |
-| Glowseed Regalia | Uncommon | Celestial | Set armor Celestial dari Glow Pollen dan Grove Resin. Menambah pertahanan dan HP maksimum. Defense 3; HP +10. | forge: 6 Glow Pollen + 4 Grove Resin |
 | Briarflame Regalia | Rare | Nature | Set armor Nature dari Briar Essence dan Cinder Ore. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 6 Briar Essence + 4 Cinder Ore |
-| Ripplebell Regalia | Rare | Water | Set armor Water dari Ripple Essence dan Cinder Ore. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 6 Ripple Essence + 4 Cinder Ore |
 | Frostmint Regalia | Rare | Ice | Set armor Ice dari Frostmint Shard dan Cinder Ore. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 6 Frostmint Shard + 4 Cinder Ore |
 | Static Bloom Regalia | Rare | Lightning | Set armor Lightning dari Static Pollen dan Cinder Ore. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 6 Static Pollen + 4 Cinder Ore |
-| Duskbell Regalia | Rare | Void | Set armor Void dari Dusk Resin dan Cinder Ore. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 6 Dusk Resin + 4 Cinder Ore |
-| Dawnpetal Regalia | Rare | Celestial | Set armor Celestial dari Dawn Crystal dan Cinder Ore. Menambah pertahanan dan HP maksimum. Defense 6; HP +20. | forge: 6 Dawn Crystal + 4 Cinder Ore |
 | Ancient Fern Regalia | Epic | Nature | Set armor Nature dari Ancient Bark dan Glacier Shard. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 6 Ancient Bark + 4 Glacier Shard |
 | Pyrelily Regalia | Epic | Fire | Set armor Fire dari Pyre Crystal dan Glacier Shard. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 6 Pyre Crystal + 4 Glacier Shard |
-| Coral Bloom Regalia | Epic | Water | Set armor Water dari Coral Glass dan Glacier Shard. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 6 Coral Glass + 4 Glacier Shard |
 | Thunderpetal Regalia | Epic | Lightning | Set armor Lightning dari Thunder Petal dan Glacier Shard. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 6 Thunder Petal + 4 Glacier Shard |
-| Riftvine Regalia | Epic | Void | Set armor Void dari Rift Crystal dan Glacier Shard. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 6 Rift Crystal + 4 Glacier Shard |
-| Astral Fern Regalia | Epic | Celestial | Set armor Celestial dari Astral Fiber dan Glacier Shard. Menambah pertahanan dan HP maksimum. Defense 10; HP +35. | forge: 6 Astral Fiber + 4 Glacier Shard |
 | Worldroot Regalia | Legendary | Nature | Set armor Nature dari Worldroot Core dan Thunder Alloy. Menambah pertahanan dan HP maksimum. Defense 15; HP +50. | forge: 6 Worldroot Core + 4 Thunder Alloy |
 | Solarbloom Regalia | Legendary | Fire | Set armor Fire dari Solar Ember dan Thunder Alloy. Menambah pertahanan dan HP maksimum. Defense 15; HP +50. | forge: 6 Solar Ember + 4 Thunder Alloy |
-| Tidecrown Regalia | Legendary | Water | Set armor Water dari Tide Core dan Thunder Alloy. Menambah pertahanan dan HP maksimum. Defense 15; HP +50. | forge: 6 Tide Core + 4 Thunder Alloy |
 | Crown of Rime Regalia | Legendary | Ice | Set armor Ice dari Rime Crown dan Thunder Alloy. Menambah pertahanan dan HP maksimum. Defense 15; HP +50. | forge: 6 Rime Crown + 4 Thunder Alloy |
-| Eclipse Bloom Regalia | Legendary | Void | Set armor Void dari Eclipse Core dan Thunder Alloy. Menambah pertahanan dan HP maksimum. Defense 15; HP +50. | forge: 6 Eclipse Core + 4 Thunder Alloy |
-| Starcrown Regalia | Legendary | Celestial | Set armor Celestial dari Star Core dan Thunder Alloy. Menambah pertahanan dan HP maksimum. Defense 15; HP +50. | forge: 6 Star Core + 4 Thunder Alloy |
-| Abyssal Lotus Regalia | Mythic | Water | Set armor Water dari Abyssal Pearl dan Obsidian Echo. Menambah pertahanan dan HP maksimum. Defense 21; HP +70. | forge: 6 Abyssal Pearl + 4 Obsidian Echo |
 | Worldheart Regalia | Divine | Nature | Set armor Nature dari Worldheart Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Worldheart Aether + 4 Starsteel |
 | Eternal Phoenix Regalia | Divine | Fire | Set armor Fire dari Phoenix Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Phoenix Aether + 4 Starsteel |
-| Oceanheart Regalia | Divine | Water | Set armor Water dari Ocean Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Ocean Aether + 4 Starsteel |
 | Eternal Winter Regalia | Divine | Ice | Set armor Ice dari Winter Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Winter Aether + 4 Starsteel |
 | Heavenly Thunder Regalia | Divine | Lightning | Set armor Lightning dari Thunder Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Thunder Aether + 4 Starsteel |
 | Primordial Abyss Regalia | Divine | Void | Set armor Void dari Abyss Aether dan Starsteel. Menambah pertahanan dan HP maksimum. Defense 28; HP +95. | forge: 6 Abyss Aether + 4 Starsteel |
-| Mistweave | Uncommon | Fusion | Gear Fusion Uncommon. Tampilan mengikuti inti panen. Menambah pertahanan dan HP maksimum. DEF +3, HP +10. | 6 × satu jenis inti Fusion Uncommon + 4 × Grove Resin |
-| Coilguard | Rare | Fusion | Gear Fusion Rare. Tampilan mengikuti inti panen. Menambah pertahanan dan HP maksimum. DEF +6, HP +20. | 6 × satu jenis inti Fusion Rare + 4 × Cinder Ore |
-| Surgeplate | Epic | Fusion | Gear Fusion Epic. Tampilan mengikuti inti panen. Menambah pertahanan dan HP maksimum. DEF +10, HP +35. | 6 × satu jenis inti Fusion Epic + 4 × Glacier Shard |
-| Tempest Carapace | Legendary | Fusion | Gear Fusion Legendary. Tampilan mengikuti inti panen. Menambah pertahanan dan HP maksimum. DEF +15, HP +50. | 6 × satu jenis inti Fusion Legendary + 4 × Thunder Alloy |
-| Chimera Exoshell | Mythic | Fusion | Gear Fusion Mythic. Tampilan mengikuti inti panen. Menambah pertahanan dan HP maksimum. DEF +21, HP +70. | 6 × satu jenis inti Fusion Mythic + 4 × Obsidian Echo |
-| Confluence Raiment | Divine | Fusion | Pelat berlapis dengan tiga saluran energi dari Confluence Aether dan Starsteel. Menambah pertahanan dan HP maksimum. DEF +28, HP +95. | Forge 6 × Confluence Aether + 4 × Starsteel |
 
 ## Benih
 
@@ -404,39 +262,8 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Thornbean Seed | Uncommon | Nature | Benih Thornbean yang membawa afinitas nature. Tanam pada plot Uncommon untuk memperoleh material nature. 45s, 2 × Briar Thorn + 2 benih. | Cache Verdant. Panen mengembalikan benih. |
 | Ironfern Seed | Uncommon | Nature | Benih Ironfern yang membawa afinitas nature. Tanam pada plot Uncommon untuk memperoleh material nature. 45s, 2 × Ironfern Bark + 2 benih. | Cache Verdant. Panen mengembalikan benih. |
 | Flarebud Seed | Uncommon | Fire | Benih Flarebud, flora Fire kelas Uncommon. Tanam pada plot Uncommon untuk material Fire. 45s, 2 × Flare Pollen + 2 benih. | Starter dan cache Verdant. Panen mengembalikan benih. |
-| Dewdrop Seed | Uncommon | Water | Benih Dewdrop, flora Water kelas Uncommon. Tanam pada plot Uncommon untuk material Water. 45s, 2 × Dew Pearl + 2 benih. | Starter dan cache Verdant. Panen mengembalikan benih. |
 | Snowbud Seed | Uncommon | Ice | Benih Snowbud, flora Ice kelas Uncommon. Tanam pada plot Uncommon untuk material Ice. 45s, 2 × Snow Fiber + 2 benih. | Starter dan cache Verdant. Panen mengembalikan benih. |
 | Sparkgrass Seed | Uncommon | Lightning | Benih Sparkgrass, flora Lightning kelas Uncommon. Tanam pada plot Uncommon untuk material Lightning. 45s, 2 × Spark Filament + 2 benih. | Starter dan cache Verdant. Panen mengembalikan benih. |
-| Shadebud Seed | Uncommon | Void | Benih Shadebud, flora Void kelas Uncommon. Tanam pada plot Uncommon untuk material Void. 45s, 2 × Shade Fiber + 2 benih. | Starter dan cache Verdant. Panen mengembalikan benih. |
-| Glowseed Seed | Uncommon | Celestial | Benih Glowseed, flora Celestial kelas Uncommon. Tanam pada plot Uncommon untuk material Celestial. 45s, 2 × Glow Pollen + 2 benih. | Starter dan cache Verdant. Panen mengembalikan benih. |
-| Mistbud Seed | Uncommon | Fusion | Fire + Water → Steam. Tanaman dengan uap putih dan embun tembaga. Panen Mist Bead untuk gear dengan efek Ledakan Uap. 45s, 2 × Mist Bead + 2 benih. | 1 × Flarebud Seed + 1 × Dewdrop Seed |
-| Thermal Shock Bud Seed | Uncommon | Fusion | Fire + Ice → Thermal Shock. Tanaman dengan retakan merah di kristal es. Panen Thermal Shock Dust untuk gear dengan efek Retak Termal. 45s, 2 × Thermal Shock Dust + 2 benih. | 1 × Flarebud Seed + 1 × Snowbud Seed |
-| Plasma Bud Seed | Uncommon | Fusion | Fire + Lightning → Plasma. Tanaman dengan filamen api listrik. Panen Plasma Dust untuk gear dengan efek Busur Plasma. 45s, 2 × Plasma Dust + 2 benih. | 1 × Flarebud Seed + 1 × Sparkgrass Seed |
-| Wildfire Bud Seed | Uncommon | Fusion | Fire + Nature → Wildfire. Tanaman dengan duri dengan ujung bara. Panen Wildfire Dust untuk gear dengan efek Sulur Bara. 45s, 2 × Wildfire Dust + 2 benih. | 1 × Mossbud Seed + 1 × Flarebud Seed atau 1 × Thornbean Seed + 1 × Flarebud Seed atau 1 × Ironfern Seed + 1 × Flarebud Seed |
-| Blackflame Bud Seed | Uncommon | Fusion | Fire + Void → Blackflame. Tanaman dengan lidah api hitam berpijar. Panen Blackflame Dust untuk gear dengan efek Api Hampa. 45s, 2 × Blackflame Dust + 2 benih. | 1 × Flarebud Seed + 1 × Shadebud Seed |
-| Solar Bud Seed | Uncommon | Fusion | Fire + Celestial → Solar. Tanaman dengan mahkota api emas. Panen Solar Dust untuk gear dengan efek Suar Surya. 45s, 2 × Solar Dust + 2 benih. | 1 × Flarebud Seed + 1 × Glowseed Seed |
-| Slush Bud Seed | Uncommon | Fusion | Water + Ice → Slush. Tanaman dengan es terapung di air biru. Panen Slush Dust untuk gear dengan efek Arus Beku. 45s, 2 × Slush Dust + 2 benih. | 1 × Dewdrop Seed + 1 × Snowbud Seed |
-| Conduction Bud Seed | Uncommon | Fusion | Water + Lightning → Conduction. Tanaman dengan riak biru berkilat. Panen Conduction Dust untuk gear dengan efek Hantaran Arus. 45s, 2 × Conduction Dust + 2 benih. | 1 × Dewdrop Seed + 1 × Sparkgrass Seed |
-| Bloom Bud Seed | Uncommon | Fusion | Water + Nature → Bloom. Tanaman dengan tunas di dalam gelembung. Panen Bloom Dust untuk gear dengan efek Hujan Tunas. 45s, 2 × Bloom Dust + 2 benih. | 1 × Mossbud Seed + 1 × Dewdrop Seed atau 1 × Thornbean Seed + 1 × Dewdrop Seed atau 1 × Ironfern Seed + 1 × Dewdrop Seed |
-| Maelstrom Bud Seed | Uncommon | Fusion | Water + Void → Maelstrom. Tanaman dengan pusaran air ungu. Panen Maelstrom Dust untuk gear dengan efek Pusaran Dalam. 45s, 2 × Maelstrom Dust + 2 benih. | 1 × Dewdrop Seed + 1 × Shadebud Seed |
-| Holy Tide Bud Seed | Uncommon | Fusion | Water + Celestial → Holy Tide. Tanaman dengan air berkilau emas. Panen Holy Tide Dust untuk gear dengan efek Pasang Suci. 45s, 2 × Holy Tide Dust + 2 benih. | 1 × Dewdrop Seed + 1 × Glowseed Seed |
-| Cryo Arc Bud Seed | Uncommon | Fusion | Ice + Lightning → Cryo Arc. Tanaman dengan jarum es berkilat. Panen Cryo Arc Dust untuk gear dengan efek Kilat Beku. 45s, 2 × Cryo Arc Dust + 2 benih. | 1 × Snowbud Seed + 1 × Sparkgrass Seed |
-| Frostvine Bud Seed | Uncommon | Fusion | Ice + Nature → Frostvine. Tanaman dengan sulur berlapis embun beku. Panen Frostvine Dust untuk gear dengan efek Jeratan Salju. 45s, 2 × Frostvine Dust + 2 benih. | 1 × Mossbud Seed + 1 × Snowbud Seed atau 1 × Thornbean Seed + 1 × Snowbud Seed atau 1 × Ironfern Seed + 1 × Snowbud Seed |
-| Permafrost Bud Seed | Uncommon | Fusion | Ice + Void → Permafrost. Tanaman dengan kristal es hitam. Panen Permafrost Dust untuk gear dengan efek Hening Kutub. 45s, 2 × Permafrost Dust + 2 benih. | 1 × Snowbud Seed + 1 × Shadebud Seed |
-| Aurora Bud Seed | Uncommon | Fusion | Ice + Celestial → Aurora. Tanaman dengan pita cahaya pada prisma es. Panen Aurora Dust untuk gear dengan efek Tabir Aurora. 45s, 2 × Aurora Dust + 2 benih. | 1 × Snowbud Seed + 1 × Glowseed Seed |
-| Sparkvine Bud Seed | Uncommon | Fusion | Lightning + Nature → Sparkvine. Tanaman dengan akar tembaga menyala. Panen Sparkvine Dust untuk gear dengan efek Rambatan Duri. 45s, 2 × Sparkvine Dust + 2 benih. | 1 × Mossbud Seed + 1 × Sparkgrass Seed atau 1 × Thornbean Seed + 1 × Sparkgrass Seed atau 1 × Ironfern Seed + 1 × Sparkgrass Seed |
-| Dark Volt Bud Seed | Uncommon | Fusion | Lightning + Void → Dark Volt. Tanaman dengan busur petir ungu gelap. Panen Dark Volt Dust untuk gear dengan efek Medan Magnet. 45s, 2 × Dark Volt Dust + 2 benih. | 1 × Sparkgrass Seed + 1 × Shadebud Seed |
-| Starbolt Bud Seed | Uncommon | Fusion | Lightning + Celestial → Starbolt. Tanaman dengan kilat putih berbentuk bintang. Panen Starbolt Dust untuk gear dengan efek Sambaran Langit. 45s, 2 × Starbolt Dust + 2 benih. | 1 × Sparkgrass Seed + 1 × Glowseed Seed |
-| Blight Bud Seed | Uncommon | Fusion | Nature + Void → Blight. Tanaman dengan akar berdenyut ungu. Panen Blight Dust untuk gear dengan efek Akar Parasit. 45s, 2 × Blight Dust + 2 benih. | 1 × Mossbud Seed + 1 × Shadebud Seed atau 1 × Thornbean Seed + 1 × Shadebud Seed atau 1 × Ironfern Seed + 1 × Shadebud Seed |
-| Eden Bud Seed | Uncommon | Fusion | Nature + Celestial → Eden. Tanaman dengan daun dengan urat emas. Panen Eden Dust untuk gear dengan efek Berkah Rimba. 45s, 2 × Eden Dust + 2 benih. | 1 × Mossbud Seed + 1 × Glowseed Seed atau 1 × Thornbean Seed + 1 × Glowseed Seed atau 1 × Ironfern Seed + 1 × Glowseed Seed |
-| Eclipse Bud Seed | Uncommon | Fusion | Void + Celestial → Eclipse. Tanaman dengan cakram gelap bertepi emas. Panen Eclipse Dust untuk gear dengan efek Gerhana. 45s, 2 × Eclipse Dust + 2 benih. | 1 × Shadebud Seed + 1 × Glowseed Seed |
-| Thicket Bud Seed | Uncommon | Fusion | Nature + Nature → Thicket. Tanaman dengan pagar duri hijau. Panen Thicket Dust untuk gear dengan efek Benteng Duri. 45s, 2 × Thicket Dust + 2 benih. | 2 × Mossbud Seed atau 1 × Mossbud Seed + 1 × Thornbean Seed atau 1 × Mossbud Seed + 1 × Ironfern Seed atau 2 × Thornbean Seed atau 1 × Thornbean Seed + 1 × Ironfern Seed atau 2 × Ironfern Seed |
-| Inferno Bud Seed | Uncommon | Fusion | Fire + Fire → Inferno. Tanaman dengan dua nyala merah. Panen Inferno Dust untuk gear dengan efek Bara Ganda. 45s, 2 × Inferno Dust + 2 benih. | 2 × Flarebud Seed |
-| Torrent Bud Seed | Uncommon | Fusion | Water + Water → Torrent. Tanaman dengan gelombang bertumpuk. Panen Torrent Dust untuk gear dengan efek Ombak Pecah. 45s, 2 × Torrent Dust + 2 benih. | 2 × Dewdrop Seed |
-| Glacier Bud Seed | Uncommon | Fusion | Ice + Ice → Glacier. Tanaman dengan bongkahan es bertingkat. Panen Glacier Dust untuk gear dengan efek Lapisan Es. 45s, 2 × Glacier Dust + 2 benih. | 2 × Snowbud Seed |
-| Thunderhead Bud Seed | Uncommon | Fusion | Lightning + Lightning → Thunderhead. Tanaman dengan awan dengan kilat kembar. Panen Thunderhead Dust untuk gear dengan efek Guntur Ganda. 45s, 2 × Thunderhead Dust + 2 benih. | 2 × Sparkgrass Seed |
-| Singularity Bud Seed | Uncommon | Fusion | Void + Void → Singularity. Tanaman dengan cincin gravitasi. Panen Singularity Dust untuk gear dengan efek Titik Hampa. 45s, 2 × Singularity Dust + 2 benih. | 2 × Shadebud Seed |
-| Supernova Bud Seed | Uncommon | Fusion | Celestial + Celestial → Supernova. Tanaman dengan dua bintang putih. Panen Supernova Dust untuk gear dengan efek Nova Kembar. 45s, 2 × Supernova Dust + 2 benih. | 2 × Glowseed Seed |
 
 ### Benih Rare
 
@@ -446,39 +273,8 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Ashpepper Seed | Rare | Fire | Benih Ashpepper yang membawa afinitas fire. Tanam pada plot Rare untuk memperoleh material fire. 70s, 3 × Ember Husk + 2 benih. | Cache Ashen Highlands. Panen mengembalikan benih. |
 | Coalvine Seed | Rare | Fire | Benih Coalvine yang membawa afinitas fire. Tanam pada plot Rare untuk memperoleh material fire. 70s, 3 × Charcoal Tendril + 2 benih. | Cache Ashen Highlands. Panen mengembalikan benih. |
 | Briarflame Seed | Rare | Nature | Benih Briarflame, flora Nature kelas Rare. Tanam pada plot Rare untuk material Nature. 70s, 3 × Briar Essence + 2 benih. | Naik Rarity dari dua benih utama Nature Uncommon. Panen mengembalikan benih. |
-| Ripplebell Seed | Rare | Water | Benih Ripplebell, flora Water kelas Rare. Tanam pada plot Rare untuk material Water. 70s, 3 × Ripple Essence + 2 benih. | Naik Rarity dari dua benih utama Water Uncommon. Panen mengembalikan benih. |
 | Frostmint Seed | Rare | Ice | Benih Frostmint, flora Ice kelas Rare. Tanam pada plot Rare untuk material Ice. 70s, 3 × Frostmint Shard + 2 benih. | Naik Rarity dari dua benih utama Ice Uncommon. Panen mengembalikan benih. |
 | Static Bloom Seed | Rare | Lightning | Benih Static Bloom, flora Lightning kelas Rare. Tanam pada plot Rare untuk material Lightning. 70s, 3 × Static Pollen + 2 benih. | Naik Rarity dari dua benih utama Lightning Uncommon. Panen mengembalikan benih. |
-| Duskbell Seed | Rare | Void | Benih Duskbell, flora Void kelas Rare. Tanam pada plot Rare untuk material Void. 70s, 3 × Dusk Resin + 2 benih. | Naik Rarity dari dua benih utama Void Uncommon. Panen mengembalikan benih. |
-| Dawnpetal Seed | Rare | Celestial | Benih Dawnpetal, flora Celestial kelas Rare. Tanam pada plot Rare untuk material Celestial. 70s, 3 × Dawn Crystal + 2 benih. | Naik Rarity dari dua benih utama Celestial Uncommon. Panen mengembalikan benih. |
-| Coilbell Seed | Rare | Fusion | Fire + Lightning → Plasma. Tanaman dengan filamen api listrik. Panen Coil Thread untuk gear dengan efek Busur Plasma. 70s, 3 × Coil Thread + 2 benih. | 1 × Cinderbud Seed + 1 × Static Bloom Seed atau 1 × Ashpepper Seed + 1 × Static Bloom Seed atau 1 × Coalvine Seed + 1 × Static Bloom Seed |
-| Steam Bell Seed | Rare | Fusion | Fire + Water → Steam. Tanaman dengan uap putih dan embun tembaga. Panen Steam Thread untuk gear dengan efek Ledakan Uap. 70s, 3 × Steam Thread + 2 benih. | 1 × Cinderbud Seed + 1 × Ripplebell Seed atau 1 × Ashpepper Seed + 1 × Ripplebell Seed atau 1 × Coalvine Seed + 1 × Ripplebell Seed |
-| Thermal Shock Bell Seed | Rare | Fusion | Fire + Ice → Thermal Shock. Tanaman dengan retakan merah di kristal es. Panen Thermal Shock Thread untuk gear dengan efek Retak Termal. 70s, 3 × Thermal Shock Thread + 2 benih. | 1 × Cinderbud Seed + 1 × Frostmint Seed atau 1 × Ashpepper Seed + 1 × Frostmint Seed atau 1 × Coalvine Seed + 1 × Frostmint Seed |
-| Wildfire Bell Seed | Rare | Fusion | Fire + Nature → Wildfire. Tanaman dengan duri dengan ujung bara. Panen Wildfire Thread untuk gear dengan efek Sulur Bara. 70s, 3 × Wildfire Thread + 2 benih. | 1 × Cinderbud Seed + 1 × Briarflame Seed atau 1 × Ashpepper Seed + 1 × Briarflame Seed atau 1 × Coalvine Seed + 1 × Briarflame Seed |
-| Blackflame Bell Seed | Rare | Fusion | Fire + Void → Blackflame. Tanaman dengan lidah api hitam berpijar. Panen Blackflame Thread untuk gear dengan efek Api Hampa. 70s, 3 × Blackflame Thread + 2 benih. | 1 × Cinderbud Seed + 1 × Duskbell Seed atau 1 × Ashpepper Seed + 1 × Duskbell Seed atau 1 × Coalvine Seed + 1 × Duskbell Seed |
-| Solar Bell Seed | Rare | Fusion | Fire + Celestial → Solar. Tanaman dengan mahkota api emas. Panen Solar Thread untuk gear dengan efek Suar Surya. 70s, 3 × Solar Thread + 2 benih. | 1 × Cinderbud Seed + 1 × Dawnpetal Seed atau 1 × Ashpepper Seed + 1 × Dawnpetal Seed atau 1 × Coalvine Seed + 1 × Dawnpetal Seed |
-| Slush Bell Seed | Rare | Fusion | Water + Ice → Slush. Tanaman dengan es terapung di air biru. Panen Slush Thread untuk gear dengan efek Arus Beku. 70s, 3 × Slush Thread + 2 benih. | 1 × Ripplebell Seed + 1 × Frostmint Seed |
-| Conduction Bell Seed | Rare | Fusion | Water + Lightning → Conduction. Tanaman dengan riak biru berkilat. Panen Conduction Thread untuk gear dengan efek Hantaran Arus. 70s, 3 × Conduction Thread + 2 benih. | 1 × Ripplebell Seed + 1 × Static Bloom Seed |
-| Bloom Bell Seed | Rare | Fusion | Water + Nature → Bloom. Tanaman dengan tunas di dalam gelembung. Panen Bloom Thread untuk gear dengan efek Hujan Tunas. 70s, 3 × Bloom Thread + 2 benih. | 1 × Briarflame Seed + 1 × Ripplebell Seed |
-| Maelstrom Bell Seed | Rare | Fusion | Water + Void → Maelstrom. Tanaman dengan pusaran air ungu. Panen Maelstrom Thread untuk gear dengan efek Pusaran Dalam. 70s, 3 × Maelstrom Thread + 2 benih. | 1 × Ripplebell Seed + 1 × Duskbell Seed |
-| Holy Tide Bell Seed | Rare | Fusion | Water + Celestial → Holy Tide. Tanaman dengan air berkilau emas. Panen Holy Tide Thread untuk gear dengan efek Pasang Suci. 70s, 3 × Holy Tide Thread + 2 benih. | 1 × Ripplebell Seed + 1 × Dawnpetal Seed |
-| Cryo Arc Bell Seed | Rare | Fusion | Ice + Lightning → Cryo Arc. Tanaman dengan jarum es berkilat. Panen Cryo Arc Thread untuk gear dengan efek Kilat Beku. 70s, 3 × Cryo Arc Thread + 2 benih. | 1 × Frostmint Seed + 1 × Static Bloom Seed |
-| Frostvine Bell Seed | Rare | Fusion | Ice + Nature → Frostvine. Tanaman dengan sulur berlapis embun beku. Panen Frostvine Thread untuk gear dengan efek Jeratan Salju. 70s, 3 × Frostvine Thread + 2 benih. | 1 × Briarflame Seed + 1 × Frostmint Seed |
-| Permafrost Bell Seed | Rare | Fusion | Ice + Void → Permafrost. Tanaman dengan kristal es hitam. Panen Permafrost Thread untuk gear dengan efek Hening Kutub. 70s, 3 × Permafrost Thread + 2 benih. | 1 × Frostmint Seed + 1 × Duskbell Seed |
-| Aurora Bell Seed | Rare | Fusion | Ice + Celestial → Aurora. Tanaman dengan pita cahaya pada prisma es. Panen Aurora Thread untuk gear dengan efek Tabir Aurora. 70s, 3 × Aurora Thread + 2 benih. | 1 × Frostmint Seed + 1 × Dawnpetal Seed |
-| Sparkvine Bell Seed | Rare | Fusion | Lightning + Nature → Sparkvine. Tanaman dengan akar tembaga menyala. Panen Sparkvine Thread untuk gear dengan efek Rambatan Duri. 70s, 3 × Sparkvine Thread + 2 benih. | 1 × Briarflame Seed + 1 × Static Bloom Seed |
-| Dark Volt Bell Seed | Rare | Fusion | Lightning + Void → Dark Volt. Tanaman dengan busur petir ungu gelap. Panen Dark Volt Thread untuk gear dengan efek Medan Magnet. 70s, 3 × Dark Volt Thread + 2 benih. | 1 × Static Bloom Seed + 1 × Duskbell Seed |
-| Starbolt Bell Seed | Rare | Fusion | Lightning + Celestial → Starbolt. Tanaman dengan kilat putih berbentuk bintang. Panen Starbolt Thread untuk gear dengan efek Sambaran Langit. 70s, 3 × Starbolt Thread + 2 benih. | 1 × Static Bloom Seed + 1 × Dawnpetal Seed |
-| Blight Bell Seed | Rare | Fusion | Nature + Void → Blight. Tanaman dengan akar berdenyut ungu. Panen Blight Thread untuk gear dengan efek Akar Parasit. 70s, 3 × Blight Thread + 2 benih. | 1 × Briarflame Seed + 1 × Duskbell Seed |
-| Eden Bell Seed | Rare | Fusion | Nature + Celestial → Eden. Tanaman dengan daun dengan urat emas. Panen Eden Thread untuk gear dengan efek Berkah Rimba. 70s, 3 × Eden Thread + 2 benih. | 1 × Briarflame Seed + 1 × Dawnpetal Seed |
-| Eclipse Bell Seed | Rare | Fusion | Void + Celestial → Eclipse. Tanaman dengan cakram gelap bertepi emas. Panen Eclipse Thread untuk gear dengan efek Gerhana. 70s, 3 × Eclipse Thread + 2 benih. | 1 × Duskbell Seed + 1 × Dawnpetal Seed |
-| Thicket Bell Seed | Rare | Fusion | Nature + Nature → Thicket. Tanaman dengan pagar duri hijau. Panen Thicket Thread untuk gear dengan efek Benteng Duri. 70s, 3 × Thicket Thread + 2 benih. | 2 × Briarflame Seed |
-| Inferno Bell Seed | Rare | Fusion | Fire + Fire → Inferno. Tanaman dengan dua nyala merah. Panen Inferno Thread untuk gear dengan efek Bara Ganda. 70s, 3 × Inferno Thread + 2 benih. | 2 × Cinderbud Seed atau 1 × Cinderbud Seed + 1 × Ashpepper Seed atau 1 × Cinderbud Seed + 1 × Coalvine Seed atau 2 × Ashpepper Seed atau 1 × Ashpepper Seed + 1 × Coalvine Seed atau 2 × Coalvine Seed |
-| Torrent Bell Seed | Rare | Fusion | Water + Water → Torrent. Tanaman dengan gelombang bertumpuk. Panen Torrent Thread untuk gear dengan efek Ombak Pecah. 70s, 3 × Torrent Thread + 2 benih. | 2 × Ripplebell Seed |
-| Glacier Bell Seed | Rare | Fusion | Ice + Ice → Glacier. Tanaman dengan bongkahan es bertingkat. Panen Glacier Thread untuk gear dengan efek Lapisan Es. 70s, 3 × Glacier Thread + 2 benih. | 2 × Frostmint Seed |
-| Thunderhead Bell Seed | Rare | Fusion | Lightning + Lightning → Thunderhead. Tanaman dengan awan dengan kilat kembar. Panen Thunderhead Thread untuk gear dengan efek Guntur Ganda. 70s, 3 × Thunderhead Thread + 2 benih. | 2 × Static Bloom Seed |
-| Singularity Bell Seed | Rare | Fusion | Void + Void → Singularity. Tanaman dengan cincin gravitasi. Panen Singularity Thread untuk gear dengan efek Titik Hampa. 70s, 3 × Singularity Thread + 2 benih. | 2 × Duskbell Seed |
-| Supernova Bell Seed | Rare | Fusion | Celestial + Celestial → Supernova. Tanaman dengan dua bintang putih. Panen Supernova Thread untuk gear dengan efek Nova Kembar. 70s, 3 × Supernova Thread + 2 benih. | 2 × Dawnpetal Seed |
 
 ### Benih Epic
 
@@ -489,38 +285,7 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Icethorn Seed | Epic | Ice | Benih Icethorn yang membawa afinitas ice. Tanam pada plot Epic untuk memperoleh material ice. 100s, 3 × Glacial Spine + 2 benih. | Cache Frostveil Peaks. Panen mengembalikan benih. |
 | Ancient Fern Seed | Epic | Nature | Benih Ancient Fern, flora Nature kelas Epic. Tanam pada plot Epic untuk material Nature. 100s, 3 × Ancient Bark + 2 benih. | Naik Rarity dari dua benih utama Nature Rare. Panen mengembalikan benih. |
 | Pyrelily Seed | Epic | Fire | Benih Pyrelily, flora Fire kelas Epic. Tanam pada plot Epic untuk material Fire. 100s, 3 × Pyre Crystal + 2 benih. | Naik Rarity dari dua benih utama Fire Rare. Panen mengembalikan benih. |
-| Coral Bloom Seed | Epic | Water | Benih Coral Bloom, flora Water kelas Epic. Tanam pada plot Epic untuk material Water. 100s, 3 × Coral Glass + 2 benih. | Naik Rarity dari dua benih utama Water Rare. Panen mengembalikan benih. |
 | Thunderpetal Seed | Epic | Lightning | Benih Thunderpetal, flora Lightning kelas Epic. Tanam pada plot Epic untuk material Lightning. 100s, 3 × Thunder Petal + 2 benih. | Naik Rarity dari dua benih utama Lightning Rare. Panen mengembalikan benih. |
-| Riftvine Seed | Epic | Void | Benih Riftvine, flora Void kelas Epic. Tanam pada plot Epic untuk material Void. 100s, 3 × Rift Crystal + 2 benih. | Naik Rarity dari dua benih utama Void Rare. Panen mengembalikan benih. |
-| Astral Fern Seed | Epic | Celestial | Benih Astral Fern, flora Celestial kelas Epic. Tanam pada plot Epic untuk material Celestial. 100s, 3 × Astral Fiber + 2 benih. | Naik Rarity dari dua benih utama Celestial Rare. Panen mengembalikan benih. |
-| Surge Lily Seed | Epic | Fusion | Water + Lightning → Conduction. Tanaman dengan riak biru berkilat. Panen Surge Glass untuk gear dengan efek Hantaran Arus. 100s, 3 × Surge Glass + 2 benih. | 1 × Coral Bloom Seed + 1 × Thunderpetal Seed |
-| Steam Lily Seed | Epic | Fusion | Fire + Water → Steam. Tanaman dengan uap putih dan embun tembaga. Panen Steam Glass untuk gear dengan efek Ledakan Uap. 100s, 3 × Steam Glass + 2 benih. | 1 × Pyrelily Seed + 1 × Coral Bloom Seed |
-| Thermal Shock Lily Seed | Epic | Fusion | Fire + Ice → Thermal Shock. Tanaman dengan retakan merah di kristal es. Panen Thermal Shock Glass untuk gear dengan efek Retak Termal. 100s, 3 × Thermal Shock Glass + 2 benih. | 1 × Rimebud Seed + 1 × Pyrelily Seed atau 1 × Snowbell Seed + 1 × Pyrelily Seed atau 1 × Icethorn Seed + 1 × Pyrelily Seed |
-| Plasma Lily Seed | Epic | Fusion | Fire + Lightning → Plasma. Tanaman dengan filamen api listrik. Panen Plasma Glass untuk gear dengan efek Busur Plasma. 100s, 3 × Plasma Glass + 2 benih. | 1 × Pyrelily Seed + 1 × Thunderpetal Seed |
-| Wildfire Lily Seed | Epic | Fusion | Fire + Nature → Wildfire. Tanaman dengan duri dengan ujung bara. Panen Wildfire Glass untuk gear dengan efek Sulur Bara. 100s, 3 × Wildfire Glass + 2 benih. | 1 × Ancient Fern Seed + 1 × Pyrelily Seed |
-| Blackflame Lily Seed | Epic | Fusion | Fire + Void → Blackflame. Tanaman dengan lidah api hitam berpijar. Panen Blackflame Glass untuk gear dengan efek Api Hampa. 100s, 3 × Blackflame Glass + 2 benih. | 1 × Pyrelily Seed + 1 × Riftvine Seed |
-| Solar Lily Seed | Epic | Fusion | Fire + Celestial → Solar. Tanaman dengan mahkota api emas. Panen Solar Glass untuk gear dengan efek Suar Surya. 100s, 3 × Solar Glass + 2 benih. | 1 × Pyrelily Seed + 1 × Astral Fern Seed |
-| Slush Lily Seed | Epic | Fusion | Water + Ice → Slush. Tanaman dengan es terapung di air biru. Panen Slush Glass untuk gear dengan efek Arus Beku. 100s, 3 × Slush Glass + 2 benih. | 1 × Rimebud Seed + 1 × Coral Bloom Seed atau 1 × Snowbell Seed + 1 × Coral Bloom Seed atau 1 × Icethorn Seed + 1 × Coral Bloom Seed |
-| Bloom Lily Seed | Epic | Fusion | Water + Nature → Bloom. Tanaman dengan tunas di dalam gelembung. Panen Bloom Glass untuk gear dengan efek Hujan Tunas. 100s, 3 × Bloom Glass + 2 benih. | 1 × Ancient Fern Seed + 1 × Coral Bloom Seed |
-| Maelstrom Lily Seed | Epic | Fusion | Water + Void → Maelstrom. Tanaman dengan pusaran air ungu. Panen Maelstrom Glass untuk gear dengan efek Pusaran Dalam. 100s, 3 × Maelstrom Glass + 2 benih. | 1 × Coral Bloom Seed + 1 × Riftvine Seed |
-| Holy Tide Lily Seed | Epic | Fusion | Water + Celestial → Holy Tide. Tanaman dengan air berkilau emas. Panen Holy Tide Glass untuk gear dengan efek Pasang Suci. 100s, 3 × Holy Tide Glass + 2 benih. | 1 × Coral Bloom Seed + 1 × Astral Fern Seed |
-| Cryo Arc Lily Seed | Epic | Fusion | Ice + Lightning → Cryo Arc. Tanaman dengan jarum es berkilat. Panen Cryo Arc Glass untuk gear dengan efek Kilat Beku. 100s, 3 × Cryo Arc Glass + 2 benih. | 1 × Rimebud Seed + 1 × Thunderpetal Seed atau 1 × Snowbell Seed + 1 × Thunderpetal Seed atau 1 × Icethorn Seed + 1 × Thunderpetal Seed |
-| Frostvine Lily Seed | Epic | Fusion | Ice + Nature → Frostvine. Tanaman dengan sulur berlapis embun beku. Panen Frostvine Glass untuk gear dengan efek Jeratan Salju. 100s, 3 × Frostvine Glass + 2 benih. | 1 × Rimebud Seed + 1 × Ancient Fern Seed atau 1 × Snowbell Seed + 1 × Ancient Fern Seed atau 1 × Icethorn Seed + 1 × Ancient Fern Seed |
-| Permafrost Lily Seed | Epic | Fusion | Ice + Void → Permafrost. Tanaman dengan kristal es hitam. Panen Permafrost Glass untuk gear dengan efek Hening Kutub. 100s, 3 × Permafrost Glass + 2 benih. | 1 × Rimebud Seed + 1 × Riftvine Seed atau 1 × Snowbell Seed + 1 × Riftvine Seed atau 1 × Icethorn Seed + 1 × Riftvine Seed |
-| Aurora Lily Seed | Epic | Fusion | Ice + Celestial → Aurora. Tanaman dengan pita cahaya pada prisma es. Panen Aurora Glass untuk gear dengan efek Tabir Aurora. 100s, 3 × Aurora Glass + 2 benih. | 1 × Rimebud Seed + 1 × Astral Fern Seed atau 1 × Snowbell Seed + 1 × Astral Fern Seed atau 1 × Icethorn Seed + 1 × Astral Fern Seed |
-| Sparkvine Lily Seed | Epic | Fusion | Lightning + Nature → Sparkvine. Tanaman dengan akar tembaga menyala. Panen Sparkvine Glass untuk gear dengan efek Rambatan Duri. 100s, 3 × Sparkvine Glass + 2 benih. | 1 × Ancient Fern Seed + 1 × Thunderpetal Seed |
-| Dark Volt Lily Seed | Epic | Fusion | Lightning + Void → Dark Volt. Tanaman dengan busur petir ungu gelap. Panen Dark Volt Glass untuk gear dengan efek Medan Magnet. 100s, 3 × Dark Volt Glass + 2 benih. | 1 × Thunderpetal Seed + 1 × Riftvine Seed |
-| Starbolt Lily Seed | Epic | Fusion | Lightning + Celestial → Starbolt. Tanaman dengan kilat putih berbentuk bintang. Panen Starbolt Glass untuk gear dengan efek Sambaran Langit. 100s, 3 × Starbolt Glass + 2 benih. | 1 × Thunderpetal Seed + 1 × Astral Fern Seed |
-| Blight Lily Seed | Epic | Fusion | Nature + Void → Blight. Tanaman dengan akar berdenyut ungu. Panen Blight Glass untuk gear dengan efek Akar Parasit. 100s, 3 × Blight Glass + 2 benih. | 1 × Ancient Fern Seed + 1 × Riftvine Seed |
-| Eden Lily Seed | Epic | Fusion | Nature + Celestial → Eden. Tanaman dengan daun dengan urat emas. Panen Eden Glass untuk gear dengan efek Berkah Rimba. 100s, 3 × Eden Glass + 2 benih. | 1 × Ancient Fern Seed + 1 × Astral Fern Seed |
-| Eclipse Lily Seed | Epic | Fusion | Void + Celestial → Eclipse. Tanaman dengan cakram gelap bertepi emas. Panen Eclipse Glass untuk gear dengan efek Gerhana. 100s, 3 × Eclipse Glass + 2 benih. | 1 × Riftvine Seed + 1 × Astral Fern Seed |
-| Thicket Lily Seed | Epic | Fusion | Nature + Nature → Thicket. Tanaman dengan pagar duri hijau. Panen Thicket Glass untuk gear dengan efek Benteng Duri. 100s, 3 × Thicket Glass + 2 benih. | 2 × Ancient Fern Seed |
-| Inferno Lily Seed | Epic | Fusion | Fire + Fire → Inferno. Tanaman dengan dua nyala merah. Panen Inferno Glass untuk gear dengan efek Bara Ganda. 100s, 3 × Inferno Glass + 2 benih. | 2 × Pyrelily Seed |
-| Torrent Lily Seed | Epic | Fusion | Water + Water → Torrent. Tanaman dengan gelombang bertumpuk. Panen Torrent Glass untuk gear dengan efek Ombak Pecah. 100s, 3 × Torrent Glass + 2 benih. | 2 × Coral Bloom Seed |
-| Glacier Lily Seed | Epic | Fusion | Ice + Ice → Glacier. Tanaman dengan bongkahan es bertingkat. Panen Glacier Glass untuk gear dengan efek Lapisan Es. 100s, 3 × Glacier Glass + 2 benih. | 2 × Rimebud Seed atau 1 × Rimebud Seed + 1 × Snowbell Seed atau 1 × Rimebud Seed + 1 × Icethorn Seed atau 2 × Snowbell Seed atau 1 × Snowbell Seed + 1 × Icethorn Seed atau 2 × Icethorn Seed |
-| Thunderhead Lily Seed | Epic | Fusion | Lightning + Lightning → Thunderhead. Tanaman dengan awan dengan kilat kembar. Panen Thunderhead Glass untuk gear dengan efek Guntur Ganda. 100s, 3 × Thunderhead Glass + 2 benih. | 2 × Thunderpetal Seed |
-| Singularity Lily Seed | Epic | Fusion | Void + Void → Singularity. Tanaman dengan cincin gravitasi. Panen Singularity Glass untuk gear dengan efek Titik Hampa. 100s, 3 × Singularity Glass + 2 benih. | 2 × Riftvine Seed |
-| Supernova Lily Seed | Epic | Fusion | Celestial + Celestial → Supernova. Tanaman dengan dua bintang putih. Panen Supernova Glass untuk gear dengan efek Nova Kembar. 100s, 3 × Supernova Glass + 2 benih. | 2 × Astral Fern Seed |
 
 ### Benih Legendary
 
@@ -531,38 +296,7 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Skycoil Seed | Legendary | Lightning | Benih Skycoil yang membawa afinitas lightning. Tanam pada plot Legendary untuk memperoleh material lightning. 130s, 4 × Skycoil Shard + 2 benih. | Cache Stormreach Isles. Panen mengembalikan benih. |
 | Worldroot Seed | Legendary | Nature | Benih Worldroot, flora Nature kelas Legendary. Tanam pada plot Legendary untuk material Nature. 130s, 4 × Worldroot Core + 2 benih. | Naik Rarity dari dua benih utama Nature Epic. Panen mengembalikan benih. |
 | Solarbloom Seed | Legendary | Fire | Benih Solarbloom, flora Fire kelas Legendary. Tanam pada plot Legendary untuk material Fire. 130s, 4 × Solar Ember + 2 benih. | Naik Rarity dari dua benih utama Fire Epic. Panen mengembalikan benih. |
-| Tidecrown Seed | Legendary | Water | Benih Tidecrown, flora Water kelas Legendary. Tanam pada plot Legendary untuk material Water. 130s, 4 × Tide Core + 2 benih. | Naik Rarity dari dua benih utama Water Epic. Panen mengembalikan benih. |
 | Crown of Rime Seed | Legendary | Ice | Benih Crown of Rime, flora Ice kelas Legendary. Tanam pada plot Legendary untuk material Ice. 130s, 4 × Rime Crown + 2 benih. | Naik Rarity dari dua benih utama Ice Epic. Panen mengembalikan benih. |
-| Eclipse Bloom Seed | Legendary | Void | Benih Eclipse Bloom, flora Void kelas Legendary. Tanam pada plot Legendary untuk material Void. 130s, 4 × Eclipse Core + 2 benih. | Naik Rarity dari dua benih utama Void Epic. Panen mengembalikan benih. |
-| Starcrown Seed | Legendary | Celestial | Benih Starcrown, flora Celestial kelas Legendary. Tanam pada plot Legendary untuk material Celestial. 130s, 4 × Star Core + 2 benih. | Naik Rarity dari dua benih utama Celestial Epic. Panen mengembalikan benih. |
-| Tempest Lotus Seed | Legendary | Fusion | Ice + Lightning → Cryo Arc. Tanaman dengan jarum es berkilat. Panen Tempest Prism untuk gear dengan efek Kilat Beku. 130s, 4 × Tempest Prism + 2 benih. | 1 × Voltbud Seed + 1 × Crown of Rime Seed atau 1 × Thunderreed Seed + 1 × Crown of Rime Seed atau 1 × Skycoil Seed + 1 × Crown of Rime Seed |
-| Steam Crown Seed | Legendary | Fusion | Fire + Water → Steam. Tanaman dengan uap putih dan embun tembaga. Panen Steam Prism untuk gear dengan efek Ledakan Uap. 130s, 4 × Steam Prism + 2 benih. | 1 × Solarbloom Seed + 1 × Tidecrown Seed |
-| Thermal Shock Crown Seed | Legendary | Fusion | Fire + Ice → Thermal Shock. Tanaman dengan retakan merah di kristal es. Panen Thermal Shock Prism untuk gear dengan efek Retak Termal. 130s, 4 × Thermal Shock Prism + 2 benih. | 1 × Solarbloom Seed + 1 × Crown of Rime Seed |
-| Plasma Crown Seed | Legendary | Fusion | Fire + Lightning → Plasma. Tanaman dengan filamen api listrik. Panen Plasma Prism untuk gear dengan efek Busur Plasma. 130s, 4 × Plasma Prism + 2 benih. | 1 × Voltbud Seed + 1 × Solarbloom Seed atau 1 × Thunderreed Seed + 1 × Solarbloom Seed atau 1 × Skycoil Seed + 1 × Solarbloom Seed |
-| Wildfire Crown Seed | Legendary | Fusion | Fire + Nature → Wildfire. Tanaman dengan duri dengan ujung bara. Panen Wildfire Prism untuk gear dengan efek Sulur Bara. 130s, 4 × Wildfire Prism + 2 benih. | 1 × Worldroot Seed + 1 × Solarbloom Seed |
-| Blackflame Crown Seed | Legendary | Fusion | Fire + Void → Blackflame. Tanaman dengan lidah api hitam berpijar. Panen Blackflame Prism untuk gear dengan efek Api Hampa. 130s, 4 × Blackflame Prism + 2 benih. | 1 × Solarbloom Seed + 1 × Eclipse Bloom Seed |
-| Solar Crown Seed | Legendary | Fusion | Fire + Celestial → Solar. Tanaman dengan mahkota api emas. Panen Solar Prism untuk gear dengan efek Suar Surya. 130s, 4 × Solar Prism + 2 benih. | 1 × Solarbloom Seed + 1 × Starcrown Seed |
-| Slush Crown Seed | Legendary | Fusion | Water + Ice → Slush. Tanaman dengan es terapung di air biru. Panen Slush Prism untuk gear dengan efek Arus Beku. 130s, 4 × Slush Prism + 2 benih. | 1 × Tidecrown Seed + 1 × Crown of Rime Seed |
-| Conduction Crown Seed | Legendary | Fusion | Water + Lightning → Conduction. Tanaman dengan riak biru berkilat. Panen Conduction Prism untuk gear dengan efek Hantaran Arus. 130s, 4 × Conduction Prism + 2 benih. | 1 × Voltbud Seed + 1 × Tidecrown Seed atau 1 × Thunderreed Seed + 1 × Tidecrown Seed atau 1 × Skycoil Seed + 1 × Tidecrown Seed |
-| Bloom Crown Seed | Legendary | Fusion | Water + Nature → Bloom. Tanaman dengan tunas di dalam gelembung. Panen Bloom Prism untuk gear dengan efek Hujan Tunas. 130s, 4 × Bloom Prism + 2 benih. | 1 × Worldroot Seed + 1 × Tidecrown Seed |
-| Maelstrom Crown Seed | Legendary | Fusion | Water + Void → Maelstrom. Tanaman dengan pusaran air ungu. Panen Maelstrom Prism untuk gear dengan efek Pusaran Dalam. 130s, 4 × Maelstrom Prism + 2 benih. | 1 × Tidecrown Seed + 1 × Eclipse Bloom Seed |
-| Holy Tide Crown Seed | Legendary | Fusion | Water + Celestial → Holy Tide. Tanaman dengan air berkilau emas. Panen Holy Tide Prism untuk gear dengan efek Pasang Suci. 130s, 4 × Holy Tide Prism + 2 benih. | 1 × Tidecrown Seed + 1 × Starcrown Seed |
-| Frostvine Crown Seed | Legendary | Fusion | Ice + Nature → Frostvine. Tanaman dengan sulur berlapis embun beku. Panen Frostvine Prism untuk gear dengan efek Jeratan Salju. 130s, 4 × Frostvine Prism + 2 benih. | 1 × Worldroot Seed + 1 × Crown of Rime Seed |
-| Permafrost Crown Seed | Legendary | Fusion | Ice + Void → Permafrost. Tanaman dengan kristal es hitam. Panen Permafrost Prism untuk gear dengan efek Hening Kutub. 130s, 4 × Permafrost Prism + 2 benih. | 1 × Crown of Rime Seed + 1 × Eclipse Bloom Seed |
-| Aurora Crown Seed | Legendary | Fusion | Ice + Celestial → Aurora. Tanaman dengan pita cahaya pada prisma es. Panen Aurora Prism untuk gear dengan efek Tabir Aurora. 130s, 4 × Aurora Prism + 2 benih. | 1 × Crown of Rime Seed + 1 × Starcrown Seed |
-| Sparkvine Crown Seed | Legendary | Fusion | Lightning + Nature → Sparkvine. Tanaman dengan akar tembaga menyala. Panen Sparkvine Prism untuk gear dengan efek Rambatan Duri. 130s, 4 × Sparkvine Prism + 2 benih. | 1 × Voltbud Seed + 1 × Worldroot Seed atau 1 × Thunderreed Seed + 1 × Worldroot Seed atau 1 × Skycoil Seed + 1 × Worldroot Seed |
-| Dark Volt Crown Seed | Legendary | Fusion | Lightning + Void → Dark Volt. Tanaman dengan busur petir ungu gelap. Panen Dark Volt Prism untuk gear dengan efek Medan Magnet. 130s, 4 × Dark Volt Prism + 2 benih. | 1 × Voltbud Seed + 1 × Eclipse Bloom Seed atau 1 × Thunderreed Seed + 1 × Eclipse Bloom Seed atau 1 × Skycoil Seed + 1 × Eclipse Bloom Seed |
-| Starbolt Crown Seed | Legendary | Fusion | Lightning + Celestial → Starbolt. Tanaman dengan kilat putih berbentuk bintang. Panen Starbolt Prism untuk gear dengan efek Sambaran Langit. 130s, 4 × Starbolt Prism + 2 benih. | 1 × Voltbud Seed + 1 × Starcrown Seed atau 1 × Thunderreed Seed + 1 × Starcrown Seed atau 1 × Skycoil Seed + 1 × Starcrown Seed |
-| Blight Crown Seed | Legendary | Fusion | Nature + Void → Blight. Tanaman dengan akar berdenyut ungu. Panen Blight Prism untuk gear dengan efek Akar Parasit. 130s, 4 × Blight Prism + 2 benih. | 1 × Worldroot Seed + 1 × Eclipse Bloom Seed |
-| Eden Crown Seed | Legendary | Fusion | Nature + Celestial → Eden. Tanaman dengan daun dengan urat emas. Panen Eden Prism untuk gear dengan efek Berkah Rimba. 130s, 4 × Eden Prism + 2 benih. | 1 × Worldroot Seed + 1 × Starcrown Seed |
-| Eclipse Crown Seed | Legendary | Fusion | Void + Celestial → Eclipse. Tanaman dengan cakram gelap bertepi emas. Panen Eclipse Prism untuk gear dengan efek Gerhana. 130s, 4 × Eclipse Prism + 2 benih. | 1 × Eclipse Bloom Seed + 1 × Starcrown Seed |
-| Thicket Crown Seed | Legendary | Fusion | Nature + Nature → Thicket. Tanaman dengan pagar duri hijau. Panen Thicket Prism untuk gear dengan efek Benteng Duri. 130s, 4 × Thicket Prism + 2 benih. | 2 × Worldroot Seed |
-| Inferno Crown Seed | Legendary | Fusion | Fire + Fire → Inferno. Tanaman dengan dua nyala merah. Panen Inferno Prism untuk gear dengan efek Bara Ganda. 130s, 4 × Inferno Prism + 2 benih. | 2 × Solarbloom Seed |
-| Torrent Crown Seed | Legendary | Fusion | Water + Water → Torrent. Tanaman dengan gelombang bertumpuk. Panen Torrent Prism untuk gear dengan efek Ombak Pecah. 130s, 4 × Torrent Prism + 2 benih. | 2 × Tidecrown Seed |
-| Glacier Crown Seed | Legendary | Fusion | Ice + Ice → Glacier. Tanaman dengan bongkahan es bertingkat. Panen Glacier Prism untuk gear dengan efek Lapisan Es. 130s, 4 × Glacier Prism + 2 benih. | 2 × Crown of Rime Seed |
-| Thunderhead Crown Seed | Legendary | Fusion | Lightning + Lightning → Thunderhead. Tanaman dengan awan dengan kilat kembar. Panen Thunderhead Prism untuk gear dengan efek Guntur Ganda. 130s, 4 × Thunderhead Prism + 2 benih. | 2 × Voltbud Seed atau 1 × Voltbud Seed + 1 × Thunderreed Seed atau 1 × Voltbud Seed + 1 × Skycoil Seed atau 2 × Thunderreed Seed atau 1 × Thunderreed Seed + 1 × Skycoil Seed atau 2 × Skycoil Seed |
-| Singularity Crown Seed | Legendary | Fusion | Void + Void → Singularity. Tanaman dengan cincin gravitasi. Panen Singularity Prism untuk gear dengan efek Titik Hampa. 130s, 4 × Singularity Prism + 2 benih. | 2 × Eclipse Bloom Seed |
-| Supernova Crown Seed | Legendary | Fusion | Celestial + Celestial → Supernova. Tanaman dengan dua bintang putih. Panen Supernova Prism untuk gear dengan efek Nova Kembar. 130s, 4 × Supernova Prism + 2 benih. | 2 × Starcrown Seed |
 
 ### Benih Mythic
 
@@ -572,37 +306,8 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Ember Bloom Seed | Mythic | Fire | Benih Mythic Ember Bloom, flora kuno yang menyimpan kekuatan fire. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Kelopak Ember + 1 benih. | Naik Rarity dari dua benih utama Fire Legendary. Panen mengembalikan benih. |
 | Frost Lily Seed | Mythic | Ice | Benih Mythic Frost Lily, flora kuno yang menyimpan kekuatan ice. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Kristal Frost + 1 benih. | Naik Rarity dari dua benih utama Ice Legendary. Panen mengembalikan benih. |
 | Storm Orchid Seed | Mythic | Lightning | Benih Mythic Storm Orchid, flora kuno yang menyimpan kekuatan lightning. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Esensi Storm + 1 benih. | Naik Rarity dari dua benih utama Lightning Legendary. Panen mengembalikan benih. |
-| Void Blossom Seed | Mythic | Void | Benih Mythic Void Blossom, flora kuno yang menyimpan kekuatan void. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Fragmen Void + 1 benih. | Naik Rarity dari dua benih utama Void Legendary. Panen mengembalikan benih. |
-| Celestial Lotus Seed | Mythic | Celestial | Benih Mythic Celestial Lotus, flora kuno yang menyimpan kekuatan divine. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Inti Celestial + 1 benih. | Naik Rarity dari dua benih utama Celestial Legendary. Panen mengembalikan benih. |
-| Abyssal Lotus Seed | Mythic | Water | Benih Abyssal Lotus, flora Water kelas Mythic. Tanam pada plot Mythic untuk material Water. 180s, 4 × Abyssal Pearl + 1 benih. | Naik Rarity dari dua benih utama Water Legendary. Panen mengembalikan benih. |
-| Chimera Bloom Seed | Mythic | Fusion | Void + Celestial → Eclipse. Tanaman dengan cakram gelap bertepi emas. Panen Chimera Core untuk gear dengan efek Gerhana. 180s, 4 × Chimera Core + 1 benih. | 1 × Void Blossom Seed + 1 × Celestial Lotus Seed |
-| Steam Bloom Seed | Mythic | Fusion | Fire + Water → Steam. Tanaman dengan uap putih dan embun tembaga. Panen Steam Core untuk gear dengan efek Ledakan Uap. 180s, 4 × Steam Core + 1 benih. | 1 × Ember Bloom Seed + 1 × Abyssal Lotus Seed |
-| Thermal Shock Bloom Seed | Mythic | Fusion | Fire + Ice → Thermal Shock. Tanaman dengan retakan merah di kristal es. Panen Thermal Shock Core untuk gear dengan efek Retak Termal. 180s, 4 × Thermal Shock Core + 1 benih. | 1 × Ember Bloom Seed + 1 × Frost Lily Seed |
-| Plasma Bloom Seed | Mythic | Fusion | Fire + Lightning → Plasma. Tanaman dengan filamen api listrik. Panen Plasma Core untuk gear dengan efek Busur Plasma. 180s, 4 × Plasma Core + 1 benih. | 1 × Ember Bloom Seed + 1 × Storm Orchid Seed |
-| Wildfire Bloom Seed | Mythic | Fusion | Fire + Nature → Wildfire. Tanaman dengan duri dengan ujung bara. Panen Wildfire Core untuk gear dengan efek Sulur Bara. 180s, 4 × Wildfire Core + 1 benih. | 1 × Moonleaf Seed + 1 × Ember Bloom Seed |
-| Blackflame Bloom Seed | Mythic | Fusion | Fire + Void → Blackflame. Tanaman dengan lidah api hitam berpijar. Panen Blackflame Core untuk gear dengan efek Api Hampa. 180s, 4 × Blackflame Core + 1 benih. | 1 × Ember Bloom Seed + 1 × Void Blossom Seed |
-| Solar Bloom Seed | Mythic | Fusion | Fire + Celestial → Solar. Tanaman dengan mahkota api emas. Panen Solar Core untuk gear dengan efek Suar Surya. 180s, 4 × Solar Core + 1 benih. | 1 × Ember Bloom Seed + 1 × Celestial Lotus Seed |
-| Slush Bloom Seed | Mythic | Fusion | Water + Ice → Slush. Tanaman dengan es terapung di air biru. Panen Slush Core untuk gear dengan efek Arus Beku. 180s, 4 × Slush Core + 1 benih. | 1 × Frost Lily Seed + 1 × Abyssal Lotus Seed |
-| Conduction Bloom Seed | Mythic | Fusion | Water + Lightning → Conduction. Tanaman dengan riak biru berkilat. Panen Conduction Core untuk gear dengan efek Hantaran Arus. 180s, 4 × Conduction Core + 1 benih. | 1 × Storm Orchid Seed + 1 × Abyssal Lotus Seed |
-| Bloom Bloom Seed | Mythic | Fusion | Water + Nature → Bloom. Tanaman dengan tunas di dalam gelembung. Panen Bloom Core untuk gear dengan efek Hujan Tunas. 180s, 4 × Bloom Core + 1 benih. | 1 × Moonleaf Seed + 1 × Abyssal Lotus Seed |
-| Maelstrom Bloom Seed | Mythic | Fusion | Water + Void → Maelstrom. Tanaman dengan pusaran air ungu. Panen Maelstrom Core untuk gear dengan efek Pusaran Dalam. 180s, 4 × Maelstrom Core + 1 benih. | 1 × Void Blossom Seed + 1 × Abyssal Lotus Seed |
-| Holy Tide Bloom Seed | Mythic | Fusion | Water + Celestial → Holy Tide. Tanaman dengan air berkilau emas. Panen Holy Tide Core untuk gear dengan efek Pasang Suci. 180s, 4 × Holy Tide Core + 1 benih. | 1 × Celestial Lotus Seed + 1 × Abyssal Lotus Seed |
-| Cryo Arc Bloom Seed | Mythic | Fusion | Ice + Lightning → Cryo Arc. Tanaman dengan jarum es berkilat. Panen Cryo Arc Core untuk gear dengan efek Kilat Beku. 180s, 4 × Cryo Arc Core + 1 benih. | 1 × Frost Lily Seed + 1 × Storm Orchid Seed |
-| Frostvine Bloom Seed | Mythic | Fusion | Ice + Nature → Frostvine. Tanaman dengan sulur berlapis embun beku. Panen Frostvine Core untuk gear dengan efek Jeratan Salju. 180s, 4 × Frostvine Core + 1 benih. | 1 × Moonleaf Seed + 1 × Frost Lily Seed |
-| Permafrost Bloom Seed | Mythic | Fusion | Ice + Void → Permafrost. Tanaman dengan kristal es hitam. Panen Permafrost Core untuk gear dengan efek Hening Kutub. 180s, 4 × Permafrost Core + 1 benih. | 1 × Frost Lily Seed + 1 × Void Blossom Seed |
-| Aurora Bloom Seed | Mythic | Fusion | Ice + Celestial → Aurora. Tanaman dengan pita cahaya pada prisma es. Panen Aurora Core untuk gear dengan efek Tabir Aurora. 180s, 4 × Aurora Core + 1 benih. | 1 × Frost Lily Seed + 1 × Celestial Lotus Seed |
-| Sparkvine Bloom Seed | Mythic | Fusion | Lightning + Nature → Sparkvine. Tanaman dengan akar tembaga menyala. Panen Sparkvine Core untuk gear dengan efek Rambatan Duri. 180s, 4 × Sparkvine Core + 1 benih. | 1 × Moonleaf Seed + 1 × Storm Orchid Seed |
-| Dark Volt Bloom Seed | Mythic | Fusion | Lightning + Void → Dark Volt. Tanaman dengan busur petir ungu gelap. Panen Dark Volt Core untuk gear dengan efek Medan Magnet. 180s, 4 × Dark Volt Core + 1 benih. | 1 × Storm Orchid Seed + 1 × Void Blossom Seed |
-| Starbolt Bloom Seed | Mythic | Fusion | Lightning + Celestial → Starbolt. Tanaman dengan kilat putih berbentuk bintang. Panen Starbolt Core untuk gear dengan efek Sambaran Langit. 180s, 4 × Starbolt Core + 1 benih. | 1 × Storm Orchid Seed + 1 × Celestial Lotus Seed |
-| Blight Bloom Seed | Mythic | Fusion | Nature + Void → Blight. Tanaman dengan akar berdenyut ungu. Panen Blight Core untuk gear dengan efek Akar Parasit. 180s, 4 × Blight Core + 1 benih. | 1 × Moonleaf Seed + 1 × Void Blossom Seed |
-| Eden Bloom Seed | Mythic | Fusion | Nature + Celestial → Eden. Tanaman dengan daun dengan urat emas. Panen Eden Core untuk gear dengan efek Berkah Rimba. 180s, 4 × Eden Core + 1 benih. | 1 × Moonleaf Seed + 1 × Celestial Lotus Seed |
-| Thicket Bloom Seed | Mythic | Fusion | Nature + Nature → Thicket. Tanaman dengan pagar duri hijau. Panen Thicket Core untuk gear dengan efek Benteng Duri. 180s, 4 × Thicket Core + 1 benih. | 2 × Moonleaf Seed |
-| Inferno Bloom Seed | Mythic | Fusion | Fire + Fire → Inferno. Tanaman dengan dua nyala merah. Panen Inferno Core untuk gear dengan efek Bara Ganda. 180s, 4 × Inferno Core + 1 benih. | 2 × Ember Bloom Seed |
-| Torrent Bloom Seed | Mythic | Fusion | Water + Water → Torrent. Tanaman dengan gelombang bertumpuk. Panen Torrent Core untuk gear dengan efek Ombak Pecah. 180s, 4 × Torrent Core + 1 benih. | 2 × Abyssal Lotus Seed |
-| Glacier Bloom Seed | Mythic | Fusion | Ice + Ice → Glacier. Tanaman dengan bongkahan es bertingkat. Panen Glacier Core untuk gear dengan efek Lapisan Es. 180s, 4 × Glacier Core + 1 benih. | 2 × Frost Lily Seed |
-| Thunderhead Bloom Seed | Mythic | Fusion | Lightning + Lightning → Thunderhead. Tanaman dengan awan dengan kilat kembar. Panen Thunderhead Core untuk gear dengan efek Guntur Ganda. 180s, 4 × Thunderhead Core + 1 benih. | 2 × Storm Orchid Seed |
-| Singularity Bloom Seed | Mythic | Fusion | Void + Void → Singularity. Tanaman dengan cincin gravitasi. Panen Singularity Core untuk gear dengan efek Titik Hampa. 180s, 4 × Singularity Core + 1 benih. | 2 × Void Blossom Seed |
-| Supernova Bloom Seed | Mythic | Fusion | Celestial + Celestial → Supernova. Tanaman dengan dua bintang putih. Panen Supernova Core untuk gear dengan efek Nova Kembar. 180s, 4 × Supernova Core + 1 benih. | 2 × Celestial Lotus Seed |
+| Void Blossom Seed | Mythic | Void | Benih Mythic Void Blossom, flora kuno yang menyimpan kekuatan void. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Fragmen Void + 1 benih. | Cache kunjungan pertama Hollow Wilds. Juga dari loot Hollow. Panen mengembalikan benih. |
+| Celestial Lotus Seed | Mythic | Celestial | Benih Mythic Celestial Lotus, flora kuno yang menyimpan kekuatan divine. Tanam di plot Mythic setelah Hollow Wilds terbuka; hasil panen untuk gear Mythic. 180s, 4 × Inti Celestial + 1 benih. | Cache kunjungan pertama Hollow Wilds. Panen mengembalikan benih. |
 
 ### Benih Divine
 
@@ -611,11 +316,9 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Genesis Heart Seed | Divine | Celestial | Benih primordial yang menyimpan cahaya penciptaan. Tidak dapat dikombinasikan. Tanam pada plot Divine untuk memperoleh material divine. 240s; 5 Genesis Aether + 1 benih. | Hadiah satu kali dari ritual Shrine of Genesis di Astral Dominion, sebelum boss akhir; panen mengembalikan benih. |
 | Worldheart Seed | Divine | Nature | Benih Worldheart, flora Nature kelas Divine. Tanam pada plot Divine untuk material Nature. 240s; 5 Worldheart Aether + 1 benih. | Shrine Nature di Astral Dominion; klaim satu kali, panen |
 | Eternal Phoenix Seed | Divine | Fire | Benih Eternal Phoenix, flora Fire kelas Divine. Tanam pada plot Divine untuk material Fire. 240s; 5 Phoenix Aether + 1 benih. | Shrine Fire di Astral Dominion; klaim satu kali, panen |
-| Oceanheart Seed | Divine | Water | Benih Oceanheart, flora Water kelas Divine. Tanam pada plot Divine untuk material Water. 240s; 5 Ocean Aether + 1 benih. | Shrine Water di Astral Dominion; klaim satu kali, panen |
 | Eternal Winter Seed | Divine | Ice | Benih Eternal Winter, flora Ice kelas Divine. Tanam pada plot Divine untuk material Ice. 240s; 5 Winter Aether + 1 benih. | Shrine Ice di Astral Dominion; klaim satu kali, panen |
 | Heavenly Thunder Seed | Divine | Lightning | Benih Heavenly Thunder, flora Lightning kelas Divine. Tanam pada plot Divine untuk material Lightning. 240s; 5 Thunder Aether + 1 benih. | Shrine Lightning di Astral Dominion; klaim satu kali, panen |
 | Primordial Abyss Seed | Divine | Void | Benih Primordial Abyss, flora Void kelas Divine. Tanam pada plot Divine untuk material Void. 240s; 5 Abyss Aether + 1 benih. | Shrine Void di Astral Dominion; klaim satu kali, panen |
-| Confluence Tree Seed | Divine | Fusion | Air mengalir naik menuju kanopi api yang dijahit petir emas. Panen Confluence Aether untuk gear Fusion Divine. 240s, 5 × Confluence Aether + 1 benih. | Shrine of Confluence dan panen |
 
 ## Material
 
@@ -636,39 +339,8 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Briar Thorn | Uncommon | Nature | Duri padat dengan ujung hijau gelap. Material crafting equipment Uncommon berelemen nature. | Panen Thornbean |
 | Ironfern Bark | Uncommon | Nature | Kulit pakis keras seperti kayu besi. Material crafting equipment Uncommon berelemen nature. | Panen Ironfern |
 | Flare Pollen | Uncommon | Fire | Material panen Flarebud; obsidian, bara jingga, retakan magma. Material inti senjata dan armor Fire Uncommon. | Panen Flarebud |
-| Dew Pearl | Uncommon | Water | Material panen Dewdrop; air biru-toska, gelombang dan tetes air. Material inti senjata dan armor Water Uncommon. | Panen Dewdrop |
 | Snow Fiber | Uncommon | Ice | Material panen Snowbud; kristal es biru-putih, kabut dan salju. Material inti senjata dan armor Ice Uncommon. | Panen Snowbud |
 | Spark Filament | Uncommon | Lightning | Material panen Sparkgrass; konduktor emas-biru, busur listrik. Material inti senjata dan armor Lightning Uncommon. | Panen Sparkgrass |
-| Shade Fiber | Uncommon | Void | Material panen Shadebud; kristal gelap, rune ungu dan gravitasi. Material inti senjata dan armor Void Uncommon. | Panen Shadebud |
-| Glow Pollen | Uncommon | Celestial | Material panen Glowseed; cahaya bintang putih-emas dan rune kosmik. Material inti senjata dan armor Celestial Uncommon. | Panen Glowseed |
-| Mist Bead | Uncommon | Fusion | Kristalisasi Steam dari Mistbud. Inti gear Fusion Uncommon dengan efek Ledakan Uap. | Panen Mistbud |
-| Thermal Shock Dust | Uncommon | Fusion | Kristalisasi Thermal Shock dari Thermal Shock Bud. Inti gear Fusion Uncommon dengan efek Retak Termal. | Panen Thermal Shock Bud |
-| Plasma Dust | Uncommon | Fusion | Kristalisasi Plasma dari Plasma Bud. Inti gear Fusion Uncommon dengan efek Busur Plasma. | Panen Plasma Bud |
-| Wildfire Dust | Uncommon | Fusion | Kristalisasi Wildfire dari Wildfire Bud. Inti gear Fusion Uncommon dengan efek Sulur Bara. | Panen Wildfire Bud |
-| Blackflame Dust | Uncommon | Fusion | Kristalisasi Blackflame dari Blackflame Bud. Inti gear Fusion Uncommon dengan efek Api Hampa. | Panen Blackflame Bud |
-| Solar Dust | Uncommon | Fusion | Kristalisasi Solar dari Solar Bud. Inti gear Fusion Uncommon dengan efek Suar Surya. | Panen Solar Bud |
-| Slush Dust | Uncommon | Fusion | Kristalisasi Slush dari Slush Bud. Inti gear Fusion Uncommon dengan efek Arus Beku. | Panen Slush Bud |
-| Conduction Dust | Uncommon | Fusion | Kristalisasi Conduction dari Conduction Bud. Inti gear Fusion Uncommon dengan efek Hantaran Arus. | Panen Conduction Bud |
-| Bloom Dust | Uncommon | Fusion | Kristalisasi Bloom dari Bloom Bud. Inti gear Fusion Uncommon dengan efek Hujan Tunas. | Panen Bloom Bud |
-| Maelstrom Dust | Uncommon | Fusion | Kristalisasi Maelstrom dari Maelstrom Bud. Inti gear Fusion Uncommon dengan efek Pusaran Dalam. | Panen Maelstrom Bud |
-| Holy Tide Dust | Uncommon | Fusion | Kristalisasi Holy Tide dari Holy Tide Bud. Inti gear Fusion Uncommon dengan efek Pasang Suci. | Panen Holy Tide Bud |
-| Cryo Arc Dust | Uncommon | Fusion | Kristalisasi Cryo Arc dari Cryo Arc Bud. Inti gear Fusion Uncommon dengan efek Kilat Beku. | Panen Cryo Arc Bud |
-| Frostvine Dust | Uncommon | Fusion | Kristalisasi Frostvine dari Frostvine Bud. Inti gear Fusion Uncommon dengan efek Jeratan Salju. | Panen Frostvine Bud |
-| Permafrost Dust | Uncommon | Fusion | Kristalisasi Permafrost dari Permafrost Bud. Inti gear Fusion Uncommon dengan efek Hening Kutub. | Panen Permafrost Bud |
-| Aurora Dust | Uncommon | Fusion | Kristalisasi Aurora dari Aurora Bud. Inti gear Fusion Uncommon dengan efek Tabir Aurora. | Panen Aurora Bud |
-| Sparkvine Dust | Uncommon | Fusion | Kristalisasi Sparkvine dari Sparkvine Bud. Inti gear Fusion Uncommon dengan efek Rambatan Duri. | Panen Sparkvine Bud |
-| Dark Volt Dust | Uncommon | Fusion | Kristalisasi Dark Volt dari Dark Volt Bud. Inti gear Fusion Uncommon dengan efek Medan Magnet. | Panen Dark Volt Bud |
-| Starbolt Dust | Uncommon | Fusion | Kristalisasi Starbolt dari Starbolt Bud. Inti gear Fusion Uncommon dengan efek Sambaran Langit. | Panen Starbolt Bud |
-| Blight Dust | Uncommon | Fusion | Kristalisasi Blight dari Blight Bud. Inti gear Fusion Uncommon dengan efek Akar Parasit. | Panen Blight Bud |
-| Eden Dust | Uncommon | Fusion | Kristalisasi Eden dari Eden Bud. Inti gear Fusion Uncommon dengan efek Berkah Rimba. | Panen Eden Bud |
-| Eclipse Dust | Uncommon | Fusion | Kristalisasi Eclipse dari Eclipse Bud. Inti gear Fusion Uncommon dengan efek Gerhana. | Panen Eclipse Bud |
-| Thicket Dust | Uncommon | Fusion | Kristalisasi Thicket dari Thicket Bud. Inti gear Fusion Uncommon dengan efek Benteng Duri. | Panen Thicket Bud |
-| Inferno Dust | Uncommon | Fusion | Kristalisasi Inferno dari Inferno Bud. Inti gear Fusion Uncommon dengan efek Bara Ganda. | Panen Inferno Bud |
-| Torrent Dust | Uncommon | Fusion | Kristalisasi Torrent dari Torrent Bud. Inti gear Fusion Uncommon dengan efek Ombak Pecah. | Panen Torrent Bud |
-| Glacier Dust | Uncommon | Fusion | Kristalisasi Glacier dari Glacier Bud. Inti gear Fusion Uncommon dengan efek Lapisan Es. | Panen Glacier Bud |
-| Thunderhead Dust | Uncommon | Fusion | Kristalisasi Thunderhead dari Thunderhead Bud. Inti gear Fusion Uncommon dengan efek Guntur Ganda. | Panen Thunderhead Bud |
-| Singularity Dust | Uncommon | Fusion | Kristalisasi Singularity dari Singularity Bud. Inti gear Fusion Uncommon dengan efek Titik Hampa. | Panen Singularity Bud |
-| Supernova Dust | Uncommon | Fusion | Kristalisasi Supernova dari Supernova Bud. Inti gear Fusion Uncommon dengan efek Nova Kembar. | Panen Supernova Bud |
 
 ### Material Rare
 
@@ -679,39 +351,8 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Ember Husk | Rare | Fire | Kulit buah merah tahan panas. Material crafting equipment Rare berelemen fire. | Panen Ashpepper |
 | Charcoal Tendril | Rare | Fire | Sulur karbon keras yang menyimpan panas. Material crafting equipment Rare berelemen fire. | Panen Coalvine |
 | Briar Essence | Rare | Nature | Material panen Briarflame; kayu, sulur hijau, daun zamrud. Material inti senjata dan armor Nature Rare. | Panen Briarflame |
-| Ripple Essence | Rare | Water | Material panen Ripplebell; air biru-toska, gelombang dan tetes air. Material inti senjata dan armor Water Rare. | Panen Ripplebell |
 | Frostmint Shard | Rare | Ice | Material panen Frostmint; kristal es biru-putih, kabut dan salju. Material inti senjata dan armor Ice Rare. | Panen Frostmint |
 | Static Pollen | Rare | Lightning | Material panen Static Bloom; konduktor emas-biru, busur listrik. Material inti senjata dan armor Lightning Rare. | Panen Static Bloom |
-| Dusk Resin | Rare | Void | Material panen Duskbell; kristal gelap, rune ungu dan gravitasi. Material inti senjata dan armor Void Rare. | Panen Duskbell |
-| Dawn Crystal | Rare | Celestial | Material panen Dawnpetal; cahaya bintang putih-emas dan rune kosmik. Material inti senjata dan armor Celestial Rare. | Panen Dawnpetal |
-| Coil Thread | Rare | Fusion | Kristalisasi Plasma dari Coilbell. Inti gear Fusion Rare dengan efek Busur Plasma. | Panen Coilbell |
-| Steam Thread | Rare | Fusion | Kristalisasi Steam dari Steam Bell. Inti gear Fusion Rare dengan efek Ledakan Uap. | Panen Steam Bell |
-| Thermal Shock Thread | Rare | Fusion | Kristalisasi Thermal Shock dari Thermal Shock Bell. Inti gear Fusion Rare dengan efek Retak Termal. | Panen Thermal Shock Bell |
-| Wildfire Thread | Rare | Fusion | Kristalisasi Wildfire dari Wildfire Bell. Inti gear Fusion Rare dengan efek Sulur Bara. | Panen Wildfire Bell |
-| Blackflame Thread | Rare | Fusion | Kristalisasi Blackflame dari Blackflame Bell. Inti gear Fusion Rare dengan efek Api Hampa. | Panen Blackflame Bell |
-| Solar Thread | Rare | Fusion | Kristalisasi Solar dari Solar Bell. Inti gear Fusion Rare dengan efek Suar Surya. | Panen Solar Bell |
-| Slush Thread | Rare | Fusion | Kristalisasi Slush dari Slush Bell. Inti gear Fusion Rare dengan efek Arus Beku. | Panen Slush Bell |
-| Conduction Thread | Rare | Fusion | Kristalisasi Conduction dari Conduction Bell. Inti gear Fusion Rare dengan efek Hantaran Arus. | Panen Conduction Bell |
-| Bloom Thread | Rare | Fusion | Kristalisasi Bloom dari Bloom Bell. Inti gear Fusion Rare dengan efek Hujan Tunas. | Panen Bloom Bell |
-| Maelstrom Thread | Rare | Fusion | Kristalisasi Maelstrom dari Maelstrom Bell. Inti gear Fusion Rare dengan efek Pusaran Dalam. | Panen Maelstrom Bell |
-| Holy Tide Thread | Rare | Fusion | Kristalisasi Holy Tide dari Holy Tide Bell. Inti gear Fusion Rare dengan efek Pasang Suci. | Panen Holy Tide Bell |
-| Cryo Arc Thread | Rare | Fusion | Kristalisasi Cryo Arc dari Cryo Arc Bell. Inti gear Fusion Rare dengan efek Kilat Beku. | Panen Cryo Arc Bell |
-| Frostvine Thread | Rare | Fusion | Kristalisasi Frostvine dari Frostvine Bell. Inti gear Fusion Rare dengan efek Jeratan Salju. | Panen Frostvine Bell |
-| Permafrost Thread | Rare | Fusion | Kristalisasi Permafrost dari Permafrost Bell. Inti gear Fusion Rare dengan efek Hening Kutub. | Panen Permafrost Bell |
-| Aurora Thread | Rare | Fusion | Kristalisasi Aurora dari Aurora Bell. Inti gear Fusion Rare dengan efek Tabir Aurora. | Panen Aurora Bell |
-| Sparkvine Thread | Rare | Fusion | Kristalisasi Sparkvine dari Sparkvine Bell. Inti gear Fusion Rare dengan efek Rambatan Duri. | Panen Sparkvine Bell |
-| Dark Volt Thread | Rare | Fusion | Kristalisasi Dark Volt dari Dark Volt Bell. Inti gear Fusion Rare dengan efek Medan Magnet. | Panen Dark Volt Bell |
-| Starbolt Thread | Rare | Fusion | Kristalisasi Starbolt dari Starbolt Bell. Inti gear Fusion Rare dengan efek Sambaran Langit. | Panen Starbolt Bell |
-| Blight Thread | Rare | Fusion | Kristalisasi Blight dari Blight Bell. Inti gear Fusion Rare dengan efek Akar Parasit. | Panen Blight Bell |
-| Eden Thread | Rare | Fusion | Kristalisasi Eden dari Eden Bell. Inti gear Fusion Rare dengan efek Berkah Rimba. | Panen Eden Bell |
-| Eclipse Thread | Rare | Fusion | Kristalisasi Eclipse dari Eclipse Bell. Inti gear Fusion Rare dengan efek Gerhana. | Panen Eclipse Bell |
-| Thicket Thread | Rare | Fusion | Kristalisasi Thicket dari Thicket Bell. Inti gear Fusion Rare dengan efek Benteng Duri. | Panen Thicket Bell |
-| Inferno Thread | Rare | Fusion | Kristalisasi Inferno dari Inferno Bell. Inti gear Fusion Rare dengan efek Bara Ganda. | Panen Inferno Bell |
-| Torrent Thread | Rare | Fusion | Kristalisasi Torrent dari Torrent Bell. Inti gear Fusion Rare dengan efek Ombak Pecah. | Panen Torrent Bell |
-| Glacier Thread | Rare | Fusion | Kristalisasi Glacier dari Glacier Bell. Inti gear Fusion Rare dengan efek Lapisan Es. | Panen Glacier Bell |
-| Thunderhead Thread | Rare | Fusion | Kristalisasi Thunderhead dari Thunderhead Bell. Inti gear Fusion Rare dengan efek Guntur Ganda. | Panen Thunderhead Bell |
-| Singularity Thread | Rare | Fusion | Kristalisasi Singularity dari Singularity Bell. Inti gear Fusion Rare dengan efek Titik Hampa. | Panen Singularity Bell |
-| Supernova Thread | Rare | Fusion | Kristalisasi Supernova dari Supernova Bell. Inti gear Fusion Rare dengan efek Nova Kembar. | Panen Supernova Bell |
 
 ### Material Epic
 
@@ -723,38 +364,7 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Glacial Spine | Epic | Ice | Duri es keras untuk pelat dan bilah. Material crafting equipment Epic berelemen ice. | Panen Icethorn |
 | Ancient Bark | Epic | Nature | Material panen Ancient Fern; kayu, sulur hijau, daun zamrud. Material inti senjata dan armor Nature Epic. | Panen Ancient Fern |
 | Pyre Crystal | Epic | Fire | Material panen Pyrelily; obsidian, bara jingga, retakan magma. Material inti senjata dan armor Fire Epic. | Panen Pyrelily |
-| Coral Glass | Epic | Water | Material panen Coral Bloom; air biru-toska, gelombang dan tetes air. Material inti senjata dan armor Water Epic. | Panen Coral Bloom |
 | Thunder Petal | Epic | Lightning | Material panen Thunderpetal; konduktor emas-biru, busur listrik. Material inti senjata dan armor Lightning Epic. | Panen Thunderpetal |
-| Rift Crystal | Epic | Void | Material panen Riftvine; kristal gelap, rune ungu dan gravitasi. Material inti senjata dan armor Void Epic. | Panen Riftvine |
-| Astral Fiber | Epic | Celestial | Material panen Astral Fern; cahaya bintang putih-emas dan rune kosmik. Material inti senjata dan armor Celestial Epic. | Panen Astral Fern |
-| Surge Glass | Epic | Fusion | Kristalisasi Conduction dari Surge Lily. Inti gear Fusion Epic dengan efek Hantaran Arus. | Panen Surge Lily |
-| Steam Glass | Epic | Fusion | Kristalisasi Steam dari Steam Lily. Inti gear Fusion Epic dengan efek Ledakan Uap. | Panen Steam Lily |
-| Thermal Shock Glass | Epic | Fusion | Kristalisasi Thermal Shock dari Thermal Shock Lily. Inti gear Fusion Epic dengan efek Retak Termal. | Panen Thermal Shock Lily |
-| Plasma Glass | Epic | Fusion | Kristalisasi Plasma dari Plasma Lily. Inti gear Fusion Epic dengan efek Busur Plasma. | Panen Plasma Lily |
-| Wildfire Glass | Epic | Fusion | Kristalisasi Wildfire dari Wildfire Lily. Inti gear Fusion Epic dengan efek Sulur Bara. | Panen Wildfire Lily |
-| Blackflame Glass | Epic | Fusion | Kristalisasi Blackflame dari Blackflame Lily. Inti gear Fusion Epic dengan efek Api Hampa. | Panen Blackflame Lily |
-| Solar Glass | Epic | Fusion | Kristalisasi Solar dari Solar Lily. Inti gear Fusion Epic dengan efek Suar Surya. | Panen Solar Lily |
-| Slush Glass | Epic | Fusion | Kristalisasi Slush dari Slush Lily. Inti gear Fusion Epic dengan efek Arus Beku. | Panen Slush Lily |
-| Bloom Glass | Epic | Fusion | Kristalisasi Bloom dari Bloom Lily. Inti gear Fusion Epic dengan efek Hujan Tunas. | Panen Bloom Lily |
-| Maelstrom Glass | Epic | Fusion | Kristalisasi Maelstrom dari Maelstrom Lily. Inti gear Fusion Epic dengan efek Pusaran Dalam. | Panen Maelstrom Lily |
-| Holy Tide Glass | Epic | Fusion | Kristalisasi Holy Tide dari Holy Tide Lily. Inti gear Fusion Epic dengan efek Pasang Suci. | Panen Holy Tide Lily |
-| Cryo Arc Glass | Epic | Fusion | Kristalisasi Cryo Arc dari Cryo Arc Lily. Inti gear Fusion Epic dengan efek Kilat Beku. | Panen Cryo Arc Lily |
-| Frostvine Glass | Epic | Fusion | Kristalisasi Frostvine dari Frostvine Lily. Inti gear Fusion Epic dengan efek Jeratan Salju. | Panen Frostvine Lily |
-| Permafrost Glass | Epic | Fusion | Kristalisasi Permafrost dari Permafrost Lily. Inti gear Fusion Epic dengan efek Hening Kutub. | Panen Permafrost Lily |
-| Aurora Glass | Epic | Fusion | Kristalisasi Aurora dari Aurora Lily. Inti gear Fusion Epic dengan efek Tabir Aurora. | Panen Aurora Lily |
-| Sparkvine Glass | Epic | Fusion | Kristalisasi Sparkvine dari Sparkvine Lily. Inti gear Fusion Epic dengan efek Rambatan Duri. | Panen Sparkvine Lily |
-| Dark Volt Glass | Epic | Fusion | Kristalisasi Dark Volt dari Dark Volt Lily. Inti gear Fusion Epic dengan efek Medan Magnet. | Panen Dark Volt Lily |
-| Starbolt Glass | Epic | Fusion | Kristalisasi Starbolt dari Starbolt Lily. Inti gear Fusion Epic dengan efek Sambaran Langit. | Panen Starbolt Lily |
-| Blight Glass | Epic | Fusion | Kristalisasi Blight dari Blight Lily. Inti gear Fusion Epic dengan efek Akar Parasit. | Panen Blight Lily |
-| Eden Glass | Epic | Fusion | Kristalisasi Eden dari Eden Lily. Inti gear Fusion Epic dengan efek Berkah Rimba. | Panen Eden Lily |
-| Eclipse Glass | Epic | Fusion | Kristalisasi Eclipse dari Eclipse Lily. Inti gear Fusion Epic dengan efek Gerhana. | Panen Eclipse Lily |
-| Thicket Glass | Epic | Fusion | Kristalisasi Thicket dari Thicket Lily. Inti gear Fusion Epic dengan efek Benteng Duri. | Panen Thicket Lily |
-| Inferno Glass | Epic | Fusion | Kristalisasi Inferno dari Inferno Lily. Inti gear Fusion Epic dengan efek Bara Ganda. | Panen Inferno Lily |
-| Torrent Glass | Epic | Fusion | Kristalisasi Torrent dari Torrent Lily. Inti gear Fusion Epic dengan efek Ombak Pecah. | Panen Torrent Lily |
-| Glacier Glass | Epic | Fusion | Kristalisasi Glacier dari Glacier Lily. Inti gear Fusion Epic dengan efek Lapisan Es. | Panen Glacier Lily |
-| Thunderhead Glass | Epic | Fusion | Kristalisasi Thunderhead dari Thunderhead Lily. Inti gear Fusion Epic dengan efek Guntur Ganda. | Panen Thunderhead Lily |
-| Singularity Glass | Epic | Fusion | Kristalisasi Singularity dari Singularity Lily. Inti gear Fusion Epic dengan efek Titik Hampa. | Panen Singularity Lily |
-| Supernova Glass | Epic | Fusion | Kristalisasi Supernova dari Supernova Lily. Inti gear Fusion Epic dengan efek Nova Kembar. | Panen Supernova Lily |
 
 ### Material Legendary
 
@@ -766,38 +376,7 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Skycoil Shard | Legendary | Lightning | Kristal spiral yang menstabilkan energi badai. Material crafting equipment Legendary berelemen lightning. | Panen Skycoil |
 | Worldroot Core | Legendary | Nature | Material panen Worldroot; kayu, sulur hijau, daun zamrud. Material inti senjata dan armor Nature Legendary. | Panen Worldroot |
 | Solar Ember | Legendary | Fire | Material panen Solarbloom; obsidian, bara jingga, retakan magma. Material inti senjata dan armor Fire Legendary. | Panen Solarbloom |
-| Tide Core | Legendary | Water | Material panen Tidecrown; air biru-toska, gelombang dan tetes air. Material inti senjata dan armor Water Legendary. | Panen Tidecrown |
 | Rime Crown | Legendary | Ice | Material panen Crown of Rime; kristal es biru-putih, kabut dan salju. Material inti senjata dan armor Ice Legendary. | Panen Crown of Rime |
-| Eclipse Core | Legendary | Void | Material panen Eclipse Bloom; kristal gelap, rune ungu dan gravitasi. Material inti senjata dan armor Void Legendary. | Panen Eclipse Bloom |
-| Star Core | Legendary | Celestial | Material panen Starcrown; cahaya bintang putih-emas dan rune kosmik. Material inti senjata dan armor Celestial Legendary. | Panen Starcrown |
-| Tempest Prism | Legendary | Fusion | Kristalisasi Cryo Arc dari Tempest Lotus. Inti gear Fusion Legendary dengan efek Kilat Beku. | Panen Tempest Lotus |
-| Steam Prism | Legendary | Fusion | Kristalisasi Steam dari Steam Crown. Inti gear Fusion Legendary dengan efek Ledakan Uap. | Panen Steam Crown |
-| Thermal Shock Prism | Legendary | Fusion | Kristalisasi Thermal Shock dari Thermal Shock Crown. Inti gear Fusion Legendary dengan efek Retak Termal. | Panen Thermal Shock Crown |
-| Plasma Prism | Legendary | Fusion | Kristalisasi Plasma dari Plasma Crown. Inti gear Fusion Legendary dengan efek Busur Plasma. | Panen Plasma Crown |
-| Wildfire Prism | Legendary | Fusion | Kristalisasi Wildfire dari Wildfire Crown. Inti gear Fusion Legendary dengan efek Sulur Bara. | Panen Wildfire Crown |
-| Blackflame Prism | Legendary | Fusion | Kristalisasi Blackflame dari Blackflame Crown. Inti gear Fusion Legendary dengan efek Api Hampa. | Panen Blackflame Crown |
-| Solar Prism | Legendary | Fusion | Kristalisasi Solar dari Solar Crown. Inti gear Fusion Legendary dengan efek Suar Surya. | Panen Solar Crown |
-| Slush Prism | Legendary | Fusion | Kristalisasi Slush dari Slush Crown. Inti gear Fusion Legendary dengan efek Arus Beku. | Panen Slush Crown |
-| Conduction Prism | Legendary | Fusion | Kristalisasi Conduction dari Conduction Crown. Inti gear Fusion Legendary dengan efek Hantaran Arus. | Panen Conduction Crown |
-| Bloom Prism | Legendary | Fusion | Kristalisasi Bloom dari Bloom Crown. Inti gear Fusion Legendary dengan efek Hujan Tunas. | Panen Bloom Crown |
-| Maelstrom Prism | Legendary | Fusion | Kristalisasi Maelstrom dari Maelstrom Crown. Inti gear Fusion Legendary dengan efek Pusaran Dalam. | Panen Maelstrom Crown |
-| Holy Tide Prism | Legendary | Fusion | Kristalisasi Holy Tide dari Holy Tide Crown. Inti gear Fusion Legendary dengan efek Pasang Suci. | Panen Holy Tide Crown |
-| Frostvine Prism | Legendary | Fusion | Kristalisasi Frostvine dari Frostvine Crown. Inti gear Fusion Legendary dengan efek Jeratan Salju. | Panen Frostvine Crown |
-| Permafrost Prism | Legendary | Fusion | Kristalisasi Permafrost dari Permafrost Crown. Inti gear Fusion Legendary dengan efek Hening Kutub. | Panen Permafrost Crown |
-| Aurora Prism | Legendary | Fusion | Kristalisasi Aurora dari Aurora Crown. Inti gear Fusion Legendary dengan efek Tabir Aurora. | Panen Aurora Crown |
-| Sparkvine Prism | Legendary | Fusion | Kristalisasi Sparkvine dari Sparkvine Crown. Inti gear Fusion Legendary dengan efek Rambatan Duri. | Panen Sparkvine Crown |
-| Dark Volt Prism | Legendary | Fusion | Kristalisasi Dark Volt dari Dark Volt Crown. Inti gear Fusion Legendary dengan efek Medan Magnet. | Panen Dark Volt Crown |
-| Starbolt Prism | Legendary | Fusion | Kristalisasi Starbolt dari Starbolt Crown. Inti gear Fusion Legendary dengan efek Sambaran Langit. | Panen Starbolt Crown |
-| Blight Prism | Legendary | Fusion | Kristalisasi Blight dari Blight Crown. Inti gear Fusion Legendary dengan efek Akar Parasit. | Panen Blight Crown |
-| Eden Prism | Legendary | Fusion | Kristalisasi Eden dari Eden Crown. Inti gear Fusion Legendary dengan efek Berkah Rimba. | Panen Eden Crown |
-| Eclipse Prism | Legendary | Fusion | Kristalisasi Eclipse dari Eclipse Crown. Inti gear Fusion Legendary dengan efek Gerhana. | Panen Eclipse Crown |
-| Thicket Prism | Legendary | Fusion | Kristalisasi Thicket dari Thicket Crown. Inti gear Fusion Legendary dengan efek Benteng Duri. | Panen Thicket Crown |
-| Inferno Prism | Legendary | Fusion | Kristalisasi Inferno dari Inferno Crown. Inti gear Fusion Legendary dengan efek Bara Ganda. | Panen Inferno Crown |
-| Torrent Prism | Legendary | Fusion | Kristalisasi Torrent dari Torrent Crown. Inti gear Fusion Legendary dengan efek Ombak Pecah. | Panen Torrent Crown |
-| Glacier Prism | Legendary | Fusion | Kristalisasi Glacier dari Glacier Crown. Inti gear Fusion Legendary dengan efek Lapisan Es. | Panen Glacier Crown |
-| Thunderhead Prism | Legendary | Fusion | Kristalisasi Thunderhead dari Thunderhead Crown. Inti gear Fusion Legendary dengan efek Guntur Ganda. | Panen Thunderhead Crown |
-| Singularity Prism | Legendary | Fusion | Kristalisasi Singularity dari Singularity Crown. Inti gear Fusion Legendary dengan efek Titik Hampa. | Panen Singularity Crown |
-| Supernova Prism | Legendary | Fusion | Kristalisasi Supernova dari Supernova Crown. Inti gear Fusion Legendary dengan efek Nova Kembar. | Panen Supernova Crown |
 
 ### Material Mythic
 
@@ -810,35 +389,6 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Fragmen Void | Mythic | Void | Inti bunga gelap yang membengkokkan cahaya di sekitarnya. Mengandung energi Mythic yang stabil untuk menempa relik. Material utama gear Mythic void; ditempa bersama Obsidian Echo. | Panen Void Blossom |
 | Obsidian Echo | Mythic | — | Material penguat yang ditemukan di Hollow Wilds. Komponen struktur gear Mythic. | Gather node dan drop kedua musuh biasa |
 | Inti Celestial | Mythic | Celestial | Inti lotus emas yang menyimpan cahaya bintang. Mengandung energi Mythic yang stabil untuk menempa relik. Material utama gear Mythic divine; ditempa bersama Obsidian Echo. | Panen Celestial Lotus |
-| Abyssal Pearl | Mythic | Water | Material panen Abyssal Lotus; air biru-toska, gelombang dan tetes air. Material inti senjata dan armor Water Mythic. | Panen Abyssal Lotus |
-| Chimera Core | Mythic | Fusion | Kristalisasi Eclipse dari Chimera Bloom. Inti gear Fusion Mythic dengan efek Gerhana. | Panen Chimera Bloom |
-| Steam Core | Mythic | Fusion | Kristalisasi Steam dari Steam Bloom. Inti gear Fusion Mythic dengan efek Ledakan Uap. | Panen Steam Bloom |
-| Thermal Shock Core | Mythic | Fusion | Kristalisasi Thermal Shock dari Thermal Shock Bloom. Inti gear Fusion Mythic dengan efek Retak Termal. | Panen Thermal Shock Bloom |
-| Plasma Core | Mythic | Fusion | Kristalisasi Plasma dari Plasma Bloom. Inti gear Fusion Mythic dengan efek Busur Plasma. | Panen Plasma Bloom |
-| Wildfire Core | Mythic | Fusion | Kristalisasi Wildfire dari Wildfire Bloom. Inti gear Fusion Mythic dengan efek Sulur Bara. | Panen Wildfire Bloom |
-| Blackflame Core | Mythic | Fusion | Kristalisasi Blackflame dari Blackflame Bloom. Inti gear Fusion Mythic dengan efek Api Hampa. | Panen Blackflame Bloom |
-| Solar Core | Mythic | Fusion | Kristalisasi Solar dari Solar Bloom. Inti gear Fusion Mythic dengan efek Suar Surya. | Panen Solar Bloom |
-| Slush Core | Mythic | Fusion | Kristalisasi Slush dari Slush Bloom. Inti gear Fusion Mythic dengan efek Arus Beku. | Panen Slush Bloom |
-| Conduction Core | Mythic | Fusion | Kristalisasi Conduction dari Conduction Bloom. Inti gear Fusion Mythic dengan efek Hantaran Arus. | Panen Conduction Bloom |
-| Bloom Core | Mythic | Fusion | Kristalisasi Bloom dari Bloom Bloom. Inti gear Fusion Mythic dengan efek Hujan Tunas. | Panen Bloom Bloom |
-| Maelstrom Core | Mythic | Fusion | Kristalisasi Maelstrom dari Maelstrom Bloom. Inti gear Fusion Mythic dengan efek Pusaran Dalam. | Panen Maelstrom Bloom |
-| Holy Tide Core | Mythic | Fusion | Kristalisasi Holy Tide dari Holy Tide Bloom. Inti gear Fusion Mythic dengan efek Pasang Suci. | Panen Holy Tide Bloom |
-| Cryo Arc Core | Mythic | Fusion | Kristalisasi Cryo Arc dari Cryo Arc Bloom. Inti gear Fusion Mythic dengan efek Kilat Beku. | Panen Cryo Arc Bloom |
-| Frostvine Core | Mythic | Fusion | Kristalisasi Frostvine dari Frostvine Bloom. Inti gear Fusion Mythic dengan efek Jeratan Salju. | Panen Frostvine Bloom |
-| Permafrost Core | Mythic | Fusion | Kristalisasi Permafrost dari Permafrost Bloom. Inti gear Fusion Mythic dengan efek Hening Kutub. | Panen Permafrost Bloom |
-| Aurora Core | Mythic | Fusion | Kristalisasi Aurora dari Aurora Bloom. Inti gear Fusion Mythic dengan efek Tabir Aurora. | Panen Aurora Bloom |
-| Sparkvine Core | Mythic | Fusion | Kristalisasi Sparkvine dari Sparkvine Bloom. Inti gear Fusion Mythic dengan efek Rambatan Duri. | Panen Sparkvine Bloom |
-| Dark Volt Core | Mythic | Fusion | Kristalisasi Dark Volt dari Dark Volt Bloom. Inti gear Fusion Mythic dengan efek Medan Magnet. | Panen Dark Volt Bloom |
-| Starbolt Core | Mythic | Fusion | Kristalisasi Starbolt dari Starbolt Bloom. Inti gear Fusion Mythic dengan efek Sambaran Langit. | Panen Starbolt Bloom |
-| Blight Core | Mythic | Fusion | Kristalisasi Blight dari Blight Bloom. Inti gear Fusion Mythic dengan efek Akar Parasit. | Panen Blight Bloom |
-| Eden Core | Mythic | Fusion | Kristalisasi Eden dari Eden Bloom. Inti gear Fusion Mythic dengan efek Berkah Rimba. | Panen Eden Bloom |
-| Thicket Core | Mythic | Fusion | Kristalisasi Thicket dari Thicket Bloom. Inti gear Fusion Mythic dengan efek Benteng Duri. | Panen Thicket Bloom |
-| Inferno Core | Mythic | Fusion | Kristalisasi Inferno dari Inferno Bloom. Inti gear Fusion Mythic dengan efek Bara Ganda. | Panen Inferno Bloom |
-| Torrent Core | Mythic | Fusion | Kristalisasi Torrent dari Torrent Bloom. Inti gear Fusion Mythic dengan efek Ombak Pecah. | Panen Torrent Bloom |
-| Glacier Core | Mythic | Fusion | Kristalisasi Glacier dari Glacier Bloom. Inti gear Fusion Mythic dengan efek Lapisan Es. | Panen Glacier Bloom |
-| Thunderhead Core | Mythic | Fusion | Kristalisasi Thunderhead dari Thunderhead Bloom. Inti gear Fusion Mythic dengan efek Guntur Ganda. | Panen Thunderhead Bloom |
-| Singularity Core | Mythic | Fusion | Kristalisasi Singularity dari Singularity Bloom. Inti gear Fusion Mythic dengan efek Titik Hampa. | Panen Singularity Bloom |
-| Supernova Core | Mythic | Fusion | Kristalisasi Supernova dari Supernova Bloom. Inti gear Fusion Mythic dengan efek Nova Kembar. | Panen Supernova Bloom |
 
 ### Material Divine
 
@@ -848,11 +398,9 @@ Klik nama senjata untuk melihat gerakan, area kena dan visual tiap aksi. [Aturan
 | Genesis Aether | Divine | Celestial | Inti energi penciptaan berbentuk kristal putih-emas dengan denyut cahaya lembut. Material crafting equipment Divine berelemen divine. | Panen Genesis Heart |
 | Worldheart Aether | Divine | Nature | Material panen Worldheart; kayu, sulur hijau, daun zamrud. Material inti senjata dan armor Nature Divine. | Panen Worldheart |
 | Phoenix Aether | Divine | Fire | Material panen Eternal Phoenix; obsidian, bara jingga, retakan magma. Material inti senjata dan armor Fire Divine. | Panen Eternal Phoenix |
-| Ocean Aether | Divine | Water | Material panen Oceanheart; air biru-toska, gelombang dan tetes air. Material inti senjata dan armor Water Divine. | Panen Oceanheart |
 | Winter Aether | Divine | Ice | Material panen Eternal Winter; kristal es biru-putih, kabut dan salju. Material inti senjata dan armor Ice Divine. | Panen Eternal Winter |
 | Thunder Aether | Divine | Lightning | Material panen Heavenly Thunder; konduktor emas-biru, busur listrik. Material inti senjata dan armor Lightning Divine. | Panen Heavenly Thunder |
 | Abyss Aether | Divine | Void | Material panen Primordial Abyss; kristal gelap, rune ungu dan gravitasi. Material inti senjata dan armor Void Divine. | Panen Primordial Abyss |
-| Confluence Aether | Divine | Fusion | Kondensat Confluence Tree yang menyimpan panas dan muatan listrik. Bahan senjata dan armor Fusion Divine. | Panen Confluence Tree |
 
 ## Ramuan
 

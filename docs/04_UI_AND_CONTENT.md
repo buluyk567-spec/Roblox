@@ -11,7 +11,7 @@ Saat lawan mulai menyerang, ikuti [simbol dan timing Perfect Parry](14_CONTROLS.
 | Item detail | Icon, name, rarity, item type, description, use, source, stats, skill dan cooldown; perbandingan equipped gear |
 | Forge | Filter weapon/armor, rarity dan affinity; daftar recipe, item preview, owned vs required, Craft, status unlock, compare |
 | Garden | Plot list, seed selector dengan filter rarity dan affinity, growth stage, countdown, harvest action, yield |
-| Seed Forge | Dua slot benih, preview hasil, syarat biome, Recipe Journal, Gabungkan atau Naik Rarity, alasan gagal. Blokir Fusion dan Divine. Mythic hanya untuk Gabungkan |
+| Seed Forge | Pilih benih utama ×2, lihat hasil Naik Rarity, syarat biome dan stok tersisa. Recipe Journal memuat 16 resep. |
 | Alchemy | Recipe potion, heal amount, ingredients, craft |
 | Wardrobe | Avatar preview, kosmetik yang dimiliki, equip, reset avatar default |
 | Portal | Biome cards, unlocked/locked, syarat segel, enter, return |
@@ -42,9 +42,8 @@ Recipe: 4 Moss Fiber + 3 Grove Resin (Forge, unlock panen Verdant).
 ## Weapon VFX guide
 Gunakan Trail, Beam, ParticleEmitter, PointLight seperlunya, TweenService, original/simple textures serta SFX yang punya izin. Efek tingkat tinggi: spawn ring saat charging, impact burst, audio cue, cleanup; telegraph tidak boleh tertutup. Gunakan schema element + rarity + weaponType agar weapon baru tidak perlu code VFX baru. Jangan membuat ratusan senjata dengan script duplikat. Preview VFX di dummy dan uji camera shake/reduced mode. Visual palette berdasarkan data katalog. Hindari flashing berlebihan.
 
-Seed Forge: tampilkan "Kombinasi berhasil", "Jelajahi biome tujuan terlebih dahulu", "Kombinasi tidak tersedia", "Benih Divine tidak dapat dikombinasikan". Visual hierarchy serta panen mengikuti [07_SEED_FUSION.md](07_SEED_FUSION.md).
+Seed Forge menampilkan “Rarity naik”, “Perlu dua benih yang sama”, “Jelajahi biome tujuan terlebih dahulu” atau “Benih ini tidak memiliki resep lanjutan”. Lihat [aturan dan resep](07_SEEDS.md).
 
-## Afinitas v0.5
-Tampilkan label rarity dan ikon/label afinitas secara terpisah pada Garden, Inventory, Seed Forge dan Forge. Celestial adalah nama elemen ID divine, tidak selalu rarity Divine. Recipe list memakai recipe ID dan dapat menampilkan beberapa recipe per output. Shrine menampilkan 8 hadiah Divine dan status masing-masing. Tidak ada label bahwa Fire/Water/Nature dll eksklusif pada tier tertentu.
+## Afinitas
 
-Tampilkan nama reaksi di samping ikon Fusion, resep induk, material dan skill di preview. Contoh Flarebud + Dewdrop → Mistbud • Steam • Ledakan Uap. Jelaskan bila input Fusion atau rarity berbeda. Lihat [tabel](08_FUSION.md).
+Tampilkan label rarity dan afinitas secara terpisah pada Garden, Inventory, Seed Forge dan Forge. Filter pilihan berdasarkan tier. Void dan Celestial hanya muncul di Mythic dan Divine. Celestial memakai ID elemen divine. Tampilkan enam hadiah shrine dan status klaim masing-masing.

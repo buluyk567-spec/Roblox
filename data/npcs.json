@@ -81,18 +81,17 @@
       "origin": "proposed_existing_feature",
       "stage": "expansion",
       "appearance": "Eksentrik; mantel biru tua, vial benih bercahaya.",
-      "function": "Membuka Gabungkan, Naik Rarity dan Recipe Journal; menjelaskan pasangan se-rarity, reaksi Fusion, larangan input Fusion dan Divine serta syarat biome. Tidak menjual atau memberi Divine.",
+      "function": "Membuka Naik Rarity dan Recipe Journal. Menjelaskan kebutuhan dua benih utama identik dan syarat biome. Tidak menjual atau memberi Divine.",
       "actions": [
         "Buka Seed Forge",
-        "Resep Fusion",
+        "Jurnal Resep",
         "Naik Rarity"
       ],
-      "dialogue": "Api bertemu air, lahirlah uap. Tapi tak semua benih boleh dipadukan.",
+      "dialogue": "Bawa dua Mossbud setelah mengunjungi Ashen. Kita bisa menumbuhkan Briarflame.",
       "availability": "Ketika Seed Forge tersedia; syarat resep tetap berlaku",
       "sources": [
         "docs/02_SYSTEMS.md",
-        "docs/07_SEED_FUSION.md",
-        "docs/08_FUSION.md"
+        "docs/07_SEEDS.md"
       ]
     },
     {
@@ -342,23 +341,22 @@
       "name": "Aster",
       "role": "Penjaga Shrine Astral",
       "biome": "astral",
-      "location": "Spawn aman dekat jalur delapan shrine",
+      "location": "Spawn aman dekat jalur enam shrine",
       "disposition": "friendly",
       "origin": "proposed_existing_feature",
       "stage": "expansion",
       "appearance": "Bijaksana; jubah gading, bordir bintang.",
-      "function": "Menjelaskan delapan shrine Divine, status klaim dan ritual tiga rune; mengarahkan ke Starsteel dan Observatorium Abadi. Contoh Confluence: Fire → Water → Lightning. Ritual tetap diselesaikan pemain sebelum boss jika mau; NPC tidak memberi Divine secara langsung.",
+      "function": "Menjelaskan enam shrine Divine, status klaim dan ritual tiga rune; mengarahkan ke Starsteel dan Observatorium Abadi. Ritual tetap diselesaikan pemain sebelum boss jika mau; NPC tidak memberi Divine secara langsung.",
       "actions": [
         "Lihat Shrine",
         "Info ritual",
         "Tips dungeon"
       ],
-      "dialogue": "Delapan cahaya menunggu untuk dibangunkan. Setiap benih memiliki ritualnya sendiri.",
+      "dialogue": "Enam cahaya menunggu untuk dibangunkan. Setiap benih memiliki ritualnya sendiri.",
       "availability": "Astral sudah terbuka; shrine tidak perlu final boss clear",
       "sources": [
         "docs/03_WORLD_AND_ENCOUNTERS.md",
-        "docs/07_SEED_FUSION.md",
-        "docs/08_FUSION.md"
+        "docs/07_SEEDS.md"
       ]
     }
   ]

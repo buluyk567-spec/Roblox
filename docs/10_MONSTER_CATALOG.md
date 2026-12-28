@@ -150,6 +150,6 @@ HP dan damage adalah baseline draft. Loot 100% berarti terjamin sesuai syarat; p
 - Boss drop segel hanya sekali per profil, seed/material tetap sesuai katalog. Clear reward dungeon terpisah, diberikan sekali per run yang valid oleh server. Tidak ada Divine seed dari monster, termasuk boss Astral.
 - Model reuse, animasi idle/walk/attack/hit/death yang sesuai rig, efek berpalet tiap wilayah. Mulai dari Slime Lumut, Serigala Briar dan Grove Warden; tambah biome berikutnya setelah slice playable. VFX dan pola visual baru boleh disederhanakan jika target performa belum tercapai.
 - Clone Hollow Monarch adalah mekanik encounter boss, belum enemy ID atau drop mandiri. Dummy adalah target latihan, bukan mob. Tidak ada monster/pet tambahan yang diam-diam dimasukkan ke katalog.
-- Companion, monster jinak, elite, world boss dan varian Fusion dapat dirancang nanti bila dibutuhkan, bukan persyaratan pembangunan awal.
+- Companion, monster jinak, elite dan world boss dapat dirancang nanti bila dibutuhkan, bukan persyaratan pembangunan awal.
 
 Rujukan: [World & encounter guide](03_WORLD_AND_ENCOUNTERS.md), [mekanik combat dan dungeon](02_SYSTEMS.md), [NPC catalog](09_NPC_CATALOG.md).

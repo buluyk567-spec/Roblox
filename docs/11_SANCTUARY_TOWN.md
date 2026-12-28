@@ -28,7 +28,7 @@ Seluruh 10 NPC layanan dari [katalog NPC](09_NPC_CATALOG.md) ditempatkan di sini
 | Heartwood Plaza & Arrival | Tengah | Mira | Spawn awal, panduan tutorial, tempat pemain berkumpul; pohon besar, bangku, papan arah dan jalan melingkar. |
 | Springs of Renewal | Sisi plaza | Ilyra | Healing fountain gratis; batu putih, air jernih bercahaya dan tanaman obat. |
 | Hearthforge | Barat, pinggir jalur craft | Orin | Forge senjata dan armor; enhancement bila nanti aktif. Bengkel batu terbuka, tungku oranye, rak alat. |
-| Seedweaver Hall | Barat daya, berdekatan dengan Garden/Forge | Sylven | Seed Forge: Gabungkan, Naik Rarity dan Recipe Journal sesuai aturan katalog; meja rune, benih dalam vial, cahaya lembut. |
+| Seedweaver Hall | Barat daya, berdekatan dengan Garden/Forge | Sylven | Seed Forge: Naik Rarity dan Recipe Journal sesuai aturan katalog; meja rune, benih dalam vial, cahaya lembut. |
 | Silverleaf Apothecary | Barat laut | Neris | Alchemy dan potion; rumah kaca kecil, tanaman obat, botol berisi warna elemen. |
 | Storehouse | Timur dekat plaza | Bram | Storage dan overflow; gudang kayu, peti/rak, akses langsung ke inventaris. |
 | Moonthread Atelier | Timur laut | Elara | Wardrobe, preview dan kosmetik yang dimiliki; kain, etalase pakaian, cermin dekoratif. |
@@ -61,7 +61,7 @@ Pakai loop jalan utama dengan cabang singkat; dari spawn terlihat landmark pohon
 - Seluruh batas desa merupakan zona aman: tidak ada monster, dungeon, boss, PvP, damage dari sesama pemain, jebakan, loot combat, serangan acak atau event penyerbuan. Tidak ada chase musuh masuk dari biome.
 - Server menolak damage/combat yang mengenai pemain atau NPC ramah di hub; efek status berbahaya dari encounter tidak terus menyerang pemain setelah tiba aman. Dummy khusus latihan boleh menerima hit dan menampilkan damage/skill, reset sendiri, tanpa memberi loot, segel atau reward combat. Aksi skill di area latihan tetap boleh divisualisasikan; efek merugikan tidak mengenai orang lain.
 - Spawn pertama dan return portal/dungeon mengarah ke hub sesuai desain dunia. Respawn dapat kembali ke hub atau checkpoint sesuai aturan combat sebelumnya. Healing fountain memulihkan HP gratis; plot timer tetap berjalan sesuai save.
-- Seluruh sistem crafting, penggabungan benih, storage, farming, equipment dan portal mempertahankan resep, ID, syarat unlock dan validasi server dari katalog. Tidak ada kewajiban bicara dengan NPC sebelum menggunakan station.
+- Seluruh sistem crafting, peningkatan benih, storage, farming, equipment dan portal mempertahankan resep, ID, syarat unlock dan validasi server dari katalog. Tidak ada kewajiban bicara dengan NPC sebelum menggunakan station.
 - Enam biome portal tetap mengikuti unlock segel. Biome adalah pintu keluar dari desa, lalu entrance dungeon ada di biome terkait. Hub tidak menambah rarity, boss, drop, atau segel.
 - Hub dirancang agar pemain dapat berkumpul di plaza jika experience mendukung beberapa pemain. Scope saat ini tetap dapat dimainkan solo. Bila pemain lain hadir, garden/storage/inventory dan dekorasi pribadi diisolasi per profil; jangan memberi akses memetik tanaman atau mengambil barang milik pemain lain. Tidak otomatis menambahkan trade, guild, multiplayer dungeon atau matchmaking.
 

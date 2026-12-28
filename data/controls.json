@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "weaponSlots": [
+    1,
+    2,
+    3
+  ],
+  "potionSlots": [
+    4,
+    5
+  ],
+  "skillKeys": {
+    "skill1": "Z",
+    "skill2": "X",
+    "ultimate": "C",
+    "divineSkill": "V"
+  },
+  "inputs": {
+    "light": "MouseButton1",
+    "dash": [
+      "LeftShift",
+      "RightShift"
+    ],
+    "parry": "F",
+    "interact": "E",
+    "inventory": "I",
+    "jump": "Space",
+    "movement": [
+      "W",
+      "A",
+      "S",
+      "D"
+    ]
+  },
+  "camera": {
+    "autoShiftLockOnWeapon": true,
+    "manualShiftToggle": false,
+    "restoreOnUnequip": true
+  },
+  "dash": {
+    "distanceStuds": 12,
+    "durationSec": 0.22,
+    "cooldownSec": 1.4,
+    "groundOnly": true,
+    "invulnerable": false
+  },
+  "parry": {
+    "windowSec": 0.22,
+    "frontConeDegrees": 120,
+    "maxContacts": 1,
+    "missRecoverySec": 0.35,
+    "cooldownSec": 1,
+    "normalMeleeStaggerSec": 0.65
+  }
+}

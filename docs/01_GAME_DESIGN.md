@@ -2,7 +2,7 @@
 Judul sementara. Proyek Roblox baru, bukan GEMM. Game hobi untuk dinikmati sendiri; tidak membutuhkan monetisasi, publikasi publik, atau proses produksi seketat studio profesional.
 
 ## Identitas
-Fantasy action RPG + magical farming + crafting + dungeon exploration; stylized 3D dengan warna yang khas per elemen. Avatar pemain dapat dikustomisasi, menggunakan fondasi R15; tidak ada protagonis tetap atau class permanen. Kamera awal third-person Roblox yang dapat diuji dan diubah nanti; jangan mengunci sudut kamera sebelum diminta.
+Fantasy action RPG + magical farming + crafting + dungeon exploration; stylized 3D dengan warna yang khas per elemen. Avatar pemain dapat dikustomisasi, menggunakan fondasi R15; tidak ada protagonis tetap atau class permanen. Kamera orang ketiga bebas saat menjelajah. Saat memegang senjata, [shift lock otomatis](14_CONTROLS.md#shift-lock-otomatis) mengarahkan avatar mengikuti bidikan pemain.
 Fantasy yang cozy di sanctuary tetapi makin misterius dan berbahaya saat eksplorasi. Gear menjadi sumber kekuatan utama; tidak ada level grind wajib. Tidak ada pay-to-win, Robux, gacha berbayar, atau real-money item.
 
 ## Premis ringan (opsional)

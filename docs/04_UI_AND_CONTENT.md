@@ -4,8 +4,8 @@ UI harus usable, bukan sekadar mockup. Fantasy UI: latar gelap semi transparan, 
 ## Screen list
 | Screen | Tampilan & aksi |
 |---|---|
-| HUD | HP current/max, slot weapon aktif, tombol Q dengan cooldown, slot potion, indikator biome, hint E |
-| Inventory | Tab kategori, stack quantity, rarity color + text, inspect, equip/unequip, use, sort |
+| HUD | HP current/max, [hotbar 1–5](14_CONTROLS.md#hotbar-dan-hud), ikon Z/X/C/V sesuai senjata, cooldown Shift dan F, retikel saat shift lock aktif, indikator biome, hint E |
+| Inventory | Tab kategori, stack quantity, rarity color + text, inspect, equip/unequip, pasang ke slot, pindahkan, kosongkan, use, sort |
 | Item detail | Icon, name, rarity, item type, description, use, source, stats, skill dan cooldown; perbandingan equipped gear |
 | Forge | Filter weapon/armor, rarity dan affinity; daftar recipe, item preview, owned vs required, Craft, status unlock, compare |
 | Garden | Plot list, seed selector dengan filter rarity dan affinity, growth stage, countdown, harvest action, yield |
@@ -14,7 +14,7 @@ UI harus usable, bukan sekadar mockup. Fantasy UI: latar gelap semi transparan, 
 | Wardrobe | Avatar preview, kosmetik yang dimiliki, equip, reset avatar default |
 | Portal | Biome cards, unlocked/locked, syarat segel, enter, return |
 | Dungeon | Room progress, boss HP bar & phase, clear loot panel, exit |
-| Settings | SFX/Music volume, Reduce VFX, camera shake toggle; input hint |
+| Settings | SFX/Music volume, Reduce VFX, camera shake toggle; [panduan tombol dan ikon parry](14_CONTROLS.md) |
 | Loading | Area name, loading progress/state, retry/cancel bila gagal |
 
 ## Rarity colors (draft)

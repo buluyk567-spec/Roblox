@@ -9,6 +9,7 @@ Menanam → panen / fusion benih → craft senjata/armor → eksplorasi → dung
 
 ## Dokumen
 - [Game Design & alur pemain](docs/01_GAME_DESIGN.md)
+- [Hotbar, shift lock otomatis, dash dan parry](docs/14_CONTROLS.md) · [Konfigurasi kontrol](data/controls.json)
 - [Mekanik gameplay](docs/02_SYSTEMS.md)
 - [Dunia, biome & dungeon](docs/03_WORLD_AND_ENCOUNTERS.md)
 - [UI dan konten yang tampil](docs/04_UI_AND_CONTENT.md)

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "weaponSlots": [
     1,
     2,
@@ -50,6 +50,21 @@
     "maxContacts": 1,
     "missRecoverySec": 0.35,
     "cooldownSec": 1,
-    "normalMeleeStaggerSec": 0.65
+    "normalMeleeStaggerSec": 0.65,
+    "warningLeadSec": 0.45,
+    "perfectWindowSec": 0.1,
+    "perfectMeleeStunSec": 1.1,
+    "localFeedback": {
+      "hitstopSec": 0.08,
+      "slowMotionSec": 0.3,
+      "visualSpeedScale": 0.25
+    },
+    "counter": {
+      "inputAction": "light",
+      "startSec": 0.08,
+      "endExclusiveSec": 0.85,
+      "maxUses": 1,
+      "requiresStunnedAttacker": true
+    }
   }
 }

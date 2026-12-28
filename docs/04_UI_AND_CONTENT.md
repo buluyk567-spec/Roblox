@@ -1,6 +1,8 @@
 # UI, player-facing content, and visual polish
 UI harus usable, bukan sekadar mockup. Fantasy UI: latar gelap semi transparan, aksen per elemen, tipografi jelas, ikon sederhana, tidak banyak dekorasi. HUD tidak menutupi area combat. Indonesian UI with English item proper names. Nama item, description, use, rarity, source, stats dan recipe dari data/catalog.json, bukan ditulis ulang per layar. Gunakan asset ID nyata setelah diperoleh; placeholder pakai icon sederhana yang jelas.
 
+Saat lawan mulai menyerang, ikuti [simbol dan timing Perfect Parry](14_CONTROLS.md#membaca-serangan). Bedakan bintang emas untuk menekan F, bintang retak untuk stun dan pedang bersilang untuk membalas dengan klik kiri. Pertahankan indikator saat Reduce VFX aktif.
+
 ## Screen list
 | Screen | Tampilan & aksi |
 |---|---|

@@ -15,7 +15,8 @@ Panduan PC untuk implementasi dan playtest. [Konfigurasi awal](../data/controls.
 | C | Skill 3 / Ultimate | Legendary ke atas. Mythic dan Divine memakai versi yang lebih megah. |
 | V | Divine Skill | Khusus rarity Divine, termasuk Divine dengan afinitas selain Celestial. |
 | Shift kiri / kanan | Dash | Ketuk sambil bergerak untuk memilih arah. Tanpa arah, melesat ke depan. |
-| F | Parry | Ketuk sesaat sebelum kontak dari depan. Tahan tombol tidak mengulang parry. |
+| F | [Parry / Perfect Parry](#parry) | Ketuk saat berlian menutup. Menahan F tidak mengulang tangkisan. |
+| Klik kiri setelah Perfect Parry | [Serangan balasan](#serangan-balasan) | Tekan sekali saat ikon pedang bersilang muncul pada penyerang yang terhuyung. |
 | E | Interaksi | Ikuti petunjuk kontekstual untuk NPC, tanaman, stasiun atau portal. |
 | I | Inventory | Buka atau tutup tas. Pilih item lalu pilih nomor slot yang sesuai. |
 
@@ -46,12 +47,65 @@ Nilai awal untuk diuji bersama [konfigurasi](../data/controls.json). Dash tersed
 
 ## Parry
 
-Semua kelas senjata dapat menangkis. Musuh memberi tanda **berlian berongga** yang mengecil menjelang kontak. Serangan yang tidak bisa ditangkis memakai **silang merah**. Bentuk tetap terbaca saat Reduce VFX aktif.
+**Hadap serangan dengan senjata terhunus. Tunggu dua sisi berlian bertemu, lalu ketuk F.** Jika penyerang terhuyung dan muncul ikon pedang bersilang, klik kiri untuk membalas. Semua kelas dapat melakukan ini sejak senjata latihan.
 
-- Tekan F saat memegang senjata. Jendela aktif **0,22 detik** sejak mulai. Server memeriksa satu kontak langsung yang ditandai bisa ditangkis dalam sektor depan **120° total** (60° per sisi). Serangan belakang, bahaya lantai, damage berkala dan serangan bertanda silang tetap berlaku.
-- **Berhasil.** Batalkan damage dan status dari satu kontak, tutup jendela seketika dan tampilkan kilatan berbentuk berlian disertai denting. Penyerang biasa kehilangan keseimbangan selama **0,65 detik**, memberi kesempatan membalas dengan klik kiri. Boss tetap melanjutkan pola serangan. Proyektil yang ditangkis pecah tanpa memantul atau membuat penembak jauh terhuyung.
-- **Gagal.** Setelah jendela habis, turunkan pertahanan selama **0,35 detik**. Tidak ada pengurangan damage. Cooldown F **1 detik** sejak mulai, baik berhasil maupun gagal. Parry tidak memberi blok terus-menerus atau perlindungan dari hit berikutnya.
-- Setiap kelas punya pose awal dan titik benturan sendiri. Kilatan mengikuti elemen senjata secara kosmetik dan tidak memicu status, heal, reaksi Fusion atau konsumsi Overload.
+### Membaca serangan
+
+| Waktu sebelum kontak | Tanda pada serangan yang bisa ditangkis | Respons pemain |
+| --- | --- | --- |
+| 0,45 detik | Berlian berongga putih muncul di atas tangan atau senjata penyerang. Dua garis luar bergerak menuju pusat. Untuk proyektil, tanda mengikuti proyektil. | Hadap sumber ancaman dan tunggu. |
+| 0,22 detik | Garis luar menyentuh tepi berlian. Huruf **F** muncul di tengah. | Ketuk untuk tangkisan biasa atau tunggu sedikit lagi. |
+| 0,10 detik hingga kontak | Garis menyatu menjadi bintang emas empat sudut dengan bunyi ketuk pendek. | Ketuk sekarang untuk **Perfect Parry**. |
+| Serangan yang tidak bisa ditangkis | **Silang merah** sejak ancang-ancang, tanpa F atau bunyi timing. | Hindari lintasan dengan gerak atau dash. |
+
+Sinkronkan tanda dengan perkiraan waktu kontak per hit, termasuk bila animasi berubah kecepatan. Jika ancang-ancang pendek, mulai dari fase yang sesuai. Ketika serangan dibatalkan, hapus tanda segera. Saat F belum siap, pertahankan peringatan dan tampilkan ikon cooldown menggantikan ajakan menekan F. Tanda tetap terbaca lewat bentuk pada Reduce VFX dan saat audio mati.
+
+### Penentuan hasil
+
+Server menghitung selisih waktu kontak dan awal ketukan F yang valid dalam satu acuan waktu. Periksa senjata, cooldown, status karakter, arah depan **120° total** dan penanda serangan yang dapat ditangkis. Serangan belakang, bahaya lantai dan damage berkala tidak memenuhi syarat. Satu ketukan hanya menangkis satu kontak. Tahan F tidak memberi blok terus-menerus.
+
+| Selisih dari F sampai kontak | Hasil | Dampak |
+| --- | --- | --- |
+| 0–100 ms, termasuk 100 ms | **Perfect Parry** | Batalkan damage dan status kontak itu. Penyerang melee yang rentan terkena stun selama **1,10 detik** dan membuka kesempatan membalas. |
+| Lebih dari 100 sampai 220 ms, termasuk 220 ms | Parry biasa | Batalkan damage dan status kontak itu. Percik pendek dan denting ringan. Penyerang melee biasa terhuyung **0,65 detik** tanpa jurus balasan khusus. |
+| Lebih dari 220 ms atau tidak ada kontak valid | Terlalu awal | Setelah jendela habis, turunkan pertahanan selama **0,35 detik**. |
+| F sesudah kontak | Terlambat | Hit yang sudah diputuskan tetap berlaku. Jangan membatalkan damage secara retroaktif. |
+
+Tutup jendela segera setelah berhasil. Cooldown F **1 detik** sejak ketukan diterima, apa pun hasilnya. Gunakan batas waktu dalam milidetik agar 100 dan 220 ms konsisten. Kirim hasil sekali per ID serangan dan indeks hit. Ikon dan bunyi panduan tidak menjamin keberhasilan.
+
+**Pengecualian.** Boss yang serangannya bisa ditangkis tetap menjalankan pola berikutnya. Proyektil pecah tanpa memantul. Keduanya bisa memberi umpan balik Perfect Parry, tanpa stun atau kesempatan balasan khusus. Hit susulan yang sudah dilepas tetap berbahaya. Efek tangkisan tidak memicu status elemen, heal, reaksi Fusion atau konsumsi Overload.
+
+### Gerak penyerang yang terkena stun
+
+Jika musuh menangkis serangan melee pemain dengan sempurna, **avatar pemain yang kehilangan keseimbangan**. Jika pemain yang berhasil menangkis, musuh melee biasa mengalami gerakan yang sama. Hanya lawan dengan kemampuan parry yang sudah ditetapkan boleh membalas dengan cara ini. Aturan ini tidak mengaktifkan PvP.
+
+| Waktu sejak kontak | Gerakan dan respons |
+| --- | --- |
+| 0–0,08 detik | Tahan pose benturan sesaat (*hitstop*). Kilat berbentuk bintang pecah dari titik temu senjata, disertai denting tajam. |
+| 0,08–0,38 detik | Bilah penyerang terpental ke luar mengikuti sisi tangkisan. Bahu berputar, telapak tangan terbuka sebagian dan kaki belakang mencari pijakan. Perlambat jejak senjata serta percik lokal ke 25% untuk kesan slow motion. |
+| 0,38–0,85 detik | Dada terbuka, lutut menekuk dan ujung senjata turun. Tampilkan bintang retak dengan indikator sisa stun. Pada pemain yang terkena, redupkan tombol aksi dan tampilkan **Keseimbangan pecah**. |
+| 0,85–1,10 detik | Kaki kembali menapak, badan tegak dan senjata kembali ke posisi siap. Hapus indikator dan pulihkan kontrol tepat saat stun berakhir. |
+
+Gunakan langkah mundur animasi di tempat agar karakter tidak bergeser menembus dinding. Untuk makhluk tanpa bilah, pantulkan bagian tubuh yang menyerang. Batalkan sisa ayunan yang belum dilepas. Selama stun, hentikan gerak sukarela, lompatan, serangan, dash, parry, penggunaan item dan pergantian senjata. Pemain tetap bisa melihat sekeliling. Buang input yang ditekan selama stun. Kematian dan respawn membersihkan efek serta kunci kontrol.
+
+Hitstop hanya menahan pose lokal yang terlibat. Jangan mengubah waktu dunia, kecepatan simulasi, hitbox, cooldown atau animasi ancang-ancang berikutnya. Hitung semua durasi dari kontak server, termasuk saat efek visual terlambat tiba. Reduce VFX menyisakan simbol, denting dan pose utama tanpa perlambatan atau guncangan kamera.
+
+### Serangan balasan
+
+Sejak **0,08 hingga sebelum 0,85 detik** setelah Perfect Parry, penangkis bisa menekan **klik kiri satu kali** saat ikon pedang bersilang muncul. Server memeriksa pemilik kesempatan, target asli yang masih stun, jarak serangan, garis pandang dan senjata yang sama. Gunakan satu serangan dasar dengan animasi khusus serta damage dan interval Light Attack. Satu input hanya menghasilkan satu serangan. Tanpa input, pemain bebas mengambil jarak.
+
+Jika target tidak lagi valid, hilangkan ikon dan kembalikan klik kiri ke Light Attack biasa. Abaikan permintaan balasan kedaluwarsa tanpa menambah serangan kedua. Akhiri kesempatan saat dipakai, berganti senjata, terkena stun, mati atau target pulih. Balasan tidak memperpanjang stun, tidak memberi kekebalan dan tidak memicu rantai balasan khusus berikutnya.
+
+| Kelas penangkis | Gerakan balasan saat klik kiri |
+| --- | --- |
+| Sword | Balikkan pergelangan dari posisi tangkis, maju setengah langkah dan tusuk lurus ke celah pertahanan. |
+| Greatsword | Turunkan punggung bilah dari bahu lalu ayun naik secara diagonal dengan dorongan pinggul. |
+| Twin Daggers | Geser badan ke sisi terbuka dan tarik kedua belati membentuk X. Kedua jejak mewakili satu hit. |
+| Bow | Putar busur kembali tegak, tarik tali pendek di dekat dada dan lepaskan satu panah cepat. |
+| Staff | Tarik pangkal tongkat ke rusuk lalu dorong ujungnya ke depan untuk melepas satu denyut energi. |
+| Grimoire | Lipat dua halaman perisai menjadi satu aksara tajam dan lontarkan ke arah penyerang. |
+
+### Pose tangkisan tiap kelas
 
 | Kelas | Gerak saat menangkis |
 | --- | --- |
@@ -73,5 +127,6 @@ Semua kelas senjata dapat menangkis. Musuh memberi tanda **berlian berongga** ya
 - Coba contoh Briarblade dan Starfall Twins. Uji juga Common → Uncommon, Mythic → Divine serta Divine → Rare. Pastikan tombol lama tidak bisa mengaktifkan skill yang hilang.
 - Buka Inventory, lanjutkan ke dialog, lalu tutup. Ulangi sambil menyarungkan atau respawn. Kamera harus pulih tanpa kursor tersangkut. Ketik angka dan F di chat tanpa aksi.
 - Coba dash diagonal, tanpa arah, ke dinding tipis, di tepi jurang, saat melompat dan saat Shift ditahan. Periksa jarak, cooldown dan arah hadap.
-- Uji parry terlalu cepat, tepat waktu, terlambat, dari belakang, dua hit berturut-turut, proyektil dan boss. Periksa damage, status dan indikator saat koneksi lambat.
+- Di dummy, simulasikan F pada 221, 220, 101, 100 dan 0 ms sebelum kontak serta 1 ms sesudahnya. Harapkan gagal, biasa, biasa, Perfect, Perfect dan terlambat. Coba juga serangan batal, dua hit, belakang, silang merah, proyektil dan boss.
+- Uji kedua arah stun dengan lawan latihan yang dapat menangkis di luar desa. Periksa penolakan input saat stun, pemulihan saat respawn dan balasan sekali saja pada 80–849 ms. Pada 850 ms kesempatan sudah habis. Pastikan pemain lain tidak ikut melambat. Ulangi dengan jaringan lambat, audio mati dan Reduce VFX.
 - Pakai ramuan terakhir, pindahkan senjata antar-slot lalu masuk ulang. Pastikan tidak ada duplikasi dan cooldown bersama ramuan bekerja.

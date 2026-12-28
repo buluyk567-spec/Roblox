@@ -25,6 +25,12 @@ Menanam → panen / naik rarity benih → craft senjata/armor → eksplorasi →
 - [Skill Codex dan setup Windows](docs/13_CODEX_SKILLS.md) — mulai dengan `$edenforge-setup`.
 - [AGENTS.md](AGENTS.md) — aturan untuk coding agent.
 
+## Weapon Lab
+
+Buka repo lokal terbaru dan gunakan `$edenforge-weapon-lab Starfall Twins Phase 1`. Untuk melanjutkan dari [progres](DEVELOPMENT_PROGRESS.md), gunakan `$edenforge-weapon-lab lanjut Starfall Twins`.
+
+[Standar gerak dan suara](docs/15_WEAPON_QUALITY_STANDARD.md) · [Cutscene C dan V](docs/16_CINEMATIC_STANDARD.md) · [Komponen bersama](docs/17_MODULAR_COMBAT.md) · [Panduan fase](.agents/skills/edenforge-weapon-lab/SKILL.md)
+
 ## Mulai development
 Baca prompt pada dokumen workflow. Uji satu gameplay loop di Roblox Studio (Sanctuary + Verdant Meadows), lalu berkembang sesuai feedback. Jangan membuat seluruh game sekaligus, jangan publish publik tanpa instruksi. Semua nama, angka, dan balance adalah rancangan awal yang dapat direvisi.
 

@@ -2,6 +2,14 @@
 
 Buka folder lokal repo yang sudah diperbarui di Windows, mulai sesi Codex baru dan panggil `$edenforge-setup`. Saat Weapon Lab tersedia, gunakan `$edenforge-weapon-lab`. Dua skill lokal ini mengarahkan 29 skill komunitas. Folder skill menyertakan panduan dan file pendukung. Instalasi software, pairing, izin Studio, import model dan pemasangan modul runtime tetap terpisah.
 
+## Weapon Lab dengan prompt singkat
+
+- Mulai dengan `$edenforge-weapon-lab Starfall Twins Phase 1`.
+- Untuk sesi berikutnya gunakan `$edenforge-weapon-lab lanjut Starfall Twins`. Codex memeriksa catatan dan kondisi Studio sebelum melanjutkan. Permintaan fase tertentu tetap didahulukan.
+- Untuk satu perbaikan saja gunakan `$edenforge-weapon-lab Starfall Twins, perbaiki suara hit kelima saja`.
+
+[Panduan utama](../.agents/skills/edenforge-weapon-lab/SKILL.md) memetakan pekerjaan ke panduan spesialis di repo. Baca [progres](../DEVELOPMENT_PROGRESS.md) sesuai senjata. Standar [animasi dan impact](15_WEAPON_QUALITY_STANDARD.md), [cutscene](16_CINEMATIC_STANDARD.md) dan [modul](17_MODULAR_COMBAT.md) berlaku sesuai fase. Skill memberi instruksi kepada agen. Koneksi Studio dan aset tetap perlu tersedia di komputer yang menjalankan pekerjaan.
+
 ## Pilih sesuai tugas
 
 | Kebutuhan | Mulai dari |

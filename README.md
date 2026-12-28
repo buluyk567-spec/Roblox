@@ -14,6 +14,7 @@ Menanam → panen / fusion benih → craft senjata/armor → eksplorasi → dung
 - [UI dan konten yang tampil](docs/04_UI_AND_CONTENT.md)
 - [Workflow dan prompt awal Codex](docs/05_CODEX_WORKFLOW.md)
 - [Katalog item (mudah dibaca)](docs/06_ITEM_CATALOG.md)
+- [Skill senjata](docs/02_SYSTEMS.md#skill-senjata) — [Sword](docs/skills/sword.md) · [Staff](docs/skills/staff.md) · [Bow](docs/skills/bow.md) · [Greatsword](docs/skills/greatsword.md) · [Twin Daggers](docs/skills/daggers.md) · [Grimoire](docs/skills/grimoire.md)
 - [Katalog terstruktur JSON](data/catalog.json) — 747 item, 294 senjata, 48 armor, 369 resep crafting, 208 kombinasi benih dan 28 resep naik rarity, 6 biome, 18 musuh termasuk 6 boss.
 - [Seed Fusion, benih & gear elemen v0.5](docs/07_SEED_FUSION.md) — 191 benih, delapan afinitas di setiap tier, termasuk 8 Divine eksklusif dari shrine.
 - [Resep Fusion dan skill](docs/08_FUSION.md) — 140 tanaman hasil kombinasi, 28 reaksi dan satu Divine dari shrine.

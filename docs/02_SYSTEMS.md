@@ -14,9 +14,30 @@ Plot bisa Empty / Growing / Mature. Interact untuk pilih benih yang tersedia; se
 Saat portal kembali, reconstruct visual dari state save; Farm UI menunjukkan waktu tersisa, hasil, tombol panen. Sediakan resource recovery gratis bila inventory awal bermasalah; cache sesuai katalog tersedia sekali per unlock, plus loot biasa; Divine hanya dari 8 shrine eksklusif di Astral, bukan loot.
 
 ## Combat
-Real-time action; WASD, Space jump default, klik kiri serangan dasar, Q skill aktif, Shift sprint opsional, E interact, I inventory. Input bisa diubah nanti, dukung tombol touch setelah PC MVP. Senjata melee memakai hit volume/raycast tervalidasi, ranged projectile punya lifetime dan jarak maksimum; jangan mengandalkan client untuk damage, cooldown, hit validation, atau loot. Damage awal = max(1, round(weapon.damage × skillMultiplier - defense target)); serangan biasa multiplier 1, skill mengikuti katalog. Untuk status DoT, damage tambahan berbasis base damage; jangan rekursif chain/DoT. Boss kebal hard CC; penanda serangan jelas dan dodge melalui gerakan. Radius/jangkauan awal: melee 6 stud, greatsword 8, dagger 5; ranged 60, skills radius 8–12 sesuai arketipe. Dagger dash tidak memberi invulnerability otomatis.
+Real-time action; WASD, Space jump default, klik kiri serangan dasar, Q untuk Skill 1 bila tersedia, Shift sprint opsional, E interact, I inventory. Input bisa diubah nanti, dukung tombol touch setelah PC MVP. Senjata melee memakai hit volume/raycast tervalidasi, ranged projectile punya lifetime dan jarak maksimum; jangan mengandalkan client untuk damage, cooldown, hit validation, atau loot. Damage awal = max(1, round(weapon.damage × skillMultiplier - defense target)); serangan biasa multiplier 1, skill mengikuti katalog. Untuk status DoT, damage tambahan berbasis base damage; jangan rekursif chain/DoT. Boss kebal hard CC; penanda serangan jelas dan dodge melalui gerakan. Radius/jangkauan awal: melee 6 stud, greatsword 8, dagger 5; ranged 60, skills radius 8–12 sesuai arketipe. Dagger dash tidak memberi invulnerability otomatis.
 Start HP 100; armor bonus maxHP + defense dari katalog. Heal potion capped max HP; cooldown bersama 12 detik. Enemy mob memiliki chase radius 45 stud dan reset jika keluar wilayah. Boss 3 fase sesuai threshold, dengan telegraph 0.8–1.4 detik. Difficulty angka awal untuk tuning agar solo tidak frustrasi. Tidak ada stamina, mana, atau skill tree wajib di MVP; skill dibatasi cooldown dulu. Saat mati: respawn sanctuary atau entrance checkpoint, HP kembali penuh, tidak kehilangan inventory; reset encounter jika gagal.
 Rarity effect: Common tanpa aura; Uncommon/Rare ringan; Epic tambah impact; Legendary skill mencolok; Mythic dan Divine rune/impact khas. Efek sangat visual tetapi tidak menutupi telegraph. Opsi Reduce VFX / camera shake; batasi partikel, cleanup efek dan hindari permanent lights per item di inventory. VFX client-side untuk visual, server authoritative untuk gameplay. Prioritaskan 30 FPS pada GTX 1650 target, diukur melalui playtest.
+
+### Skill senjata
+
+Buka [katalog senjata](06_ITEM_CATALOG.md#senjata) dan pilih nama item untuk melihat gerakan, area kena dan visual. Setiap baris di bawah mewarisi semua aksi dari tingkat sebelumnya mulai Uncommon.
+
+| Rarity | Aksi yang tersedia | Perubahan |
+| --- | --- | --- |
+| Uncommon | Light Attack | Kombo dasar dengan jejak elemen. Tidak memicu status atau Fusion. |
+| Rare | Light Attack + Skill 1 | Aksi aktif khas kelas dan pemicu afinitas pertama. |
+| Epic | Light Attack + Skill 1–2 | Skill 2 menawarkan cara lain mengatur jarak atau area. |
+| Legendary | Light Attack + Skill 1–3 | Skill 3 adalah Ultimate. |
+| Mythic | Light Attack + Skill 1–3 | Ultimate menambah fase, siluet besar dan penutup khas afinitas. |
+| Divine | Light Attack + Skill 1–3 + Divine Skill | Pertahankan koreografi Mythic. Divine Skill adalah aksi terpisah yang eksklusif untuk rarity ini. |
+
+Common tetap memakai kit latihan lama, termasuk Skill 1 untuk mencoba kelas. Saat berpindah ke Uncommon, lepas tombol latihan. Jangan bawa skill senjata sebelumnya. Celestial (ID elemen `divine`) terpisah dari rarity Divine. Contohnya Glowseed Sword hanya punya Light Attack dan Worldheart Sword punya Divine Skill Nature.
+
+- Baca `items[].actions` pada senjata, berdasarkan `slot` (light, skill1, skill2, ultimate, divineSkill). Setiap entri memuat nama, gerakan dan visual. Field `skill` menyimpan parameter Skill 1 saja dan absen di Uncommon. Validasi slot dari senjata terpasang di server. Jangan mengisi slot kosong lewat fallback.
+- Light Attack mengikuti damage dan interval senjata per input. Bagi damage satu aksi di antara kontak, termasuk panah ganda, gelombang balik dan ledakan. Jangan mengalikan damage dengan jumlah partikel. Multiplier, cooldown Skill 2 ke atas dan tombol tambahannya belum ditetapkan. Uji sebelum mengaktifkan slot baru di game.
+- Untuk skill aktif, terapkan efek afinitas pada kontak valid pertama per target per penggunaan. Patuhi batas tiap efek, termasuk Radiance sekali untuk pemilik dengan jeda internal 12 detik dan Shock tanpa pantulan berantai. Boss kebal kontrol keras. Fusion mengikuti [aturan inti](08_FUSION.md#arsenal), maksimal satu reaksi per penggunaan. Light Attack Fusion hanya bisa mengonsumsi tanda Overload yang sudah ada sesuai aturan.
+- Gerak maju dan mundur berhenti di penghalang. Sisakan batas area dan arah serangan pada Reduce VFX. Kurangi bayangan, partikel dan lapisan langit terlebih dahulu. Siluet makhluk serta properti panggung hanya visual.
+- Uji pergantian Divine → Uncommon saat Ultimate masih terlihat, coba aktivasi slot yang sudah hilang dan pastikan server menolaknya. Bandingkan satu kelas pada Legendary, Mythic dan Divine, lalu cek dua kelas berbeda dengan elemen sama.
 
 ## Dunia dan dungeon
 Safe hub Eldermere (`sanctuary`): seluruh desa bebas monster, dungeon, boss dan PvP; server menolak damage terhadap pemain/NPC ramah di hub. Dummy latihan boleh menerima hit tetapi tidak memberi loot/progression. Bila multi-player tersedia, petak, storage, inventory dan dekorasi pribadi tetap terisolasi per profil. Portal mengikuti unlock yang sama, menuju biome (entrance dungeon di biome). Lihat [layout dan aturan hub](11_SANCTUARY_TOWN.md).

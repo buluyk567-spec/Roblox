@@ -22,8 +22,12 @@ Common #9CA3AF; Uncommon #38B774; Rare #409EFF; Epic #A46BFF; Legendary #FFBA46;
 
 ## Contoh tooltip player-facing
 **Briarblade — Uncommon | Sword | Nature**
-"Senjata Sword yang ditempa dari Moss Fiber dan Grove Resin. Tebasan jarak dekat seimbang."
-Damage 8 • interval 0.8s • Crescent Slash (6 detik cooldown) • efek Rooted.
+[Light Attack · Verdant Edge Dance](skills/sword.md#briarblade) — tebas serong lalu sapu mendatar. Jejak zamrud melepas dua daun saat kena.
+
+Damage 8 • interval 0,8 detik • tanpa skill aktif atau Rooted.
+
+Tampilkan slot yang tersedia saja dari `actions`. Buka detail untuk membaca gerakan dan visual. Tampilkan cooldown bila angkanya sudah tersedia.
+
 Recipe: 4 Moss Fiber + 3 Grove Resin (Forge, unlock panen Verdant).
 **Cinderbud Seed — Rare | Seed**
 "Benih Cinderbud yang membawa afinitas fire." Tanam di plot Ashen. Waktu 70 detik; panen 3 Cinder Pollen + 2 benih terjamin.
